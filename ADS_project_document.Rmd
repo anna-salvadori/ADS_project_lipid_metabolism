@@ -1,0 +1,987 @@
+---
+title: "Rete del metabolismo dei lipidi"
+output:
+  html_document: default
+  pdf_document: default
+---
+
+# 1. Introduzione
+
+Il metabolismo è l'insieme di tutte le reazioni biochimiche che sono coinvolte nella sintesi, trasformazione e degradazione di molecole. L'insieme delle reazioni che generano energia dall'ossidazione delle molecole introdotte con la dieta viene chiamato catabolismo, mentre le reazioni che permettono di sintetizzare molecole essenziali vengono chiamate anaboliche,
+
+## 1.1. Metabolismo dei lipidi
+
+Il **metabolismo dei lipidi** è l'insieme di tutte le reazioni biochimiche che sono coinvolte nella sintesi, trasformazione e degradazione dei lipidi. 
+
+I **lipidi** sono una classe di biomolecole contenente composti eterogenei, accomunati da proprietà di solubilità, essendo infatti *idrofobi* (non solubili in acqua). I lipidi possono essere solidi (grassi) o liquidi (oli) e svolgono delle funzioni di grande rilevanza nell'essere umano così come in altri animali.
+
+I lipidi includono diverse tipologie di molecole, tra cui: acidi grassi, trigliceridi, fosfolipidi, sfindolipidi, corpi chetonici, colesterolo, sali biliari, ormoni steroidei, alcune vitamine.
+
+- **Acidi grassi**, **trigliceridi** e corpi chetonici rappresentano un'importante riserva di *energia*, immagazzinata nel tessuto adiposo. Inoltre, i lipidi sono la fonte di energia più redditizia, in quanto sono le molecole che forniscono la maggior quantità di energia nel momento in cui vengono demolite (circa il doppio rispetto al catabolismo di carboidrati e proteine). 
+
+- **Colesterolo** e fosfolipidi svolgono un *ruolo strutturale* a livello della membrana cellulare. Il colesterolo è una molecola essenziale, in quanto è il precursore per la sintesi di sali biliari, ormoni steoridei e vitamina D.
+
+- I sali biliari sono coinvolti nella digestione; vengono sintetizzati nel fegato e rilasciati nell'intestino per solubilizzare i grassi provenienti dalla dieta.
+
+- **Ormoni** steroidei e sfingolipidi partecipano in processi di segnalazione e regolazione. Gli ormoni steroidei regolano il metabolismo energetico, le risposte allo stress e lo sviluppo sessuale.
+
+
+## 1.2. Rete metabolica
+
+Una **rete metabolica** è un tipo di rete biologica che rappresenta l'insieme di tutte le *reazioni biochimiche* che avvengono tra elementi biologici chiamati **metaboliti**. I nodi della rete metabolica sono quindi i metaboliti, che sono molecole organiche presenti come prodotto di una o più reazioni di un metabolismo. Gli archi rappresentano le reazioni che avvengono tra metaboliti; solitamente sono diretti, in quanto la reazione trasforma un substrato in un prodotto finale.
+
+## 1.3. Dataset
+Il dataset è stato scaricato da [Reactome](https://reactome.org/download-data), un database di vie metaboliche organizzate in processi biologici e moduli funzionali. Il dataset scaricato è composto da diversi file `.sbml` che rappresentano le vie metaboliche presenti nell'organismo umano. È stato poi selezionato il file corrispondente al metabolismo degli acidi grassi ("R-HSA-8978868.sbml") e trasformato in modo da ottenere due file `.csv` contenenti i nodi e gli archi della rete metabolica. 
+
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r eval=TRUE, warning=FALSE, include=TRUE}
+library(igraph)
+library(ggraph)
+library(dplyr)
+library(tidygraph)
+library(purrr)
+library(grid)
+library(ggforce)
+library(ggplot2)
+```
+
+
+I due file `nodes.csv` e `edges.csv` vengono importati e gestiti in modo da poter creare il grafo.
+
+```{r}
+nodes_temp = read.csv("nodes.csv")
+edges = read.csv("edges.csv")
+nodes_temp <- nodes_temp %>%
+  select(-name)
+head(nodes_temp)
+head(edges)
+```
+
+I nodi sono identificati dalla colonna `id`, la colonna `label` contiene il nome del metabolita abbreviato e la colonna `compartment` specifica il compartimento cellulare in cui si trova il metabolita.
+
+Gli archi sono specificati dalle colonne `from` e `to`, che contengono l'identificatore codificato come nella colonna `id` dei nodi. La colonna `reaction_id` contiene un identificatore per la reazione e la colonna `reaction_label` contiene una descrizione della reazione.
+
+
+
+Prima di creare il grafo, i nodi vengono filtrati in modo da tenere soltanto quelli che sono estermi degli archi individuati.
+
+```{r}
+nodes <- nodes_temp %>%
+  semi_join(
+    edges %>%
+      transmute(id = from) %>%
+      bind_rows(edges %>% transmute(id = to)) %>%
+      distinct(),
+    by = "id"
+  ) 
+```
+
+Successivamente, viene creato il grafo con la funzione `tbl_graph`, specificando i data.frame dei nodi e degli archi. Viene indicato che il grafo è diretto tramite `directed = TRUE`. Con il parametro `node_key="id"` si indica la colonna nel data.frame dei nodi che individua i nodi da usare come estremi degli archi.
+
+```{r}
+FAM <- tbl_graph(nodes=nodes, edges=edges, directed = TRUE, node_key="id")
+as.list(FAM)$nodes
+as.list(FAM)$edges
+```
+
+La rete metabolica è composta da 370 metaboliti e 1278 reazioni.
+
+
+
+
+## 1.4. Obiettivi
+
+L'obiettivo principale dell'analisi è sfruttare gli strumenti per l'analisi dei grafi per dare un significato alla topologia e alle caratteristiche della rete metabolica nel contesto biologico del metabolismo dei lipidi. In particolare verranno analizzati i nodi che rivestono un ruolo rilevante secondo diverse metriche per capire quali sono i nodi più importanti nella rete metabolica, ovvero i metaboliti essenziali per il corretto funzionamento del metabolismo. I risultati di questa analisi possono essere molto utili nell'interpretazione delle conseguenze di mutazioni genetiche o malattie metaboliche sul funzionamento delle vie metaboliche stesse; infatti, capire quali sono i metaboliti la cui carenza ha effetti disastrosi, se non letali, può essere molto utile per sviluppare delle possibili terapie di integrazione di molecole specifiche.
+
+Inoltre, viene svolto anche un approfondimento sulle reazioni per individuare le reazioni che fungono da collo di bottiglia per l'intero metabolismo e la localizzazione all'interno della cellula del metabolismo dei lipidi.
+
+Una successiva analisi si concentra poi sulla connettività della rete metabolica, per individuare moduli funzionali e per indagare la presenza di pathway alternativi. 
+
+Infine, l'analisi delle comunità è volta a confrontare la divisione dei metaboliti in base al compartimento cellulare con la presenza di moduli funzionali in cui le reazioni intra-modulo sovrastano in numero quelle inter-modulo.
+
+
+
+
+# 2. Analisi dei metaboliti
+
+## 2.1. Centralità
+
+Per meglio comprendere la struttura della rete metabolica, è interessante calcolare le misure di centralità sui nodi e di betweenness sugli archi. Queste metriche permettono infatti di individuare i nodi più rilevanti nella rete metabolica e studiare le reazioni più impattanti sul corretto funzionamento del metabolismo. I nodi con grado 0 vengono esclusi dall'analisi, in quanto non sono coinvolti in reazioni metaboliche.
+
+```{r}
+FAM <- FAM %>% 
+  activate(nodes) %>%
+  mutate(
+    indeg  = centrality_degree(mode = "in"),
+    outdeg = centrality_degree(mode = "out"),
+    degree    = centrality_degree(mode = "all"),
+    cent_close = round(centrality_closeness(mode="all"),5),
+    cent_close_in = round(centrality_closeness(mode = "in"),5),
+    cent_close_out = round(centrality_closeness(mode = "out"),5),
+    cent_beet = round(centrality_betweenness(directed=TRUE),5),
+    cent_auth = round(centrality_authority(),5),
+    cent_hubs = round(centrality_hub(),5)
+  )  %>%
+  filter(degree!=0) %>%
+  activate(edges) %>%
+  mutate(beet = round(centrality_edge_betweenness(),5))
+```
+
+
+
+
+Le diverse misure di centralità vengono analizzate per fornire una spiegazione dei risultati ottenuti nel contesto biologico.
+
+### 2.1.1. Grado
+```{r}
+as.list(FAM)$nodes %>%
+  arrange(-degree) %>%
+  select(id:degree) %>%
+  head(30) %>%
+  ggplot(aes(x = reorder(label, degree), y = degree, color = compartment)) +
+    geom_segment(aes(xend = reorder(label, degree), yend = 0)) +
+    geom_point(size = 4) + 
+    coord_flip() + 
+    labs(title = "Metaboliti con grado alto",
+         subtitle = "Alcuni metaboliti sono presenti in diversi compartimenti cellulari.",
+         x = "Metabolita", y = "Grado",
+         color = "Compartimento") +
+    theme_minimal() 
+```
+
+- Molte molecole con grado alto sono molecole con ruolo analoga alle stopwords nel contesto del text mining.Infatti, molecole come H2O, H+, ATP/ADP/AMP, NADP+/NADPH, NAD+/NADH, O2 e FAD  sono metaboliti onnipresenti, che svolgono una funzione fondamentale nella reazione metabolica ma non sono le molecole caratterizzanti quello specifico pathway. 
+
+- CoA-SH è il Coenzima A.
+
+- Malonyl-CoA è il primo prodotto intermedio per la sintesi degli acidi grassi.
+
+- Ac-CoA (acetyl Coenzima A) è uno dei prodotti dell'ossidazione degli acidi grassi ed è il substrato iniziale per la sintesi degli stessi.
+
+Molto informativo è il risultato riguardo alcuni specifici metaboliti. Se consideriamo il citosol, possiamo notare che il grado di H+ e di H2O è lo stesso (93), e i gradi di NADP+ e NADPH sono comparabili (rispettivamente 64 e 48). Tenendo in considerazione che queste molecole sono coinvolte in reazioni anche in altri compartimenti, l'informazione dei gradi simili è coerente con la struttura della rete metabolica. Infatti, a livello biologico, un eccesso di NADPH riflette un metabolismo di natura ossidativa (quindi un catabolismo), mentre un eccesso di NADP+ è sintomo di un anabolismo (sintesi). Il ruolo di H+ e H2O è analogo. Il fatto che il loro grado sia comparabile significa che la rete metabolica rappresenta il metabolismo dei lipidi nella sua interezza, comprendendo sia i processi catabolici che quelli anabolici. 
+
+
+Un aspetto interessante riguardo al grado dei metaboliti è la sua distribuzione.
+
+```{r}
+FAM %>%
+  activate(nodes) %>%
+  as_tibble() %>%
+  ggplot(aes(x = degree)) +
+    geom_histogram(fill = "steelblue", color = "white", bins = 40) +
+    labs(title = "Distribuzione dei gradi", 
+         x = "Grado", y = "Numero metaboliti") +
+    theme_classic()
+```
+
+Osservando la distribuzione del grado possiamo concludere che il network sia scale-free. Infatti, la distribuzione è fortemente asimmetrica, a coda lunga.
+
+Pochi metaboliti hanno un grado molto alto; queste molecole sono coinvolte in un gran numero di reazioni. Questi corrispondono alle molecole ricorrenti ausiliarie, e alle molecole specifiche e centrali nel metabolismo dei lipidi (ad esempio CoA, malonyl-CoA, acetyl-CoA).
+Allo stesso modo, molti metaboliti hanno un grado molto basso, e quindi partecipano a poche reazioni; queste sono molecole marginali nella rete. Possono essere sia prodotti finali che non vengono ulteriormente modificati, sia substrati che fungono da molecole di partenza nella via metabolica.
+
+
+Per quanto riguarda i metaboliti con grado alto, è importante differenziare il grado in indegree e outdegree. Infatti, queste molecole possono essere metaboliti intermedi che vengono creati a partire da diverse molecole, seguendo quindi diversi processi di trasformazione; oppure metaboliti precursori per altre molecole. 
+
+
+#### 2.1.1.1. Indegree
+```{r}
+as.list(FAM)$nodes %>%
+  arrange(-indeg) %>%
+  select(id:compartment, indeg) %>%
+  head(20) %>%
+  ggplot(aes(x = reorder(label, indeg), y = indeg, color = compartment)) +
+    geom_segment(aes(xend = reorder(label, indeg), yend = 0)) +
+    geom_point(size = 4) + 
+    coord_flip() + 
+    labs(title = "Metaboliti con grado entrante alto",
+         subtitle = "I nodi con indegree più alto sono i metaboliti che risultano come prodotti di numerose reazioni.",
+         x = "Metabolita", y = "Grado entrante",
+         color = "Compartimento") +
+    theme_minimal() 
+```
+
+
+
+#### 2.1.1.2. Outdegree
+```{r}
+as.list(FAM)$nodes %>%
+  arrange(-outdeg) %>%
+  select(id:compartment, outdeg) %>%
+  head(20) %>%
+  ggplot(aes(x = reorder(label, outdeg), y = outdeg, color = compartment)) +
+    geom_segment(aes(xend = reorder(label, outdeg), yend = 0)) +
+    geom_point(size = 4) + 
+    coord_flip() + 
+    labs(title = "Metaboliti con grado uscente alto",
+         subtitle = "I nodi con outdegree più alto sono i metaboliti che fungono da substrati in numerose reazioni.",
+         x = "Metabolita", y = "Grado uscente",
+         color = "Compartimento") +
+    theme_minimal() 
+```
+
+
+
+### 2.1.2. Closeness centrality
+I metaboliti con valori alti di closeness centrality sono sostanze che si trovano vicino alle altre molecole della rete in termini di quante reazioni sono necessarie per trasformare il metabolita in un'altra molecola o viceversa. Questa proprietà permette ai nodi con valori alti di essere trasformati rapidamente in altre molecole, o di essere raggiunti velocemente a partire da altre specie chimiche. Questo è di grande rilevanza per esempio nel momento in cui si verifica un cambio consistente nella quantità dei metaboliti disponibili all'inizio della via metabolica; infatti, all'aumentare di queste sostanze, i metaboliti con betweenness centrality alta saranno i primi ad avere delle conseguenze, a livello pratico saranno le molecole che verranno prodotte prima per "smaltire" l'eccesso di substrati iniziali. 
+
+```{r}
+as.list(FAM)$nodes %>%
+  arrange(-cent_close) %>%
+  select(id:compartment, cent_close, cent_close_in, cent_close_out) %>%
+  head(30)
+```
+
+
+In molti casi i nodi hanno valori `NaN` di closeness centrality. Questo succede perché la rete non è fortemente connessa, pertanto la distanza tra alcuni nodi non è calcolabile perché non sono collegati da un cammino. Questa caratteristica influenza notevolmente i valori della metrica. Infatti, valori pari a 1 possono indicare che il nodo è parte di una componente isolata in cui è direttamente collegato a tutti gli altri nodi. Questo fenomeno appare evidente nel grafico della distribuzione della closeness centrality riportato sotto.
+
+
+
+```{r warning=FALSE}
+as.list(FAM)$nodes %>%
+  arrange(-cent_close) %>%
+  select(id:compartment, cent_close, cent_close_in, cent_close_out) %>%
+  ggplot(aes(x = cent_close)) +
+  geom_density(alpha = 0.5) +
+  labs(title = "Distribuzione della closeness centrality",
+       x = "Closeness Centrality", y = "Densità") +
+  scale_y_continuous(limits = c(0, 85)) +
+  theme_minimal()
+```
+
+
+```{r}
+as.list(FAM)$nodes %>%
+  arrange(-cent_close) %>%
+  select(id:compartment, cent_close, cent_close_in, cent_close_out) %>%
+  head(30) %>%
+  ggplot(aes(x = reorder(label, cent_close), y = cent_close, color = compartment)) +
+    geom_segment(aes(xend = reorder(label, cent_close), yend = 0)) +
+    geom_point(size = 4) + 
+    coord_flip() + 
+    labs(title = "Metaboliti con closeness centrality alta",
+         x = "Metabolita", y = "Closeness centrality",
+         color = "Compartimento") +
+    theme_minimal() 
+```
+
+Nel grafico possiamo notare che alcuni metaboliti risultano "raggruppati" per valore di closeness centrality. Facendo riferimento alla successiva analisi delle componenti connesse, si nota che i metaboliti risultanti nel grafico della closeness centrality appartengono a componenti connesse molto piccole, in cui i valori di closeness centrality sono comparabili, non uguali, ma diversificati in base alla topologia della componente connessa. Alcuni esempi sono:
+
+- 3Z-octenoyl-CoA" e 2E-octenoyl-CoA;
+
+- MID1IP1:THRSP, MID1IP1, THRSP;
+
+- H2O, AA, ETA, AEA.
+
+```{r}
+# Codice usato per ricavare le componenti connesse sopra riportate (da lanciare dopo l'analisi sulle componenti connesse)
+
+# FAM %>%
+#   activate(nodes) %>%
+#   filter(component == 9) %>%
+#   select(label)
+# 
+# FAM %>%
+#   activate(nodes) %>%
+#   filter(component == 8) %>%
+#   select(label)
+# 
+# FAM %>%
+#   activate(nodes) %>%
+#   filter(component == 4) %>%
+#   select(label)
+```
+
+
+La closeness centrality calcolata con le modalità "in" e "out" permette di distinguere:
+
+- out-closeness: i metaboliti da cui si può raggiungere velocemente altre molecole del metabolismo, e che quindi possono influenzare la rete metabolica;
+
+- in-closeness: i metaboliti che possono essere raggiunti in poche reazioni, e sono quindi più facili da produrre.
+
+
+Un'analisi più  approfondita della closeness centrality è quella effettuata sulla componente connessa gigante. Per coerenza l'analisi viene riportata in questo paragrafo, sebbene debba essere effettuata solamente dopo l'analisi della componente gigante. Per questo motivo, il codice completo è stato riportato.
+
+```{r}
+
+# Il codice per calcolare la componente gigante è ripetuto per motivi di scoping
+FAM <- FAM %>%
+  activate(nodes) %>%
+  mutate(weak_comp = group_components(type = "weak"))
+  
+giant_comp <- FAM %>%
+  activate(nodes) %>%
+  as_tibble() %>%
+  group_by(weak_comp) %>%
+  summarize(count=n()) %>%
+  filter(count == max(count))
+  
+FAM_giant <- FAM %>%
+  activate(nodes) %>%
+  filter(weak_comp == giant_comp$weak_comp)
+
+# Codice relativo alla closeness
+
+FAM_giant_close <- FAM_giant %>%
+  activate(nodes) %>%
+  mutate(cent_close_g = round(centrality_closeness(mode="all"),5),
+        cent_close_in_g = round(centrality_closeness(mode = "in"),5),
+        cent_close_out_g = round(centrality_closeness(mode = "out"),5))
+
+as.list(FAM_giant_close)$nodes %>%
+  arrange(-cent_close_g) %>%
+  select(id:compartment, cent_close_g, cent_close_in_g, cent_close_out_g) %>%
+  head(30) %>%
+  ggplot(aes(x = reorder(label, cent_close_g), y = cent_close_g, color = compartment)) +
+    geom_segment(aes(xend = reorder(label, cent_close_g), yend = 0)) +
+    geom_point(size = 4) + 
+    coord_flip() + 
+    labs(title = "Metaboliti con closeness centrality alta",
+         subtitle = "Nella componente gigante connessa.",
+         x = "Metabolita", y = "Closeness centrality",
+         color = "Compartimento") +
+    theme_minimal() 
+```
+
+
+
+
+
+### 2.1.3. Betweenness centrality
+I metaboliti con betweenness centrality alta sono molecole cruciali nel passaggio di informazioni nella rete. Infatti, sono molecole che agiscono come ponti nella via metabolica perché sono quelli che compaiono nei cammini minimi che collegano diverse parti del metabolismo. In carenza di questi metaboliti, molte reazioni subiranno un blocco; questo influenzerebbe molto la connettività della rete metabolica, impedendo la continuazione di gran parte delle reazioni.
+```{r}
+as.list(FAM)$nodes %>%
+  arrange(-cent_beet) %>%
+  select(id:compartment, cent_beet) %>%
+  head(30) %>%
+  ggplot(aes(x = reorder(label, cent_beet), y = cent_beet, color = compartment)) +
+    geom_segment(aes(xend = reorder(label, cent_beet), yend = 0)) +
+    geom_point(size = 4) + 
+    coord_flip() + 
+    labs(title = "Metaboliti con betweenness centrality alta",
+         x = "Metabolita", y = "Betweenness centrality",
+         color = "Compartimento") +
+    theme_minimal() 
+```
+
+Tra le molecole con betweenness centrality più alta troviamo l'acqua, CAR, CoA-SH, AMP/ATP, e molte molecole legate a CoA.
+
+Una molecola molto rilevante è CAR (carnitina), la cui prenza risulta fondamentale per la degradazione degli acidi grassi; infatti, essa è coinvolta in uno shuttle (chiamato carnitine shuttle) che trasporta gli acidi grassi all'interno del mitocondrio, dove avviene la loro degradazione. Senza questo shuttle, che è possibile solo in presenza della carnitina, la reazione non può proseguire; pertanto questo metabolita ha un ruolo perfettamente coerente con il risultato dato dall'analisi della betweenness centrality.
+
+Questo ragionamento può spiegare anche la presenza di molecole come AMP, ATP, CoA-SH, NADH, H+ e NAD+ tra i metaboliti con betweenness centrality alta. Infatti, la loro assenza risulta bloccante per la via metabolica in quanto molti cammini minimi (e quindi molte pathway) passano obbligatoriamente attraverso questi metaboliti per poter proseguire la trasformazione dei lipidi.
+
+
+
+### 2.1.4. Ruolo dei metaboliti più rilevanti
+
+```{r warning=FALSE}
+library(ggrepel)
+
+FAM %>%
+  activate(nodes) %>%
+  filter(degree>0) %>%
+  filter(cent_beet>0) %>%
+  as_tibble() %>%
+  ggplot(aes(x = degree, y = cent_beet, color = compartment)) +
+    geom_point(alpha = 0.6, size = 3) +
+    geom_text_repel(
+      aes(label = ifelse(cent_beet > quantile(cent_beet, 0.90), label, NA)),
+      size = 3,
+      max.overlaps = 20,
+      force = 2,       
+      show.legend = FALSE
+    ) +
+    scale_y_log10()+
+    labs(title = "Scatterplot: legame tra grado e betweenness centrality",
+         color = "Compartimento",
+         x="Grado",
+         y="Betweenness centrality") +
+    theme_light()
+```
+
+Il confronto tra il grado dei nodi e la betweenness centrality permette di interpretare il ruolo che svolgono i metaboliti all'interno della rete metabolica.
+
+- I nodi con valori alti per entrambe le metriche sono metaboliti centrali in termini di reazioni in cui sono coinvolti, ma anche importanti per la corretta prosecuzione del pathway. Tra questi si notano in modo molto evidente H2O e H+.
+
+- Una seconda categoria è composta da metaboliti con valori medio-bassi di grado e valori alti di betweenness centrality. Questi sono metaboliti che non sono coinvolti in molte reazioni, ma hanno il ruolo di collo di bottiglia; senza di questi, la reazione non può procedere. Esempi sono CoA-SH, Ac-CoA, CAR, AMP e ATP.
+
+- La maggior parte dei metaboliti invece è caratterizzata da valori bassi per il grado e valori medio-bassi per la betweenness centrality; questo rispecchia la struttura generale delle reti metaboliche.
+
+
+
+
+
+
+### 2.1.5. Correlazione tra le metriche di centralità
+
+Come correlano tra loro le diverse misure di centralità?
+```{r warning=FALSE}
+library(corrplot)
+nodes_matrix <- as.data.frame(as.list(FAM)$nodes)
+nodes_matrix <- nodes_matrix[c("indeg", "outdeg", "degree", "cent_beet")]
+names(nodes_matrix) <- c("In-degree", "Out-degree", "Degree", "Betweenness centrality")
+cor_matrix <- cor(nodes_matrix, use="pairwise.complete.obs") # per gestire i valori NaN
+cor_matrix <- corrplot(cor_matrix, diag=FALSE, type="lower", order="FPC", title="\nCorrelation plot")
+```
+
+
+Indegree e outdegree correlano positivamente, come ci si aspetta, con degree, mentre tra di loro la correlazione è vicina a 0. Questo significa che per un metabolite essere il prodotto di un numero di reazioni non implica che questo debba avere altrettante reazioni in cui è il substrato. Infatti, questo metabolita può avere diverse modalità per essere trasformato in altre sostanze (ad esempio può avere più vie metaboliche tramite cui è prodotto, ma meno vie metaboliche tramtite cui viene trasformato o degradato); inoltre, potrebbe anche trattarsi di un metabolita che viene in parte trasformato e in parte immagazzinato nel corpo. 
+
+La misura di betweenness centrality è positivamente correlata (anche se non fortemente) con il grado. I metaboliti centrali per numero di reazioni in cui sono coinvolti sono anche gli stessi che sono centrali per quante reazioni complesse passano per la produzione di quegli specifici metaboliti.
+
+La misura di closeness centrality non è stata considerata in questo confronto perché, come discusso precedentemente, i suoi valori non sono indicativi in quanto influenzati dalla presenza di diverse componenti connesse.
+
+
+
+
+## 2.2. Percolation
+
+Dopo aver analizzato le misure di centralità biologicamente rilevanti, si può studiare come si comporta la rete nel momento in cui nodi presumibilmente importanti vengono rimossi. Il processo della percolazione è uno strumento utile per capire quanto le misure di centralità siano indicatori dell'importanza dei nodi; infatti, se la rimozione di un nodo giudicato centrale da una misura ha delle conseguenze notevoli sulla topologia della rete, allora questo nodo svolge un ruolo determinante all'interno della rete metabolica.
+
+```{r}
+percolate = function(g, size, d) {
+  giant = vector()
+  c = components(g)
+  giant[1] = max(c$csize)
+  names(d) = 1:length(d)
+  d = sort(d, decreasing=TRUE)
+  vital = as.integer(names(d[1:size]))
+  for (i in 1:size) {
+    c = components(delete_vertices(g, vital[1:i]))
+    giant[i+1] = max(c$csize)
+  }
+  return(giant)
+}
+```
+
+```{r}
+size = vcount(FAM)/2 # resilience
+rand = percolate(FAM, size, d = sample(V(FAM), size))
+deg = percolate(FAM, size, d = degree(FAM))
+bet = percolate(FAM, size, d = betweenness(FAM))
+
+plot(0:size, deg, type = "l", col=1, xlab="Numero di nodi rimossi", ylab="Dimensione della componente gigante",main="Percolation")
+lines(0:size, bet, col=2)
+lines(0:size, rep(vcount(FAM)/2, size+1), lty=2)
+legend(x = "topright", legend = c("degree", "betweenness", "random"), lty = 1, col = 1:3)
+```
+
+Il grado e la betweenness centrality individuano nodi senza i quali la rete si sgretola molto velocemente. Rimuovere questi nodi ha u effetto distruttivo sulla connettività della rete. Questo risultato è coerente con la nozione di betweenness centrality, in quanto nodi che si trovano sui cammini minimi di molte reazioni sono metaboliti tramite cui la reazione deve passare per poter procedere, pertanto nel momento in cui vengono rimossi, la via metabolica si spezza in moduli che non possono più interagire tra di loro. Per quanto riguarda il grado, rimuovere metaboliti che partecipano a molte reazioni equivale a rimuovere le molecole più versatili della rete metabolica, rendendo l'assenza di una molecola difficile da compensare sfruttando cammini alternativi (reazioni alternative per trasformare un substrato in un prodotto). 
+
+In conclusione, la rete metabolica risulta resistente a carenze di metaboliti casuali, mentre carenze di metaboliti centrali non possono essere compensate in modo efficiente. Questo risultato è coerente con il contesto biologico e conferma che la rete biologica è una rete scale-free (come era stato suggerito dall'analisi sulla distribuzione dei gradi). In una rete metabolica, i metaboliti possono essere presenti in quantità ridotte oppure in forme alternative che non possono reagire come nella reazione originale; questo può essere dovuto per esempio a mutazioni genetiche, a pathway precursori, a tossine, a inibitori oppure alla mancata assunzione di alcune sostanze essenziali tramite la dieta. Se questo avviene a livello dei metaboliti meno rilevanti, l'impatto è minimo in quanto la reazione che viene bloccata è periferica o svolge una funzione marginale, e può essere quindi facilmente bypassata.  Al contrario, la presenza di mutazioni genetiche, malattie metaboliche o inibitori enzimatici (o l'assenza di enzimi) che causano la carenza di metaboliti centrali può avere effetti catastrofici sul corretto funzionamento della rete (mancata produzione di energia a partire dai lipidi per esempio causata dall'impedimento del trasporto degli acidi grassi nei mitocondri, mancata sintesi di acidi grassi o di colesterolo), in alcuni casi addirittura letali.
+
+
+
+
+
+
+
+
+
+# 3. Analisi delle reazioni
+
+Per comprendere ancora più a fondo la topologia della rete, un'analisi interessante è quella che riguarda le reazioni presenti nella rete metabolica dei lipidi. Calcoliamo la misura di betweenness centrality sulle reazioni per capire quali sono le reazioni tramite cui passa il flusso della rete, ovvero quelle che sono un passaggio obbligato per poter procedere con il catabolismo o anabolismo.
+
+
+## 3.1. Betweenness centrality sugli archi
+
+```{r}
+FAM %>%
+  ggraph(layout = "graphopt") + 
+  geom_node_point(aes(size=degree, colour = compartment)) +
+  geom_edge_link(aes(alpha=beet),
+                 arrow = arrow(length = unit(1, 'mm'), type = 'open'), end_cap = circle(1, 'mm')) +
+  theme_graph() +
+  theme(legend.position="right", legend.text = element_text(size=7), legend.title = element_text(size=8), legend.key.size = unit(0.3, "cm")) +
+  labs(title = "Betweenness centrality sugli archi",
+       subtitle = "Reazioni che fungono da collo di bottiglia.",
+         color = "Compartimento",
+         size="Grado")+
+  scale_edge_alpha_continuous(name = "Betweenness")
+```
+
+```{r}
+as.list(FAM)$edges %>%
+  arrange(-beet) %>%
+  head(10) 
+```
+
+Dall'analisi del grafico e dall'esplorazione delle reazioni con betweenness alta, possiamo notare che ci sono 3 reazioni in particolari con valori molto più elevati rispetto alle altre. Per capire meglio il loro ruolo, estraiamo anche i metaboliti coinvolti in queste reazioni.
+
+
+```{r}
+from <- as.list(FAM)$edges %>%
+  arrange(-beet) %>%
+  head(3) %>%
+  select(from) %>%
+  pull
+
+to <- as.list(FAM)$edges %>%
+  arrange(-beet) %>%
+  head(3) %>%
+  select(to) %>%
+  pull
+  
+FAM %>% 
+  activate(nodes) %>% 
+  slice(from[1], to[1]) %>%
+  select(id:compartment) %>%
+  as_tibble()
+
+FAM %>% 
+  activate(nodes) %>% 
+  select(id:compartment) %>%
+  slice(from[2], to[2]) %>%
+  as_tibble()
+
+FAM %>% 
+  activate(nodes) %>% 
+  select(id:compartment) %>%
+  slice(from[3], to[3]) %>%
+  as_tibble()
+```
+
+Otteniamo che le 3 reazioni con betweenness centrality più alta sono:
+
+- Exchange of acylcarnitine and carnitine across the inner mitochondrial membrane. Metaboliti coinvolti: CAR [mitochondrial matrix] e CAR [mitochondrial intermembrane space]. Questa reazione è essenziale per il trasporto degli acidi grassi dal citosol al mitocondrio.
+
+- CPT2 converts acylcarnitine to acyl-CoA. Metaboliti coinvolti: CoA-SH e CAR [mitochondrial matrix]. Questa reazione trasforma i grassi in un forma da cui può essere ricavata energia (acyl-CoA).
+
+- ACAA2 tetramer transfers acyl group from Ac-CoA to acyl-CoA forming 3OA-CoA and CoA-SH. Metaboliti coinvolti: CoA-SH e Ac-CoA [mitochondrial matrix]. Questa reazione è chiamata tiolisi e permette di produrre una molecole che può liberare energia passando per il ciclo di Krebs (acetyl-CoA).
+
+Dalla rappresentazione grafica della rete metabolica possiamo notare che le reazioni che corrispondono a passaggi obbligati della rete metabolica sono coinvolte nel passaggio di metaboliti tra il mitocondrio e il citosol. Questo è coerente con la localizzazione di alcuni processi chimici in specifici compartimenti cellulari, e in particolare con il funzionamento dello carnitine shuttle, che trasporta gli acidi grassi all'interno del mitocondrio, dove avviene la loro degradazione.
+
+
+
+
+
+
+## 3.2. Reazioni complesse
+
+
+```{r}
+edges %>%
+  group_by(reaction_label) %>%
+  summarize(count=n()) %>%
+  arrange(-count)
+```
+
+Facendo una statistica sulle reazioni presenti nel data.frame degli archi, si vede che le reazioni sono 231 e che ogni reazione può essere presente più di una volta. Questo succede perché la maggior parte delle reazioni biochimiche coinvolge un gran numero di metaboliti: non sono presenti solo il substrato e il prodotto, ma numerose molecole tra cui enzimi, cofattori, molecole intermedie instabili, regolatori e specie chimiche accessorie ma fondamentali per la riuscita della reazione (ad esempio acqua, protoni, ioni, ATP, NADH). 
+
+Possiamo notare che la maggior parte delle reazioni che coinvolgono più metaboliti è collegata alla trasformazione di molecole derivate da CoA, ovvero Coenzima A. Questo coenzima è un portatore di gruppi acilico e il suo ruolo è quello di cedere o acquisire un gruppo acile a seconda della reazione, permettendo così la trasformazione di altre molecole. Nel contesto del metabolismo dei lipidi, CoA è una molecola essenziale per la loro sintesi e un prodotto della loro demolizione.
+
+
+
+Visualizziamo le 10 reazioni che coinvolgono più metaboliti.
+
+```{r}
+reactions10 <- FAM %>%
+  activate(edges) %>%
+  as_tibble() %>%
+  count(reaction_id, sort = TRUE) %>%
+  slice_head(n = 10) %>%
+  pull(reaction_id)
+
+FAM_group_react <- FAM %>%
+  activate(edges) %>%
+  mutate(reaction_plot = ifelse(reaction_id %in% reactions10, reaction_id, NA)) %>%
+  filter(!is.na(reaction_plot)) %>%
+  activate(nodes) %>%
+  filter(!node_is_isolated()) %>%
+  mutate(conn_react = group_components())
+
+n_clusters <- FAM_group_react %>% 
+  activate(nodes) %>% 
+  as_tibble() %>% 
+  summarise(n = n_distinct(conn_react)) %>% 
+  pull(n)
+
+ggraph(FAM_group_react, layout = "graphopt") +
+  geom_edge_link(aes(colour = reaction_plot), 
+                 arrow = arrow(length = unit(1, 'mm'), type = 'open'),
+                 end_cap = circle(1, 'mm')) +
+  geom_node_point() +
+  geom_node_text(aes(label = label), size = 2, repel = TRUE) +
+  facet_nodes(~conn_react, scales = "free", ncol = 2) + 
+  theme_graph() +
+  theme(legend.position = "right") +
+  labs(title="Reazioni complesse",
+       edge_colour="Reazione")
+```
+
+
+Dall'immagine si può notare come queste reazioni molto complesse coinvolgano una molteplicità di metaboliti, tra cui cofattori e molecole di supporto, e come spesso siano interconnesse con altre reazioni complesse, a formare dei moduli funzionali che collaborano tra di loro in diversi step. In particolare, le 10 reazioni più complesse per numero di metaboliti possono essere divise in 4 componenti connesse, di cui la seconda comprende reazioni anaboliche (sintesi degli acidi grassi), mentre le altre sono coinvolte nel catabolismo dei lipidi.
+
+
+
+
+
+
+
+## 3.3. Compartimento cellulare
+
+Per analizzare la localizzazione delle reazioni all'interno della cellula, viene usata un'heat map confrontanto i compartimenti cellulari coinvolti nel metabolismo. Per il numero di reazioni viene usata la scala logaritmica in modo da poter individuare meglio reazioni che verrebbero "oscurate" dai grandi numeri presenti in alcuni compartimenti.
+
+```{r warning=FALSE}
+FAM %>%
+  activate(edges) %>%
+  mutate(from_comp = .N()$compartment[from],
+         to_comp = .N()$compartment[to]) %>%
+  as_tibble() %>%
+  count(from_comp, to_comp) %>%
+  ggplot(aes(x = factor(from_comp), y = factor(to_comp), fill = n)) +
+    geom_tile(color = "grey20", size = 0.2) +
+    geom_text(aes(label = n), size=3) +
+    scale_fill_gradient(low = "white", high = "red",
+                        trans = "log10", 
+                        limits = c(1, 1000),
+                        breaks = c(1, 10, 100, 1000), 
+                        labels = c(1, 10, 100, 1000)) +
+    labs(title="Heat map - Compartimento cellulare",
+         x = "Compartimentimento (origine)", y = "Compartimentimento (destinazione)", fill = "Numero reazioni") +
+    theme_minimal() +
+    theme(axis.text.x = element_text(angle = 45, vjust = 1, hjust = 1)) 
+```
+
+L'heat map rivela importanti informazioni riguardanti la localizzazione delle reazioni nella cellula. Sulla diagonale si trovano le reazioni che avvengono all'interno di uno stesso compartimento cellulare; si notano subito i compartimenti che sono più coinvolti nel metabolismo dei lipidi, ovvero il citoplasma, il reticolo endoplasmatico e i perossisomi per quanto riguarda la sintesi, e il mitocondrio per quanto riguarda la degradazione. Anche altri compartimenti cellulari risultano coinvolti, sebbene in modo meno impattante.
+
+Fuori dalla diagonale troviamo le reazioni che vanno da un compartimento all'altro, ovvero le reazioni di trasporto. Esempi sono il carnitine shuttle (dal citoplasma al mitocondrio) e reazioni dal citoplasma al reticolo endoplasmatico e viceversa.
+
+Trattandosi si una rete metabolica direzionata, possiamo notare che l'heat map non è simmetrica; infatti, non è detto che il numero di reazioni che vanno da un compartimento a un altro sia lo stesso della direzione opposta. Un esempio è quello del citoplasma e della matrice dei perossisomi; le reazioni dal citoplasma ai perossisomi sono 4, mentre dai perossisomi al citoplasma il numero è 1.
+
+```{r}
+FAM %>%
+  activate(edges) %>%
+  mutate(from_comm = .N()$compartment[from],
+         to_comm = .N()$compartment[to]) %>%
+  as_tibble() %>%
+  count(from_comm, to_comm)
+```
+
+
+
+
+
+
+# 4. Componenti
+
+Successivamente, è stata fatta l'analisi delle componenti connesse.
+
+```{r}
+is_connected(FAM)
+```
+
+La rete metabolica che rappresenta il metabolismo dei lipidi non è fortemente connessa. Pertanto, possiamo analizzare le componenti connesse che la compongono e la sua componente connessa gigante.
+
+
+Prima di tutto individuiamo le componenti connesse. Per una rete metabolica, in cui gli archi sono diretti, si possono individuare le componenti fortemente connesse (se la relazione di equivalenza viene rispettata, in particolare la proprietà di simmetria) oppure le componenti connesse in cui gli archi  vengono considerati ignorando la direzione delle reazioni.
+```{r}
+FAM <-  FAM %>%
+  activate(nodes) %>%
+  mutate(
+         strong_comp = group_components(type = "strong"),
+         weak_comp   = group_components(type = "weak")
+         ) 
+
+FAM %>%
+  activate(nodes) %>%
+  as_tibble() %>%
+  group_by(strong_comp) %>%
+  summarize(count=n())
+
+FAM %>%
+  activate(nodes) %>%
+  as_tibble() %>%
+  group_by(weak_comp) %>%
+  summarize(count=n())
+```
+La rete è composta da 277 componenti fortemente connesse, di cui le prime 4 sono rilevanti ai fini dell'analisi, mentre le altre sono composte da un solo metabolita, pertanto non rivelano informazioni aggiuntive riguardo alla rete metabolica dei lipidi. 
+
+La rete è composta da 9 componenti debolmente connesse, di cui la prima è la componente gigante, mentre le altre sono formate da pochi metaboliti ciascuna; infatti, 7 di queste sono componenti con un numero di archi che non supera i 4.
+
+
+## 4.1. Weak
+
+Analizziamo quindi la componente (debolmente) connessa gigante.
+```{r}
+giant_comp <- FAM %>%
+  activate(nodes) %>%
+  as_tibble() %>%
+  group_by(weak_comp) %>%
+  summarize(count=n()) %>%
+  filter(count == max(count))
+  
+FAM_giant <- FAM %>%
+  activate(nodes) %>%
+  filter(weak_comp == giant_comp$weak_comp)
+```
+
+```{r}
+ggraph(FAM, layout = "graphopt") +
+  geom_edge_link(aes(edge_alpha=beet),
+                 arrow = arrow(length = unit(1, 'mm'), type = 'open'), end_cap = circle(1, 'mm')) + 
+  geom_node_point(aes(size = degree, colour = (weak_comp==giant_comp$weak_comp))) +   
+  scale_colour_manual(values = c("TRUE" = "forestgreen", "FALSE" = "black")) +
+  scale_size_continuous(range = c(0.5, 4)) +
+  theme_graph() +
+  labs(
+      title = "Componente connessa gigante nella rete metabolica",
+      subtitle = "La componente gigante comprende la maggior parte dei nodi (332 su 370)",
+      colour = "Componente connessa", size = "Grado"
+    ) +
+  scale_edge_alpha_continuous(name = "Betweenness") +
+  theme(legend.position="right", legend.text = element_text(size=7), legend.title = element_text(size=8), legend.key.size = unit(0.4, "cm"))
+```
+
+```{r warning=FALSE}
+ggraph(FAM_giant, layout="stress") + 
+  geom_edge_link(aes(alpha=beet),
+                 arrow = arrow(length = unit(1, 'mm'), type = 'open'), end_cap = circle(1, 'mm')) +
+  geom_node_point(aes(size=degree, colour=compartment)) +
+  geom_node_text(aes(label = ifelse(degree > 20, label, NA)),
+                 repel = TRUE,
+                 size = 2) + 
+  scale_size_continuous(range = c(0.5, 2)) +
+  theme_graph() +
+  labs(
+      title = "Componente connessa gigante",
+      subtitle = "La componente connessa include metaboliti in diversi compartimenti cellulari.",
+      colour = "Compartimento cellulare", size = "Grado"
+    ) +
+  scale_edge_alpha_continuous(name = "Betweenness") +
+  theme(legend.position="right", legend.text = element_text(size=7), legend.title = element_text(size=8), legend.key.size = unit(0.4, "cm"))
+```
+
+
+
+## 4.2. Strong
+
+```{r}
+big_s_comp <- FAM %>%
+  activate(nodes) %>%
+  as_tibble() %>%
+  group_by(strong_comp) %>%
+  summarize(count=n()) %>%
+  head(4)
+
+FAM_not_giant <- FAM %>%
+  activate(nodes) %>%
+  filter(strong_comp %in% big_s_comp$strong_comp)
+
+ggraph(FAM_not_giant, layout = "graphopt") +
+  geom_edge_link(aes(alpha=beet),
+                 arrow = arrow(length = unit(1, 'mm'), type = 'open'), end_cap = circle(1, 'mm')) +
+  geom_node_point(aes(colour=compartment)) +
+  facet_nodes(~strong_comp, scales = "free") + 
+  geom_node_text(aes(label = label), repel=TRUE, size = 2, max.overlaps = 5) +
+  theme_graph() +
+  labs(
+      title = "Componenti fortemente connesse",
+      colour = "Compartimento cellulare"
+    ) +
+  scale_edge_alpha_continuous(name = "Betweenness") +
+  theme(legend.position="right", legend.text = element_text(size=7), legend.title = element_text(size=8), legend.key.size = unit(0.4, "cm"))
+```
+
+Le componenti fortemente connesse possono corrispondere a moduli fuzionali della rete metabolica che sono metabolismi di specifiche categorie di lipidi.
+
+
+
+
+
+# 5. Componenti biconnesse
+
+Nei pathway metabolici un aspetto molto interessante è che spesso non esiste un solo modo di trasformare un metabolita in un altro, ma esistono reazioni alternative. Questa caratteristica può essere investigata tramite l'analisi delle componenti biconnesse, che permette di individuare gli insiemi di nodi che sono tra di loro raggiungibili tramite almeno 2 cammini indipendenti. A livello biologico, la presenza di zone più robuste è fondamentale per l'adattamento a diverse condizioni e malattie o carenze. Infatti, se per esempio una mutazione genetica impedisce il corretto funzionamento di una reazione, l'esistenza di una reazione alternativa permette di compensare questa mancanza e di continuare con le reazioni successive. Al contrario, se non esiste un altro modo di produrre un metabolita necessario per le reazioni seguenti, allora il metabolismo si blocca, con conseguenze disastrose o fatali.
+
+Nell'analisi delle componenti biconnesse, viene fatta l'assunzione di bidirezionalità delle reazioni. Infatti, la funzione `group_biconnected_component` non considera la direzione degli archi. I risultati ottenuti andranno quindi interpretati considerando che, per ogni reazione diretta nel metabolismo, esista anche la sua reazione inversa; questo non è sempre vero nel metabolismo, e la maggior parte delle volte, se esiste una reazione in una direzione, quella inversa sarà catalizzata da un enzima diverso. 
+
+```{r}
+FAM <-  FAM %>%
+  activate(edges) %>%
+  mutate(bicomponent = group_biconnected_component()) 
+
+FAM %>%
+  activate(edges) %>%
+  as_tibble() %>%
+  group_by(bicomponent) %>%
+  summarize(count=n())
+```
+
+Il metabolismo dei lipidi è composto da 54 componenti biconnesse, la cui dimensione è identificata dal numero di archi. Le due componenti più grandi sono composte da 931 e 231 archi rispettivamente, mentre le successive sono nettamente inferiori in dimensione.
+
+Analizziamo le bicomponenti più grandi, le prime 13,escludendo quelle composte da un solo arco (e quindi da due nodi). 
+
+```{r}
+biggest_bicomp <- FAM %>%
+  activate(edges) %>%
+  as_tibble() %>%
+  count(bicomponent, sort = TRUE) %>%
+  slice_max(n, n = 13) %>% 
+  pull(bicomponent)
+
+bicomp1234 <- FAM %>%
+  activate(edges) %>%
+  as_tibble() %>%
+  count(bicomponent, sort = TRUE) %>%
+  slice_max(n, n = 4) %>% 
+  pull(bicomponent)
+
+FAM_bicomp <- FAM %>%
+  activate(edges) %>%
+  filter(bicomponent %in% bicomp1234) %>%
+  activate(nodes) %>%
+  filter(!node_is_isolated())
+
+
+ggraph(FAM_bicomp, layout = "graphopt") +
+  geom_edge_link(
+                 arrow = arrow(length = unit(1, 'mm'), type = 'open'), end_cap = circle(1, 'mm')) +
+  geom_node_point(aes(colour=compartment), size=0.1) +
+  facet_edges(~bicomponent, scales = "free") + 
+  #geom_node_text(aes(label = label), repel=TRUE, size = 2, max.overlaps = 5) +
+  theme_graph() +
+  labs(
+      title = "Componenti biconnesse",
+      colour = "Compartimento cellulare"
+    ) +
+  #scale_edge_alpha_continuous(name = "Betweenness") +
+  theme(legend.position="right", legend.text = element_text(size=7), legend.title = element_text(size=8), legend.key.size = unit(0.4, "cm"))
+
+
+####
+
+bicomp_1 <- FAM %>%
+  activate(edges) %>%
+  filter(bicomponent == biggest_bicomp[1]) %>%
+  activate(nodes) %>%
+  filter(!node_is_isolated())
+
+bicomp_2 <- FAM %>%
+  activate(edges) %>%
+  filter(bicomponent == biggest_bicomp[2]) %>%
+  activate(nodes) %>%
+  filter(!node_is_isolated())
+
+bicomp_3 <- FAM %>%
+  activate(edges) %>%
+  filter(bicomponent == biggest_bicomp[3]) %>%
+  activate(nodes) %>%
+  filter(!node_is_isolated())
+
+bicomp_4 <- FAM %>%
+  activate(edges) %>%
+  filter(bicomponent == biggest_bicomp[4]) %>%
+  activate(nodes) %>%
+  filter(!node_is_isolated())
+
+# Numero di nodi
+vcount(bicomp_1)
+vcount(bicomp_2)
+vcount(bicomp_3)
+vcount(bicomp_4)
+```
+
+Le 4 bicomponenti connesse più grandi sono composte quindi da:
+
+- 931 archi e 214 nodi;
+
+- 231 archi e 62 nodi;
+
+- 16 archi e 9 nodi;
+
+- 12 archi e 7 nodi.
+
+
+Visualizziamo queste 4 bicomponenti connesse.
+```{r}
+ggraph(bicomp_1, layout="graphopt") +
+  geom_edge_link(aes(alpha=beet),
+                 arrow = arrow(length = unit(1, 'mm'), type = 'open'), end_cap = circle(1, 'mm')) +
+  geom_node_point(aes(colour=compartment)) + 
+  theme_graph() +
+  geom_node_text(aes(label = label), size = 2, repel=TRUE) +
+  labs(
+      title = "Bicomponente connessa 1",
+      colour = "Compartimento cellulare",
+      subtitle = "931 archi e 214 nodi",
+    ) +
+  scale_edge_alpha_continuous(name = "Betweenness") +
+  theme(legend.position="right", legend.text = element_text(size=7), legend.title = element_text(size=8), legend.key.size = unit(0.4, "cm"))
+
+ggraph(bicomp_2, layout="graphopt") +
+  geom_edge_link(aes(alpha=beet),
+                 arrow = arrow(length = unit(1, 'mm'), type = 'open'), end_cap = circle(1, 'mm')) + 
+  geom_node_point(aes(colour=compartment)) + 
+  theme_graph() +
+  geom_node_text(aes(label = label), size = 2, repel=TRUE) +
+  labs(
+      title = "Bicomponente connessa 2",
+      colour = "Compartimento cellulare",
+      subtitle = "231 archi e 62 nodi"
+    ) +
+  scale_edge_alpha_continuous(name = "Betweenness") +
+  theme(legend.position="right", legend.text = element_text(size=7), legend.title = element_text(size=8), legend.key.size = unit(0.4, "cm"))
+
+ggraph(bicomp_3, layout="graphopt") + 
+  geom_edge_link(aes(alpha=beet),
+                 arrow = arrow(length = unit(1, 'mm'), type = 'open'), end_cap = circle(1, 'mm')) + 
+  geom_node_point(aes(colour=compartment)) + 
+  theme_graph() + 
+  geom_node_text(aes(label = label), size = 2, repel=TRUE) +
+  labs(
+      title = "Bicomponente connessa 3",
+      colour = "Compartimento cellulare",
+      subtitle = "16 archi e 9 nodi"
+    ) +
+  scale_edge_alpha_continuous(name = "Betweenness") +
+  theme(legend.position="right", legend.text = element_text(size=7), legend.title = element_text(size=8), legend.key.size = unit(0.4, "cm"))
+
+ggraph(bicomp_4, layout="graphopt") + 
+  geom_edge_link(aes(alpha=beet),
+                 arrow = arrow(length = unit(1, 'mm'), type = 'open'), end_cap = circle(1, 'mm')) + 
+  geom_node_point(aes(colour=compartment)) + 
+  theme_graph() +
+  geom_node_text(aes(label = label), size = 2, repel=TRUE) +
+  labs(
+      title = "Bicomponente connessa 4",
+      colour = "Compartimento cellulare",
+      subtitle = "12 archi e 7 nodi."
+    ) +
+  scale_edge_alpha_continuous(name = "Betweenness") +
+  theme(legend.position="right", legend.text = element_text(size=7), legend.title = element_text(size=8), legend.key.size = unit(0.4, "cm"))
+```
+
+
+
+# 6. Small world
+
+Per concludere, è interessante calcolare il diametro e la distanza media della rete metabolica. 
+
+```{r}
+FAM %>%
+  as_tibble() %>% 
+  summarise(
+    mean_dist = with_graph(FAM, graph_mean_dist()), 
+    diameter  = with_graph(FAM, graph_diameter()) 
+  )
+```
+
+21 rappresenta la lunghezza del cammino minimo più lungo, quindi il pathway che è formato da più reazioni per trasformare un metabolita in un altro. Di maggior interesse è la misura della distanza media tra tutte le coppie di metaboliti nella rete; infatti, possiamo notare che anche in questa rete è presente l'effetto small-world, in quanto il  numero medio di reazioni per trasformare un metabolita in un altro è 6.6, valore molto piccolo se confrontato con il numero di nodi della rete (370).
+
+
+
+
+# 7. Conclusione
+
+Gli strumenti di analisi dei grafi sono risultati molto utili per indagare alcuni aspetti topologici e alcune caratteristiche del grafo che hanno trovato riscontro nel contesto biologico del metabolismo dei lipidi. In particolare, è stato possibile individuare i metaboliti con ruolo centrale nel metabolismo, tali che, se rimossi, la connettività della rete viene demolita velocemente. Inoltre, indagando la funzione delle reazioni metaboliche, sono risultate di grande importanza alcune reazioni che rivestono il ruolo di colli di bottiglia, rivelandosi quindi essenziali per l'intero metabolismo. Grazie all'analisi delle reazioni è stato possibile anche studiare la loro localizzazione all'interno della cellula e comprendere come questo influenzi la rete metabolica. Un altro importante aspetto è quello delle reazioni alternative, che permettono di compensare eventuali scompensi dovuti a mutazioni genetiche o malattie metaboliche. 
+
+In conclusione, ritengo che l'applicazione di metodi di analisi dei network alla rete del metabolismo dei lipidi abbia rivelato importanti informazioni riguardo al funzionamento della via metabolica e possa essere approfondito per supportare lo sviluppo di terapie mirate per la cura di malattie metaboliche.
+
+
+
+
+
+

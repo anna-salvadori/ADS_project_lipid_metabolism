@@ -1,0 +1,1279 @@
+from,to,reaction_id,reaction_label
+species_77360,species_113529,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_29374,species_113529,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_113526,species_113529,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_113521,species_113529,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_113596,species_113529,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_77360,species_113559,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_29374,species_113559,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_113526,species_113559,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_113521,species_113559,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_113596,species_113559,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_77360,species_29362,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_29374,species_29362,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_113526,species_29362,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_113521,species_29362,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_113596,species_29362,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_77360,species_31649,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_29374,species_31649,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_113526,species_31649,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_113521,species_31649,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_113596,species_31649,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_77360,species_109986,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_29374,species_109986,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_113526,species_109986,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_113521,species_109986,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_113596,species_109986,reaction_109342,"Trans,cis-lauro-2,6-dienoyl-CoA is converted to cis,cis-3,6- 4-cis-decenoyl-CoA by one cycle of beta-oxidation"
+species_113521,species_77251,reaction_77314,Crotonoyl-CoA+H2O<=>(S)-3-Hydroxybutanoyl-CoA
+species_77313,species_77251,reaction_77314,Crotonoyl-CoA+H2O<=>(S)-3-Hydroxybutanoyl-CoA
+species_77358,species_77360,reaction_109338,"Isomerization of cis,cis-3,6-Dodecadienoyl-CoA to form trans,cis-Lauro-2,6-dienoyl-CoA"
+species_193465,species_389536,reaction_977317,malonyl-CoA is decarboxylated to acetyl-CoA in peroxisome
+species_977323,species_389536,reaction_977317,malonyl-CoA is decarboxylated to acetyl-CoA in peroxisome
+species_193465,species_353123,reaction_977317,malonyl-CoA is decarboxylated to acetyl-CoA in peroxisome
+species_977323,species_353123,reaction_977317,malonyl-CoA is decarboxylated to acetyl-CoA in peroxisome
+species_265283,species_265287,reaction_265295,Prostaglandin E synthase isomerizes PGH2 to PGE2
+species_390294,species_390287,reaction_390291,acetyl-CoA + carnitine => acetylcarnitine + CoASH
+species_353123,species_390287,reaction_390291,acetyl-CoA + carnitine => acetylcarnitine + CoASH
+species_390294,species_193514,reaction_390291,acetyl-CoA + carnitine => acetylcarnitine + CoASH
+species_353123,species_193514,reaction_390291,acetyl-CoA + carnitine => acetylcarnitine + CoASH
+species_9971105,species_9971103,reaction_200410,CPT2 converts acylcarnitine to acyl-CoA
+species_29374,species_9971103,reaction_200410,CPT2 converts acylcarnitine to acyl-CoA
+species_9971105,species_201023,reaction_200410,CPT2 converts acylcarnitine to acyl-CoA
+species_29374,species_201023,reaction_200410,CPT2 converts acylcarnitine to acyl-CoA
+species_192172,species_5696412,reaction_5696424,"AWAT1 transfers acyl group from acyl-CoA to ARACOH, forming wax esters"
+species_5696426,species_5696412,reaction_5696424,"AWAT1 transfers acyl group from acyl-CoA to ARACOH, forming wax esters"
+species_192172,species_162743,reaction_5696424,"AWAT1 transfers acyl group from acyl-CoA to ARACOH, forming wax esters"
+species_5696426,species_162743,reaction_5696424,"AWAT1 transfers acyl group from acyl-CoA to ARACOH, forming wax esters"
+species_70106,species_76194,reaction_548800,"ELOVL1,2,3,5 elongate AA-CoA and Mal-CoA to 3ODCT-CoA"
+species_548819,species_76194,reaction_548800,"ELOVL1,2,3,5 elongate AA-CoA and Mal-CoA to 3ODCT-CoA"
+species_29508,species_76194,reaction_548800,"ELOVL1,2,3,5 elongate AA-CoA and Mal-CoA to 3ODCT-CoA"
+species_70106,species_548816,reaction_548800,"ELOVL1,2,3,5 elongate AA-CoA and Mal-CoA to 3ODCT-CoA"
+species_548819,species_548816,reaction_548800,"ELOVL1,2,3,5 elongate AA-CoA and Mal-CoA to 3ODCT-CoA"
+species_29508,species_548816,reaction_548800,"ELOVL1,2,3,5 elongate AA-CoA and Mal-CoA to 3ODCT-CoA"
+species_70106,species_113528,reaction_548800,"ELOVL1,2,3,5 elongate AA-CoA and Mal-CoA to 3ODCT-CoA"
+species_548819,species_113528,reaction_548800,"ELOVL1,2,3,5 elongate AA-CoA and Mal-CoA to 3ODCT-CoA"
+species_29508,species_113528,reaction_548800,"ELOVL1,2,3,5 elongate AA-CoA and Mal-CoA to 3ODCT-CoA"
+species_111627,species_29370,reaction_8876889,Btn-ACACB:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_76183,species_29370,reaction_8876889,Btn-ACACB:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_113592,species_29370,reaction_8876889,Btn-ACACB:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_111627,species_70106,reaction_8876889,Btn-ACACB:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_76183,species_70106,reaction_8876889,Btn-ACACB:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_113592,species_70106,reaction_8876889,Btn-ACACB:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_111627,species_29372,reaction_8876889,Btn-ACACB:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_76183,species_29372,reaction_8876889,Btn-ACACB:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_113592,species_29372,reaction_8876889,Btn-ACACB:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_111627,species_29508,reaction_8876889,Btn-ACACB:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_76183,species_29508,reaction_8876889,Btn-ACACB:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_113592,species_29508,reaction_8876889,Btn-ACACB:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_2046066,species_162743,reaction_2046083,Elongation of arachidonyl-CoA to docosatetraenoyl-CoA
+species_2046053,species_162743,reaction_2046083,Elongation of arachidonyl-CoA to docosatetraenoyl-CoA
+species_113601,species_162743,reaction_2046083,Elongation of arachidonyl-CoA to docosatetraenoyl-CoA
+species_2046066,species_2046060,reaction_2046083,Elongation of arachidonyl-CoA to docosatetraenoyl-CoA
+species_2046053,species_2046060,reaction_2046083,Elongation of arachidonyl-CoA to docosatetraenoyl-CoA
+species_113601,species_2046060,reaction_2046083,Elongation of arachidonyl-CoA to docosatetraenoyl-CoA
+species_2046066,species_113519,reaction_2046083,Elongation of arachidonyl-CoA to docosatetraenoyl-CoA
+species_2046053,species_113519,reaction_2046083,Elongation of arachidonyl-CoA to docosatetraenoyl-CoA
+species_113601,species_113519,reaction_2046083,Elongation of arachidonyl-CoA to docosatetraenoyl-CoA
+species_2046066,species_159751,reaction_2046083,Elongation of arachidonyl-CoA to docosatetraenoyl-CoA
+species_2046053,species_159751,reaction_2046083,Elongation of arachidonyl-CoA to docosatetraenoyl-CoA
+species_113601,species_159751,reaction_2046083,Elongation of arachidonyl-CoA to docosatetraenoyl-CoA
+species_192307,species_193465,reaction_390251,HSD17B4 dehydrogenates 3-hydroxyhexacosanoyl-CoA
+species_390248,species_193465,reaction_390251,HSD17B4 dehydrogenates 3-hydroxyhexacosanoyl-CoA
+species_192307,species_390241,reaction_390251,HSD17B4 dehydrogenates 3-hydroxyhexacosanoyl-CoA
+species_390248,species_390241,reaction_390251,HSD17B4 dehydrogenates 3-hydroxyhexacosanoyl-CoA
+species_192307,species_192305,reaction_390251,HSD17B4 dehydrogenates 3-hydroxyhexacosanoyl-CoA
+species_390248,species_192305,reaction_390251,HSD17B4 dehydrogenates 3-hydroxyhexacosanoyl-CoA
+species_140491,species_9716835,reaction_9716838,"PTGS1,2 dimers bind PTGS Inhibitors"
+species_9716837,species_9716835,reaction_9716838,"PTGS1,2 dimers bind PTGS Inhibitors"
+species_428986,species_9716835,reaction_9716838,"PTGS1,2 dimers bind PTGS Inhibitors"
+species_140491,species_9716834,reaction_9716838,"PTGS1,2 dimers bind PTGS Inhibitors"
+species_9716837,species_9716834,reaction_9716838,"PTGS1,2 dimers bind PTGS Inhibitors"
+species_428986,species_9716834,reaction_9716838,"PTGS1,2 dimers bind PTGS Inhibitors"
+species_113535,species_389894,reaction_389889,"ACOX2:FAD, ACOXL:FAD oxidise (2S)-pristanoyl-CoA to trans-2,3-dehydropristanoyl-CoA"
+species_389893,species_389894,reaction_389889,"ACOX2:FAD, ACOXL:FAD oxidise (2S)-pristanoyl-CoA to trans-2,3-dehydropristanoyl-CoA"
+species_113535,species_113575,reaction_389889,"ACOX2:FAD, ACOXL:FAD oxidise (2S)-pristanoyl-CoA to trans-2,3-dehydropristanoyl-CoA"
+species_389893,species_113575,reaction_389889,"ACOX2:FAD, ACOXL:FAD oxidise (2S)-pristanoyl-CoA to trans-2,3-dehydropristanoyl-CoA"
+species_2161582,species_2142676,reaction_2161790,20cooh-LTB4 is converted to 18cooh-LTB4
+species_389620,species_76577,reaction_389652,PMP34-mediated exchange of cytosolic ATP for peroxisomal AMP
+species_113592,species_76577,reaction_389652,PMP34-mediated exchange of cytosolic ATP for peroxisomal AMP
+species_389620,species_389573,reaction_389652,PMP34-mediated exchange of cytosolic ATP for peroxisomal AMP
+species_113592,species_389573,reaction_389652,PMP34-mediated exchange of cytosolic ATP for peroxisomal AMP
+species_2142790,species_8942209,reaction_8942208,ALOXE3 isomerises 12R-HpETE to HXA3
+species_1605715,species_6785219,reaction_5690517,PPT1 hydrolyses palmitoylated proteins
+species_5690533,species_6785219,reaction_5690517,PPT1 hydrolyses palmitoylated proteins
+species_1605715,species_428040,reaction_5690517,PPT1 hydrolyses palmitoylated proteins
+species_5690533,species_428040,reaction_5690517,PPT1 hydrolyses palmitoylated proteins
+species_1605715,species_5690516,reaction_5690517,PPT1 hydrolyses palmitoylated proteins
+species_5690533,species_5690516,reaction_5690517,PPT1 hydrolyses palmitoylated proteins
+species_30138,species_2161634,reaction_2161620,PGH2 is isomerised to PGD2 by PTGDS
+species_156540,species_2142836,reaction_2161814,Arachidonate is hydroxylated to 19-HETE by CYP(2)
+species_113601,species_2142836,reaction_2161814,Arachidonate is hydroxylated to 19-HETE by CYP(2)
+species_140356,species_2142836,reaction_2161814,Arachidonate is hydroxylated to 19-HETE by CYP(2)
+species_113534,species_2142836,reaction_2161814,Arachidonate is hydroxylated to 19-HETE by CYP(2)
+species_156540,species_113564,reaction_2161814,Arachidonate is hydroxylated to 19-HETE by CYP(2)
+species_113601,species_113564,reaction_2161814,Arachidonate is hydroxylated to 19-HETE by CYP(2)
+species_140356,species_113564,reaction_2161814,Arachidonate is hydroxylated to 19-HETE by CYP(2)
+species_113534,species_113564,reaction_2161814,Arachidonate is hydroxylated to 19-HETE by CYP(2)
+species_156540,species_113519,reaction_2161814,Arachidonate is hydroxylated to 19-HETE by CYP(2)
+species_113601,species_113519,reaction_2161814,Arachidonate is hydroxylated to 19-HETE by CYP(2)
+species_140356,species_113519,reaction_2161814,Arachidonate is hydroxylated to 19-HETE by CYP(2)
+species_113534,species_113519,reaction_2161814,Arachidonate is hydroxylated to 19-HETE by CYP(2)
+species_70106,species_29356,reaction_2161951,Arachidonate is oxidised to 15R-HETE by Acetyl-PTGS2
+species_29364,species_29356,reaction_2161951,Arachidonate is oxidised to 15R-HETE by Acetyl-PTGS2
+species_29368,species_29356,reaction_2161951,Arachidonate is oxidised to 15R-HETE by Acetyl-PTGS2
+species_29768,species_29356,reaction_2161951,Arachidonate is oxidised to 15R-HETE by Acetyl-PTGS2
+species_70106,species_2142738,reaction_2161951,Arachidonate is oxidised to 15R-HETE by Acetyl-PTGS2
+species_29364,species_2142738,reaction_2161951,Arachidonate is oxidised to 15R-HETE by Acetyl-PTGS2
+species_29368,species_2142738,reaction_2161951,Arachidonate is oxidised to 15R-HETE by Acetyl-PTGS2
+species_29768,species_2142738,reaction_2161951,Arachidonate is oxidised to 15R-HETE by Acetyl-PTGS2
+species_70106,species_29366,reaction_2161951,Arachidonate is oxidised to 15R-HETE by Acetyl-PTGS2
+species_29364,species_29366,reaction_2161951,Arachidonate is oxidised to 15R-HETE by Acetyl-PTGS2
+species_29368,species_29366,reaction_2161951,Arachidonate is oxidised to 15R-HETE by Acetyl-PTGS2
+species_29768,species_29366,reaction_2161951,Arachidonate is oxidised to 15R-HETE by Acetyl-PTGS2
+species_194697,species_2046042,reaction_2046096,Desaturation of Linoleoyl-CoA to gamma-linolenoyl-CoA
+species_2046063,species_2046042,reaction_2046096,Desaturation of Linoleoyl-CoA to gamma-linolenoyl-CoA
+species_113534,species_2046042,reaction_2046096,Desaturation of Linoleoyl-CoA to gamma-linolenoyl-CoA
+species_194697,species_194653,reaction_2046096,Desaturation of Linoleoyl-CoA to gamma-linolenoyl-CoA
+species_2046063,species_194653,reaction_2046096,Desaturation of Linoleoyl-CoA to gamma-linolenoyl-CoA
+species_113534,species_194653,reaction_2046096,Desaturation of Linoleoyl-CoA to gamma-linolenoyl-CoA
+species_194697,species_113519,reaction_2046096,Desaturation of Linoleoyl-CoA to gamma-linolenoyl-CoA
+species_2046063,species_113519,reaction_2046096,Desaturation of Linoleoyl-CoA to gamma-linolenoyl-CoA
+species_113534,species_113519,reaction_2046096,Desaturation of Linoleoyl-CoA to gamma-linolenoyl-CoA
+species_211579,species_5228339,reaction_2046093,Translocation of tetracosapentaenoyl-CoA to peroxisomes
+species_2046050,species_5228339,reaction_2046093,Translocation of tetracosapentaenoyl-CoA to peroxisomes
+species_211579,species_211606,reaction_2046093,Translocation of tetracosapentaenoyl-CoA to peroxisomes
+species_2046050,species_211606,reaction_2046093,Translocation of tetracosapentaenoyl-CoA to peroxisomes
+species_211579,species_2046055,reaction_2046093,Translocation of tetracosapentaenoyl-CoA to peroxisomes
+species_2046050,species_2046055,reaction_2046093,Translocation of tetracosapentaenoyl-CoA to peroxisomes
+species_113559,species_8874749,reaction_8874745,ACAA2 tetramer transfers acyl group from Ac-CoA to acyl-CoA forming 3OA-CoA and CoA-SH
+species_1524038,species_8874749,reaction_8874745,ACAA2 tetramer transfers acyl group from Ac-CoA to acyl-CoA forming 3OA-CoA and CoA-SH
+species_113559,species_29374,reaction_8874745,ACAA2 tetramer transfers acyl group from Ac-CoA to acyl-CoA forming 3OA-CoA and CoA-SH
+species_1524038,species_29374,reaction_8874745,ACAA2 tetramer transfers acyl group from Ac-CoA to acyl-CoA forming 3OA-CoA and CoA-SH
+species_140491,species_9716835,reaction_9716836,PTGS2 dimer binds PTGS inhibitors
+species_9716837,species_9716835,reaction_9716836,PTGS2 dimer binds PTGS inhibitors
+species_265281,species_2142772,reaction_2162019,LTA4 is converted to EXA4 by ALOX15
+species_1605715,species_1678675,reaction_5690046,PPT2 hydrolyses PALMCoA to PALM
+species_5690537,species_1678675,reaction_5690046,PPT2 hydrolyses PALMCoA to PALM
+species_1605715,species_428040,reaction_5690046,PPT2 hydrolyses PALMCoA to PALM
+species_5690537,species_428040,reaction_5690046,PPT2 hydrolyses PALMCoA to PALM
+species_1605715,species_5690516,reaction_5690046,PPT2 hydrolyses PALMCoA to PALM
+species_5690537,species_5690516,reaction_5690046,PPT2 hydrolyses PALMCoA to PALM
+species_192307,species_193465,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_113535,species_193465,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_390246,species_193465,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_193514,species_193465,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_141343,species_193465,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_192307,species_390303,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_113535,species_390303,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_390246,species_390303,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_193514,species_390303,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_141343,species_390303,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_192307,species_113575,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_113535,species_113575,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_390246,species_113575,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_193514,species_113575,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_141343,species_113575,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_192307,species_192305,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_113535,species_192305,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_390246,species_192305,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_193514,species_192305,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_141343,species_192305,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_192307,species_353123,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_113535,species_353123,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_390246,species_353123,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_193514,species_353123,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_141343,species_353123,reaction_390302,Beta-oxidation of tetradecenoyl-CoA to octanoyl-CoA
+species_77253,species_77308,reaction_77309,3-Oxododecanoyl-CoA+CoA-SH<=>Decanoyl-CoA
+species_29374,species_77308,reaction_77309,3-Oxododecanoyl-CoA+CoA-SH<=>Decanoyl-CoA
+species_77253,species_113559,reaction_77309,3-Oxododecanoyl-CoA+CoA-SH<=>Decanoyl-CoA
+species_29374,species_113559,reaction_77309,3-Oxododecanoyl-CoA+CoA-SH<=>Decanoyl-CoA
+species_29368,species_266010,reaction_265296,Arachidonate is oxidised to 5S-HpETE by ALOX5
+species_29768,species_266010,reaction_265296,Arachidonate is oxidised to 5S-HpETE by ALOX5
+species_29374,species_77326,reaction_77329,3-Oxooctanoyl-CoA+CoA-SH<=>Hexanoyl-CoA
+species_77328,species_77326,reaction_77329,3-Oxooctanoyl-CoA+CoA-SH<=>Hexanoyl-CoA
+species_29374,species_113559,reaction_77329,3-Oxooctanoyl-CoA+CoA-SH<=>Hexanoyl-CoA
+species_77328,species_113559,reaction_77329,3-Oxooctanoyl-CoA+CoA-SH<=>Hexanoyl-CoA
+species_109276,species_266029,reaction_266012,LTD4 is converted to LTE4 by DPEP1/2
+species_266074,species_266029,reaction_266012,LTD4 is converted to LTE4 by DPEP1/2
+species_109276,species_266033,reaction_266012,LTD4 is converted to LTE4 by DPEP1/2
+species_266074,species_266033,reaction_266012,LTD4 is converted to LTE4 by DPEP1/2
+species_111627,species_29370,reaction_200555,Formation of Malonyl-CoA from Acetyl-CoA (liver)
+species_76183,species_29370,reaction_200555,Formation of Malonyl-CoA from Acetyl-CoA (liver)
+species_113592,species_29370,reaction_200555,Formation of Malonyl-CoA from Acetyl-CoA (liver)
+species_111627,species_70106,reaction_200555,Formation of Malonyl-CoA from Acetyl-CoA (liver)
+species_76183,species_70106,reaction_200555,Formation of Malonyl-CoA from Acetyl-CoA (liver)
+species_113592,species_70106,reaction_200555,Formation of Malonyl-CoA from Acetyl-CoA (liver)
+species_111627,species_29372,reaction_200555,Formation of Malonyl-CoA from Acetyl-CoA (liver)
+species_76183,species_29372,reaction_200555,Formation of Malonyl-CoA from Acetyl-CoA (liver)
+species_113592,species_29372,reaction_200555,Formation of Malonyl-CoA from Acetyl-CoA (liver)
+species_111627,species_29508,reaction_200555,Formation of Malonyl-CoA from Acetyl-CoA (liver)
+species_76183,species_29508,reaction_200555,Formation of Malonyl-CoA from Acetyl-CoA (liver)
+species_113592,species_29508,reaction_200555,Formation of Malonyl-CoA from Acetyl-CoA (liver)
+species_8867326,species_8867329,reaction_8866941,MID1IP1 binds THRSP
+species_8867328,species_8867329,reaction_8866941,MID1IP1 binds THRSP
+species_443890,species_194697,reaction_2161732,TXB2 is converted to 11dh-TXB2 by TXDH
+species_194653,species_194697,reaction_2161732,TXB2 is converted to 11dh-TXB2 by TXDH
+species_443890,species_2142828,reaction_2161732,TXB2 is converted to 11dh-TXB2 by TXDH
+species_194653,species_2142828,reaction_2161732,TXB2 is converted to 11dh-TXB2 by TXDH
+species_443890,species_156540,reaction_2161732,TXB2 is converted to 11dh-TXB2 by TXDH
+species_194653,species_156540,reaction_2161732,TXB2 is converted to 11dh-TXB2 by TXDH
+species_29368,species_2142811,reaction_2161964,Arachidonate is oxidised to 12S-HpETE by ALOX12/15
+species_29768,species_2142811,reaction_2161964,Arachidonate is oxidised to 12S-HpETE by ALOX12/15
+species_113521,species_77341,reaction_77344,trans-Dec-2-enoyl-CoA+H2O<=>(S)-Hydroxydecanoyl-CoA
+species_77343,species_77341,reaction_77344,trans-Dec-2-enoyl-CoA+H2O<=>(S)-Hydroxydecanoyl-CoA
+species_193514,species_389593,reaction_389622,phytanate + CoA-SH + ATP => phytanoyl-CoA + AMP + pyrophosphate
+species_389573,species_389593,reaction_389622,phytanate + CoA-SH + ATP => phytanoyl-CoA + AMP + pyrophosphate
+species_389596,species_389593,reaction_389622,phytanate + CoA-SH + ATP => phytanoyl-CoA + AMP + pyrophosphate
+species_193514,species_389620,reaction_389622,phytanate + CoA-SH + ATP => phytanoyl-CoA + AMP + pyrophosphate
+species_389573,species_389620,reaction_389622,phytanate + CoA-SH + ATP => phytanoyl-CoA + AMP + pyrophosphate
+species_389596,species_389620,reaction_389622,phytanate + CoA-SH + ATP => phytanoyl-CoA + AMP + pyrophosphate
+species_193514,species_389615,reaction_389622,phytanate + CoA-SH + ATP => phytanoyl-CoA + AMP + pyrophosphate
+species_389573,species_389615,reaction_389622,phytanate + CoA-SH + ATP => phytanoyl-CoA + AMP + pyrophosphate
+species_389596,species_389615,reaction_389622,phytanate + CoA-SH + ATP => phytanoyl-CoA + AMP + pyrophosphate
+species_2066767,species_2066766,reaction_2066778,Hydration of delta2-tetracosaheptaenoyl-CoA to 3-hydroxy tetracosahexaenoyl-CoA
+species_141343,species_2066766,reaction_2066778,Hydration of delta2-tetracosaheptaenoyl-CoA to 3-hydroxy tetracosahexaenoyl-CoA
+species_2066762,species_2066765,reaction_2066788,Formation of DHA-CoA catalysed by 3-ketoacyl-CoA thiolase
+species_193514,species_2066765,reaction_2066788,Formation of DHA-CoA catalysed by 3-ketoacyl-CoA thiolase
+species_2066762,species_353123,reaction_2066788,Formation of DHA-CoA catalysed by 3-ketoacyl-CoA thiolase
+species_193514,species_353123,reaction_2066788,Formation of DHA-CoA catalysed by 3-ketoacyl-CoA thiolase
+species_266056,species_2142810,reaction_2161567,LTB4 is oxidised to 12-oxoLTB4 by PTGR1
+species_29366,species_2142810,reaction_2161567,LTB4 is oxidised to 12-oxoLTB4 by PTGR1
+species_266056,species_70106,reaction_2161567,LTB4 is oxidised to 12-oxoLTB4 by PTGR1
+species_29366,species_70106,reaction_2161567,LTB4 is oxidised to 12-oxoLTB4 by PTGR1
+species_266056,species_29364,reaction_2161567,LTB4 is oxidised to 12-oxoLTB4 by PTGR1
+species_29366,species_29364,reaction_2161567,LTB4 is oxidised to 12-oxoLTB4 by PTGR1
+species_2142792,species_2142783,reaction_9915994,"14,15-EET is hydrolysed to 14,15-DHET by EPHX2"
+species_29356,species_2142783,reaction_9915994,"14,15-EET is hydrolysed to 14,15-DHET by EPHX2"
+species_265283,species_265287,reaction_2161660,PGH2 is isomerised to PGE2 by PTGES
+species_2066765,species_2066763,reaction_2066779,Conversion of DHA-CoA to docosahexaenoic acid (DHA)
+species_141343,species_2066763,reaction_2066779,Conversion of DHA-CoA to docosahexaenoic acid (DHA)
+species_2066765,species_193514,reaction_2066779,Conversion of DHA-CoA to docosahexaenoic acid (DHA)
+species_141343,species_193514,reaction_2066779,Conversion of DHA-CoA to docosahexaenoic acid (DHA)
+species_113526,species_113529,reaction_77312,(S)-Hydroxybutanoyl-CoA+NAD<=>Acetoacetyl-CoA+NADH+H
+species_77251,species_113529,reaction_77312,(S)-Hydroxybutanoyl-CoA+NAD<=>Acetoacetyl-CoA+NADH+H
+species_113526,species_29362,reaction_77312,(S)-Hydroxybutanoyl-CoA+NAD<=>Acetoacetyl-CoA+NADH+H
+species_77251,species_29362,reaction_77312,(S)-Hydroxybutanoyl-CoA+NAD<=>Acetoacetyl-CoA+NADH+H
+species_113526,species_73871,reaction_77312,(S)-Hydroxybutanoyl-CoA+NAD<=>Acetoacetyl-CoA+NADH+H
+species_77251,species_73871,reaction_77312,(S)-Hydroxybutanoyl-CoA+NAD<=>Acetoacetyl-CoA+NADH+H
+species_5676631,species_29356,reaction_5676637,PTPLs dehydrate VLC3HA-CoA to VLCTDA-CoA
+species_5676631,species_5676634,reaction_5676637,PTPLs dehydrate VLC3HA-CoA to VLCTDA-CoA
+species_2066762,species_2066765,reaction_2066781,Formation of DHA-CoA catalysed by sterol carrier protein X (SCPx)
+species_193514,species_2066765,reaction_2066781,Formation of DHA-CoA catalysed by sterol carrier protein X (SCPx)
+species_2066762,species_192314,reaction_2066781,Formation of DHA-CoA catalysed by sterol carrier protein X (SCPx)
+species_193514,species_192314,reaction_2066781,Formation of DHA-CoA catalysed by sterol carrier protein X (SCPx)
+species_70106,species_76194,reaction_548815,ELOVL7 elongates ICS-CoA and Mal-CoA to 3ODC-CoA
+species_548794,species_76194,reaction_548815,ELOVL7 elongates ICS-CoA and Mal-CoA to 3ODC-CoA
+species_29508,species_76194,reaction_548815,ELOVL7 elongates ICS-CoA and Mal-CoA to 3ODC-CoA
+species_70106,species_113528,reaction_548815,ELOVL7 elongates ICS-CoA and Mal-CoA to 3ODC-CoA
+species_548794,species_113528,reaction_548815,ELOVL7 elongates ICS-CoA and Mal-CoA to 3ODC-CoA
+species_29508,species_113528,reaction_548815,ELOVL7 elongates ICS-CoA and Mal-CoA to 3ODC-CoA
+species_70106,species_548829,reaction_548815,ELOVL7 elongates ICS-CoA and Mal-CoA to 3ODC-CoA
+species_548794,species_548829,reaction_548815,ELOVL7 elongates ICS-CoA and Mal-CoA to 3ODC-CoA
+species_29508,species_548829,reaction_548815,ELOVL7 elongates ICS-CoA and Mal-CoA to 3ODC-CoA
+species_109276,species_8932804,reaction_8932633,"PON1,2,3:Ca2+ dimers hydrolyse 5-HETEL to 5-HETE"
+species_8932801,species_8932804,reaction_8932633,"PON1,2,3:Ca2+ dimers hydrolyse 5-HETEL to 5-HETE"
+species_2046066,species_113564,reaction_2046100,Elongation of eicosapentaenoyl-CoA to docosapentaenoyl-CoA
+species_2046059,species_113564,reaction_2046100,Elongation of eicosapentaenoyl-CoA to docosapentaenoyl-CoA
+species_113601,species_113564,reaction_2046100,Elongation of eicosapentaenoyl-CoA to docosapentaenoyl-CoA
+species_2046066,species_2046057,reaction_2046100,Elongation of eicosapentaenoyl-CoA to docosapentaenoyl-CoA
+species_2046059,species_2046057,reaction_2046100,Elongation of eicosapentaenoyl-CoA to docosapentaenoyl-CoA
+species_113601,species_2046057,reaction_2046100,Elongation of eicosapentaenoyl-CoA to docosapentaenoyl-CoA
+species_2046066,species_162743,reaction_2046100,Elongation of eicosapentaenoyl-CoA to docosapentaenoyl-CoA
+species_2046059,species_162743,reaction_2046100,Elongation of eicosapentaenoyl-CoA to docosapentaenoyl-CoA
+species_113601,species_162743,reaction_2046100,Elongation of eicosapentaenoyl-CoA to docosapentaenoyl-CoA
+species_2046066,species_113519,reaction_2046100,Elongation of eicosapentaenoyl-CoA to docosapentaenoyl-CoA
+species_2046059,species_113519,reaction_2046100,Elongation of eicosapentaenoyl-CoA to docosapentaenoyl-CoA
+species_113601,species_113519,reaction_2046100,Elongation of eicosapentaenoyl-CoA to docosapentaenoyl-CoA
+species_2046066,species_159751,reaction_2046100,Elongation of eicosapentaenoyl-CoA to docosapentaenoyl-CoA
+species_2046059,species_159751,reaction_2046100,Elongation of eicosapentaenoyl-CoA to docosapentaenoyl-CoA
+species_113601,species_159751,reaction_2046100,Elongation of eicosapentaenoyl-CoA to docosapentaenoyl-CoA
+species_2142707,species_70106,reaction_2161789,15S-HETE is oxidised to 15-oxoETE by 15-HEDH
+species_428218,species_70106,reaction_2161789,15S-HETE is oxidised to 15-oxoETE by 15-HEDH
+species_2142707,species_428206,reaction_2161789,15S-HETE is oxidised to 15-oxoETE by 15-HEDH
+species_428218,species_428206,reaction_2161789,15S-HETE is oxidised to 15-oxoETE by 15-HEDH
+species_2142707,species_2142747,reaction_2161789,15S-HETE is oxidised to 15-oxoETE by 15-HEDH
+species_428218,species_2142747,reaction_2161789,15S-HETE is oxidised to 15-oxoETE by 15-HEDH
+species_29374,species_159450,reaction_5696007,ACSF3 ligates CoA-SH to VLCFA
+species_113593,species_159450,reaction_5696007,ACSF3 ligates CoA-SH to VLCFA
+species_5696008,species_159450,reaction_5696007,ACSF3 ligates CoA-SH to VLCFA
+species_29374,species_5696003,reaction_5696007,ACSF3 ligates CoA-SH to VLCFA
+species_113593,species_5696003,reaction_5696007,ACSF3 ligates CoA-SH to VLCFA
+species_5696008,species_5696003,reaction_5696007,ACSF3 ligates CoA-SH to VLCFA
+species_29374,species_159448,reaction_5696007,ACSF3 ligates CoA-SH to VLCFA
+species_113593,species_159448,reaction_5696007,ACSF3 ligates CoA-SH to VLCFA
+species_5696008,species_159448,reaction_5696007,ACSF3 ligates CoA-SH to VLCFA
+species_2066763,species_2066770,reaction_2066785,Retranslocation of DHA back to ER
+species_265287,species_879535,reaction_2161651,PGE2 is converted to PGF2a by CBR1
+species_70106,species_879535,reaction_2161651,PGE2 is converted to PGF2a by CBR1
+species_29364,species_879535,reaction_2161651,PGE2 is converted to PGF2a by CBR1
+species_265287,species_29366,reaction_2161651,PGE2 is converted to PGF2a by CBR1
+species_70106,species_29366,reaction_2161651,PGE2 is converted to PGF2a by CBR1
+species_29364,species_29366,reaction_2161651,PGE2 is converted to PGF2a by CBR1
+species_141343,species_390248,reaction_390252,"HSD17B4 hydrates trans-2,3-dehydrohexacosanoyl-CoA"
+species_390249,species_390248,reaction_390252,"HSD17B4 hydrates trans-2,3-dehydrohexacosanoyl-CoA"
+species_193465,species_9914123,reaction_6786720,"DECR2 reduces a (2E,4E)-dienoyl-CoA to a 4,5-saturated-(3E)-enoyl-CoA "
+species_9914117,species_9914123,reaction_6786720,"DECR2 reduces a (2E,4E)-dienoyl-CoA to a 4,5-saturated-(3E)-enoyl-CoA "
+species_113602,species_9914123,reaction_6786720,"DECR2 reduces a (2E,4E)-dienoyl-CoA to a 4,5-saturated-(3E)-enoyl-CoA "
+species_193465,species_389556,reaction_6786720,"DECR2 reduces a (2E,4E)-dienoyl-CoA to a 4,5-saturated-(3E)-enoyl-CoA "
+species_9914117,species_389556,reaction_6786720,"DECR2 reduces a (2E,4E)-dienoyl-CoA to a 4,5-saturated-(3E)-enoyl-CoA "
+species_113602,species_389556,reaction_6786720,"DECR2 reduces a (2E,4E)-dienoyl-CoA to a 4,5-saturated-(3E)-enoyl-CoA "
+species_5693754,species_1498751,reaction_5693742,FAAH hydrolyses AEA to AA and ETA
+species_29356,species_1498751,reaction_5693742,FAAH hydrolyses AEA to AA and ETA
+species_5693754,species_29768,reaction_5693742,FAAH hydrolyses AEA to AA and ETA
+species_29356,species_29768,reaction_5693742,FAAH hydrolyses AEA to AA and ETA
+species_113529,species_8862371,reaction_8862152,2xHSD17B8:2xCBR4 reduces 3OA-ACP to 3HA-ACP
+species_113600,species_8862371,reaction_8862152,2xHSD17B8:2xCBR4 reduces 3OA-ACP to 3HA-ACP
+species_8862377,species_8862371,reaction_8862152,2xHSD17B8:2xCBR4 reduces 3OA-ACP to 3HA-ACP
+species_113529,species_113563,reaction_8862152,2xHSD17B8:2xCBR4 reduces 3OA-ACP to 3HA-ACP
+species_113600,species_113563,reaction_8862152,2xHSD17B8:2xCBR4 reduces 3OA-ACP to 3HA-ACP
+species_8862377,species_113563,reaction_8862152,2xHSD17B8:2xCBR4 reduces 3OA-ACP to 3HA-ACP
+species_2299726,species_29356,reaction_2161668,PGA2 is dehydrated to 15d-PGA2
+species_2299726,species_2299722,reaction_2161668,PGA2 is dehydrated to 15d-PGA2
+species_5695971,species_76194,reaction_390393,Peroxisomal uptake of very long-chain fatty acyl CoA
+species_113592,species_76194,reaction_390393,Peroxisomal uptake of very long-chain fatty acyl CoA
+species_29356,species_76194,reaction_390393,Peroxisomal uptake of very long-chain fatty acyl CoA
+species_5695971,species_29370,reaction_390393,Peroxisomal uptake of very long-chain fatty acyl CoA
+species_113592,species_29370,reaction_390393,Peroxisomal uptake of very long-chain fatty acyl CoA
+species_29356,species_29370,reaction_390393,Peroxisomal uptake of very long-chain fatty acyl CoA
+species_5695971,species_70106,reaction_390393,Peroxisomal uptake of very long-chain fatty acyl CoA
+species_113592,species_70106,reaction_390393,Peroxisomal uptake of very long-chain fatty acyl CoA
+species_29356,species_70106,reaction_390393,Peroxisomal uptake of very long-chain fatty acyl CoA
+species_5695971,species_9914044,reaction_390393,Peroxisomal uptake of very long-chain fatty acyl CoA
+species_113592,species_9914044,reaction_390393,Peroxisomal uptake of very long-chain fatty acyl CoA
+species_29356,species_9914044,reaction_390393,Peroxisomal uptake of very long-chain fatty acyl CoA
+species_2318764,species_9707188,reaction_9707186,ALOX5 binds ALOX5 inhibitors
+species_9707237,species_9707188,reaction_9707186,ALOX5 binds ALOX5 inhibitors
+species_29368,species_2142790,reaction_2161950,Arachidonate is oxidised to 12R-HpETE by ALOX12B
+species_29768,species_2142790,reaction_2161950,Arachidonate is oxidised to 12R-HpETE by ALOX12B
+species_2142740,species_29356,reaction_2161792,20cho-LTB4 is oxidised to 20cooh-LTB4 by CYP4F2/4F3
+species_70106,species_29356,reaction_2161792,20cho-LTB4 is oxidised to 20cooh-LTB4 by CYP4F2/4F3
+species_29368,species_29356,reaction_2161792,20cho-LTB4 is oxidised to 20cooh-LTB4 by CYP4F2/4F3
+species_29364,species_29356,reaction_2161792,20cho-LTB4 is oxidised to 20cooh-LTB4 by CYP4F2/4F3
+species_2142740,species_2161582,reaction_2161792,20cho-LTB4 is oxidised to 20cooh-LTB4 by CYP4F2/4F3
+species_70106,species_2161582,reaction_2161792,20cho-LTB4 is oxidised to 20cooh-LTB4 by CYP4F2/4F3
+species_29368,species_2161582,reaction_2161792,20cho-LTB4 is oxidised to 20cooh-LTB4 by CYP4F2/4F3
+species_29364,species_2161582,reaction_2161792,20cho-LTB4 is oxidised to 20cooh-LTB4 by CYP4F2/4F3
+species_2142740,species_29366,reaction_2161792,20cho-LTB4 is oxidised to 20cooh-LTB4 by CYP4F2/4F3
+species_70106,species_29366,reaction_2161792,20cho-LTB4 is oxidised to 20cooh-LTB4 by CYP4F2/4F3
+species_29368,species_29366,reaction_2161792,20cho-LTB4 is oxidised to 20cooh-LTB4 by CYP4F2/4F3
+species_29364,species_29366,reaction_2161792,20cho-LTB4 is oxidised to 20cooh-LTB4 by CYP4F2/4F3
+species_265283,species_879629,reaction_2161701,PGH2 is isomerised to PGD2 by HPGDS
+species_5693747,species_5693733,reaction_5693751,FAAH2 hydrolyses AEA to AA and ETA
+species_5693752,species_5693733,reaction_5693751,FAAH2 hydrolyses AEA to AA and ETA
+species_5693747,species_5693736,reaction_5693751,FAAH2 hydrolyses AEA to AA and ETA
+species_5693752,species_5693736,reaction_5693751,FAAH2 hydrolyses AEA to AA and ETA
+species_70106,species_2142792,reaction_9915997,"Arachidonate is epoxidated to 14,15-EET by CYP(5)"
+species_29364,species_2142792,reaction_9915997,"Arachidonate is epoxidated to 14,15-EET by CYP(5)"
+species_29368,species_2142792,reaction_9915997,"Arachidonate is epoxidated to 14,15-EET by CYP(5)"
+species_29768,species_2142792,reaction_9915997,"Arachidonate is epoxidated to 14,15-EET by CYP(5)"
+species_70106,species_29356,reaction_9915997,"Arachidonate is epoxidated to 14,15-EET by CYP(5)"
+species_29364,species_29356,reaction_9915997,"Arachidonate is epoxidated to 14,15-EET by CYP(5)"
+species_29368,species_29356,reaction_9915997,"Arachidonate is epoxidated to 14,15-EET by CYP(5)"
+species_29768,species_29356,reaction_9915997,"Arachidonate is epoxidated to 14,15-EET by CYP(5)"
+species_70106,species_29366,reaction_9915997,"Arachidonate is epoxidated to 14,15-EET by CYP(5)"
+species_29364,species_29366,reaction_9915997,"Arachidonate is epoxidated to 14,15-EET by CYP(5)"
+species_29368,species_29366,reaction_9915997,"Arachidonate is epoxidated to 14,15-EET by CYP(5)"
+species_29768,species_29366,reaction_9915997,"Arachidonate is epoxidated to 14,15-EET by CYP(5)"
+species_2161634,species_2142817,reaction_2161673,PGD2 is dehydrated to 15d-PGD2
+species_2161634,species_113519,reaction_2161673,PGD2 is dehydrated to 15d-PGD2
+species_2142740,species_29356,reaction_2161979,20cho-LTB4 is oxidised to 20cooh-LTB4 by ALDH
+species_70106,species_29356,reaction_2161979,20cho-LTB4 is oxidised to 20cooh-LTB4 by ALDH
+species_29368,species_29356,reaction_2161979,20cho-LTB4 is oxidised to 20cooh-LTB4 by ALDH
+species_29364,species_29356,reaction_2161979,20cho-LTB4 is oxidised to 20cooh-LTB4 by ALDH
+species_2142740,species_2161582,reaction_2161979,20cho-LTB4 is oxidised to 20cooh-LTB4 by ALDH
+species_70106,species_2161582,reaction_2161979,20cho-LTB4 is oxidised to 20cooh-LTB4 by ALDH
+species_29368,species_2161582,reaction_2161979,20cho-LTB4 is oxidised to 20cooh-LTB4 by ALDH
+species_29364,species_2161582,reaction_2161979,20cho-LTB4 is oxidised to 20cooh-LTB4 by ALDH
+species_2142740,species_29366,reaction_2161979,20cho-LTB4 is oxidised to 20cooh-LTB4 by ALDH
+species_70106,species_29366,reaction_2161979,20cho-LTB4 is oxidised to 20cooh-LTB4 by ALDH
+species_29368,species_29366,reaction_2161979,20cho-LTB4 is oxidised to 20cooh-LTB4 by ALDH
+species_29364,species_29366,reaction_2161979,20cho-LTB4 is oxidised to 20cooh-LTB4 by ALDH
+species_2046066,species_2046051,reaction_2046088,Elongation of stearidonoyl-CoA to eicosatetraenoyl-CoA
+species_2046052,species_2046051,reaction_2046088,Elongation of stearidonoyl-CoA to eicosatetraenoyl-CoA
+species_113601,species_2046051,reaction_2046088,Elongation of stearidonoyl-CoA to eicosatetraenoyl-CoA
+species_2046066,species_113564,reaction_2046088,Elongation of stearidonoyl-CoA to eicosatetraenoyl-CoA
+species_2046052,species_113564,reaction_2046088,Elongation of stearidonoyl-CoA to eicosatetraenoyl-CoA
+species_113601,species_113564,reaction_2046088,Elongation of stearidonoyl-CoA to eicosatetraenoyl-CoA
+species_2046066,species_162743,reaction_2046088,Elongation of stearidonoyl-CoA to eicosatetraenoyl-CoA
+species_2046052,species_162743,reaction_2046088,Elongation of stearidonoyl-CoA to eicosatetraenoyl-CoA
+species_113601,species_162743,reaction_2046088,Elongation of stearidonoyl-CoA to eicosatetraenoyl-CoA
+species_2046066,species_113519,reaction_2046088,Elongation of stearidonoyl-CoA to eicosatetraenoyl-CoA
+species_2046052,species_113519,reaction_2046088,Elongation of stearidonoyl-CoA to eicosatetraenoyl-CoA
+species_113601,species_113519,reaction_2046088,Elongation of stearidonoyl-CoA to eicosatetraenoyl-CoA
+species_2046066,species_159751,reaction_2046088,Elongation of stearidonoyl-CoA to eicosatetraenoyl-CoA
+species_2046052,species_159751,reaction_2046088,Elongation of stearidonoyl-CoA to eicosatetraenoyl-CoA
+species_113601,species_159751,reaction_2046088,Elongation of stearidonoyl-CoA to eicosatetraenoyl-CoA
+species_29356,species_2161985,reaction_2161949,HXA3/B3 is hydrolysed to TrXA3/B3 by HXEH
+species_2162031,species_2161985,reaction_2161949,HXA3/B3 is hydrolysed to TrXA3/B3 by HXEH
+species_29368,species_2142718,reaction_2162002,Arachidonate is oxidised to 15S-HpETE by ALOX15/15B
+species_29768,species_2142718,reaction_2162002,Arachidonate is oxidised to 15S-HpETE by ALOX15/15B
+species_193514,species_193465,reaction_6809354,"NUDT7 hydrolyses CoA-SH to 3',5'-ADP and PPANT"
+species_141343,species_193465,reaction_6809354,"NUDT7 hydrolyses CoA-SH to 3',5'-ADP and PPANT"
+species_193514,species_6809358,reaction_6809354,"NUDT7 hydrolyses CoA-SH to 3',5'-ADP and PPANT"
+species_141343,species_6809358,reaction_6809354,"NUDT7 hydrolyses CoA-SH to 3',5'-ADP and PPANT"
+species_193514,species_9641154,reaction_6809354,"NUDT7 hydrolyses CoA-SH to 3',5'-ADP and PPANT"
+species_141343,species_9641154,reaction_6809354,"NUDT7 hydrolyses CoA-SH to 3',5'-ADP and PPANT"
+species_2142821,species_2142702,reaction_2161588,Delta12-PGJ2 is dehydrated to 15d-PGJ2
+species_2142821,species_113519,reaction_2161588,Delta12-PGJ2 is dehydrated to 15d-PGJ2
+species_2142718,species_29356,reaction_2161791,15S-HpETE is reduced to 15S-HETE by GPX1/2/4
+species_29450,species_29356,reaction_2161791,15S-HpETE is reduced to 15S-HETE by GPX1/2/4
+species_2142718,species_2142707,reaction_2161791,15S-HpETE is reduced to 15S-HETE by GPX1/2/4
+species_29450,species_2142707,reaction_2161791,15S-HpETE is reduced to 15S-HETE by GPX1/2/4
+species_2142718,species_111745,reaction_2161791,15S-HpETE is reduced to 15S-HETE by GPX1/2/4
+species_29450,species_111745,reaction_2161791,15S-HpETE is reduced to 15S-HETE by GPX1/2/4
+species_77273,species_77276,reaction_77277,trans-Tetradec-2-enoyl-CoA+H2O<=>(S)-3-Hydroxytetradecanoyl-CoA
+species_113521,species_77276,reaction_77277,trans-Tetradec-2-enoyl-CoA+H2O<=>(S)-3-Hydroxytetradecanoyl-CoA
+species_77308,species_31649,reaction_77345,Decanoyl-CoA+FAD<=>trans-Dec-2-enoyl-CoA+FADH2
+species_113596,species_31649,reaction_77345,Decanoyl-CoA+FAD<=>trans-Dec-2-enoyl-CoA+FADH2
+species_77308,species_77343,reaction_77345,Decanoyl-CoA+FAD<=>trans-Dec-2-enoyl-CoA+FADH2
+species_113596,species_77343,reaction_77345,Decanoyl-CoA+FAD<=>trans-Dec-2-enoyl-CoA+FADH2
+species_76194,species_9734541,reaction_9734535,SLC27A2 ligates CoA to bempedoic acid to form ETC-1002-CoA
+species_113592,species_9734541,reaction_9734535,SLC27A2 ligates CoA to bempedoic acid to form ETC-1002-CoA
+species_9734538,species_9734541,reaction_9734535,SLC27A2 ligates CoA to bempedoic acid to form ETC-1002-CoA
+species_76194,species_76577,reaction_9734535,SLC27A2 ligates CoA to bempedoic acid to form ETC-1002-CoA
+species_113592,species_76577,reaction_9734535,SLC27A2 ligates CoA to bempedoic acid to form ETC-1002-CoA
+species_9734538,species_76577,reaction_9734535,SLC27A2 ligates CoA to bempedoic acid to form ETC-1002-CoA
+species_76194,species_111294,reaction_9734535,SLC27A2 ligates CoA to bempedoic acid to form ETC-1002-CoA
+species_113592,species_111294,reaction_9734535,SLC27A2 ligates CoA to bempedoic acid to form ETC-1002-CoA
+species_9734538,species_111294,reaction_9734535,SLC27A2 ligates CoA to bempedoic acid to form ETC-1002-CoA
+species_266010,species_29356,reaction_266051,5S-HpETE is dehydrated to LTA4 by ALOX5
+species_266010,species_265281,reaction_266051,5S-HpETE is dehydrated to LTA4 by ALOX5
+species_54659,species_77380,reaction_163756,Formation of fatty acid synthase (FAS) dimer
+species_2046066,species_2046048,reaction_2046095,Elongation of docosatetraenoyl-CoA to tetracosatetraenoyl-CoA
+species_113601,species_2046048,reaction_2046095,Elongation of docosatetraenoyl-CoA to tetracosatetraenoyl-CoA
+species_2046060,species_2046048,reaction_2046095,Elongation of docosatetraenoyl-CoA to tetracosatetraenoyl-CoA
+species_2046066,species_162743,reaction_2046095,Elongation of docosatetraenoyl-CoA to tetracosatetraenoyl-CoA
+species_113601,species_162743,reaction_2046095,Elongation of docosatetraenoyl-CoA to tetracosatetraenoyl-CoA
+species_2046060,species_162743,reaction_2046095,Elongation of docosatetraenoyl-CoA to tetracosatetraenoyl-CoA
+species_2046066,species_113519,reaction_2046095,Elongation of docosatetraenoyl-CoA to tetracosatetraenoyl-CoA
+species_113601,species_113519,reaction_2046095,Elongation of docosatetraenoyl-CoA to tetracosatetraenoyl-CoA
+species_2046060,species_113519,reaction_2046095,Elongation of docosatetraenoyl-CoA to tetracosatetraenoyl-CoA
+species_2046066,species_159751,reaction_2046095,Elongation of docosatetraenoyl-CoA to tetracosatetraenoyl-CoA
+species_113601,species_159751,reaction_2046095,Elongation of docosatetraenoyl-CoA to tetracosatetraenoyl-CoA
+species_2046060,species_159751,reaction_2046095,Elongation of docosatetraenoyl-CoA to tetracosatetraenoyl-CoA
+species_428139,species_5690558,reaction_8847579,SCD5 desaturates ST-CoA to OLE-CoA
+species_70106,species_5690558,reaction_8847579,SCD5 desaturates ST-CoA to OLE-CoA
+species_4085415,species_5690558,reaction_8847579,SCD5 desaturates ST-CoA to OLE-CoA
+species_29368,species_5690558,reaction_8847579,SCD5 desaturates ST-CoA to OLE-CoA
+species_428139,species_29356,reaction_8847579,SCD5 desaturates ST-CoA to OLE-CoA
+species_70106,species_29356,reaction_8847579,SCD5 desaturates ST-CoA to OLE-CoA
+species_4085415,species_29356,reaction_8847579,SCD5 desaturates ST-CoA to OLE-CoA
+species_29368,species_29356,reaction_8847579,SCD5 desaturates ST-CoA to OLE-CoA
+species_428139,species_4085425,reaction_8847579,SCD5 desaturates ST-CoA to OLE-CoA
+species_70106,species_4085425,reaction_8847579,SCD5 desaturates ST-CoA to OLE-CoA
+species_4085415,species_4085425,reaction_8847579,SCD5 desaturates ST-CoA to OLE-CoA
+species_29368,species_4085425,reaction_8847579,SCD5 desaturates ST-CoA to OLE-CoA
+species_2237880,species_29370,reaction_429016,ALOX5 is phosphorylated by MAPKAP2
+species_113592,species_29370,reaction_429016,ALOX5 is phosphorylated by MAPKAP2
+species_2237880,species_70106,reaction_429016,ALOX5 is phosphorylated by MAPKAP2
+species_113592,species_70106,reaction_429016,ALOX5 is phosphorylated by MAPKAP2
+species_2237880,species_265277,reaction_429016,ALOX5 is phosphorylated by MAPKAP2
+species_113592,species_265277,reaction_429016,ALOX5 is phosphorylated by MAPKAP2
+species_2046051,species_194653,reaction_2046089,Desaturation of eicosatetraenoyl-CoA to eicosapentaenoyl-CoA
+species_194697,species_194653,reaction_2046089,Desaturation of eicosatetraenoyl-CoA to eicosapentaenoyl-CoA
+species_113534,species_194653,reaction_2046089,Desaturation of eicosatetraenoyl-CoA to eicosapentaenoyl-CoA
+species_2046051,species_2046059,reaction_2046089,Desaturation of eicosatetraenoyl-CoA to eicosapentaenoyl-CoA
+species_194697,species_2046059,reaction_2046089,Desaturation of eicosatetraenoyl-CoA to eicosapentaenoyl-CoA
+species_113534,species_2046059,reaction_2046089,Desaturation of eicosatetraenoyl-CoA to eicosapentaenoyl-CoA
+species_2046051,species_113519,reaction_2046089,Desaturation of eicosatetraenoyl-CoA to eicosapentaenoyl-CoA
+species_194697,species_113519,reaction_2046089,Desaturation of eicosatetraenoyl-CoA to eicosapentaenoyl-CoA
+species_113534,species_113519,reaction_2046089,Desaturation of eicosatetraenoyl-CoA to eicosapentaenoyl-CoA
+species_140356,species_29768,reaction_428990,SLC27A1 transports arachidonate across the ER membrane
+species_113529,species_109994,reaction_109343,Reduction of 2-trans-4-cis-decadienoyl-CoA to form 3-trans-decenoyl-CoA
+species_109990,species_109994,reaction_109343,Reduction of 2-trans-4-cis-decadienoyl-CoA to form 3-trans-decenoyl-CoA
+species_29362,species_109994,reaction_109343,Reduction of 2-trans-4-cis-decadienoyl-CoA to form 3-trans-decenoyl-CoA
+species_113529,species_113526,reaction_109343,Reduction of 2-trans-4-cis-decadienoyl-CoA to form 3-trans-decenoyl-CoA
+species_109990,species_113526,reaction_109343,Reduction of 2-trans-4-cis-decadienoyl-CoA to form 3-trans-decenoyl-CoA
+species_29362,species_113526,reaction_109343,Reduction of 2-trans-4-cis-decadienoyl-CoA to form 3-trans-decenoyl-CoA
+species_113535,species_2066767,reaction_2066787,Oxidation of tetracosapentaenoyl-CoA to delta2-tetracosaheptaenoyl-CoA
+species_2046047,species_2066767,reaction_2066787,Oxidation of tetracosapentaenoyl-CoA to delta2-tetracosaheptaenoyl-CoA
+species_113535,species_113575,reaction_2066787,Oxidation of tetracosapentaenoyl-CoA to delta2-tetracosaheptaenoyl-CoA
+species_2046047,species_113575,reaction_2066787,Oxidation of tetracosapentaenoyl-CoA to delta2-tetracosaheptaenoyl-CoA
+species_29360,species_70106,reaction_2161662,PGD2/E2/F2a is oxidised to 15k-PGD2/E2/F2a by HPGD
+species_2161661,species_70106,reaction_2161662,PGD2/E2/F2a is oxidised to 15k-PGD2/E2/F2a by HPGD
+species_29360,species_73473,reaction_2161662,PGD2/E2/F2a is oxidised to 15k-PGD2/E2/F2a by HPGD
+species_2161661,species_73473,reaction_2161662,PGD2/E2/F2a is oxidised to 15k-PGD2/E2/F2a by HPGD
+species_29360,species_2161597,reaction_2161662,PGD2/E2/F2a is oxidised to 15k-PGD2/E2/F2a by HPGD
+species_2161661,species_2161597,reaction_2161662,PGD2/E2/F2a is oxidised to 15k-PGD2/E2/F2a by HPGD
+species_113526,species_113529,reaction_77342,(S)-Hydroxydecanoyl-CoA+NAD<=>3-Oxodecanoyl-CoA+NADH+H
+species_77341,species_113529,reaction_77342,(S)-Hydroxydecanoyl-CoA+NAD<=>3-Oxodecanoyl-CoA+NADH+H
+species_113526,species_77339,reaction_77342,(S)-Hydroxydecanoyl-CoA+NAD<=>3-Oxodecanoyl-CoA+NADH+H
+species_77341,species_77339,reaction_77342,(S)-Hydroxydecanoyl-CoA+NAD<=>3-Oxodecanoyl-CoA+NADH+H
+species_113526,species_29362,reaction_77342,(S)-Hydroxydecanoyl-CoA+NAD<=>3-Oxodecanoyl-CoA+NADH+H
+species_77341,species_29362,reaction_77342,(S)-Hydroxydecanoyl-CoA+NAD<=>3-Oxodecanoyl-CoA+NADH+H
+species_77281,species_77284,reaction_77299,palmitoyl-CoA+FAD<=>trans-Hexadec-2-enoyl-CoA+FADH2
+species_113596,species_77284,reaction_77299,palmitoyl-CoA+FAD<=>trans-Hexadec-2-enoyl-CoA+FADH2
+species_77281,species_31649,reaction_77299,palmitoyl-CoA+FAD<=>trans-Hexadec-2-enoyl-CoA+FADH2
+species_113596,species_31649,reaction_77299,palmitoyl-CoA+FAD<=>trans-Hexadec-2-enoyl-CoA+FADH2
+species_156540,species_113564,reaction_2161795,Arachidonate is hydroxylated to 16-HETE by CYP(1)
+species_113601,species_113564,reaction_2161795,Arachidonate is hydroxylated to 16-HETE by CYP(1)
+species_140356,species_113564,reaction_2161795,Arachidonate is hydroxylated to 16-HETE by CYP(1)
+species_113534,species_113564,reaction_2161795,Arachidonate is hydroxylated to 16-HETE by CYP(1)
+species_156540,species_2142667,reaction_2161795,Arachidonate is hydroxylated to 16-HETE by CYP(1)
+species_113601,species_2142667,reaction_2161795,Arachidonate is hydroxylated to 16-HETE by CYP(1)
+species_140356,species_2142667,reaction_2161795,Arachidonate is hydroxylated to 16-HETE by CYP(1)
+species_113534,species_2142667,reaction_2161795,Arachidonate is hydroxylated to 16-HETE by CYP(1)
+species_156540,species_113519,reaction_2161795,Arachidonate is hydroxylated to 16-HETE by CYP(1)
+species_113601,species_113519,reaction_2161795,Arachidonate is hydroxylated to 16-HETE by CYP(1)
+species_140356,species_113519,reaction_2161795,Arachidonate is hydroxylated to 16-HETE by CYP(1)
+species_113534,species_113519,reaction_2161795,Arachidonate is hydroxylated to 16-HETE by CYP(1)
+species_9915557,species_30138,reaction_2309773,PGG2 is reduced to PGH2 by PTGS2
+species_140357,species_30138,reaction_2309773,PGG2 is reduced to PGH2 by PTGS2
+species_9915557,species_9915551,reaction_2309773,PGG2 is reduced to PGH2 by PTGS2
+species_140357,species_9915551,reaction_2309773,PGG2 is reduced to PGH2 by PTGS2
+species_9915557,species_113519,reaction_2309773,PGG2 is reduced to PGH2 by PTGS2
+species_140357,species_113519,reaction_2309773,PGG2 is reduced to PGH2 by PTGS2
+species_389996,species_390002,reaction_390224,"3-ketopristanoyl-CoA + CoASH => 4,8,12-trimethyltridecanoyl-CoA + propionyl-CoA"
+species_193514,species_390002,reaction_390224,"3-ketopristanoyl-CoA + CoASH => 4,8,12-trimethyltridecanoyl-CoA + propionyl-CoA"
+species_389996,species_192314,reaction_390224,"3-ketopristanoyl-CoA + CoASH => 4,8,12-trimethyltridecanoyl-CoA + propionyl-CoA"
+species_193514,species_192314,reaction_390224,"3-ketopristanoyl-CoA + CoASH => 4,8,12-trimethyltridecanoyl-CoA + propionyl-CoA"
+species_5695963,species_31649,reaction_5695989,ACAD11 dehydrogenates BH-CoA
+species_113596,species_31649,reaction_5695989,ACAD11 dehydrogenates BH-CoA
+species_5695963,species_5695976,reaction_5695989,ACAD11 dehydrogenates BH-CoA
+species_113596,species_5695976,reaction_5695989,ACAD11 dehydrogenates BH-CoA
+species_140356,species_140357,reaction_140355,Arachidonate is oxidised to PGG2 by PTGS1
+species_113534,species_140357,reaction_140355,Arachidonate is oxidised to PGG2 by PTGS1
+species_140356,species_140357,reaction_2309787,Arachidonate is oxidised to PGG2 by PTGS2
+species_113534,species_140357,reaction_2309787,Arachidonate is oxidised to PGG2 by PTGS2
+species_156540,species_2142830,reaction_9915993,Arachidonate is hydroxylated to 18-HETE by CYP(1)
+species_113601,species_2142830,reaction_9915993,Arachidonate is hydroxylated to 18-HETE by CYP(1)
+species_140356,species_2142830,reaction_9915993,Arachidonate is hydroxylated to 18-HETE by CYP(1)
+species_113534,species_2142830,reaction_9915993,Arachidonate is hydroxylated to 18-HETE by CYP(1)
+species_156540,species_113564,reaction_9915993,Arachidonate is hydroxylated to 18-HETE by CYP(1)
+species_113601,species_113564,reaction_9915993,Arachidonate is hydroxylated to 18-HETE by CYP(1)
+species_140356,species_113564,reaction_9915993,Arachidonate is hydroxylated to 18-HETE by CYP(1)
+species_113534,species_113564,reaction_9915993,Arachidonate is hydroxylated to 18-HETE by CYP(1)
+species_156540,species_113519,reaction_9915993,Arachidonate is hydroxylated to 18-HETE by CYP(1)
+species_113601,species_113519,reaction_9915993,Arachidonate is hydroxylated to 18-HETE by CYP(1)
+species_140356,species_113519,reaction_9915993,Arachidonate is hydroxylated to 18-HETE by CYP(1)
+species_113534,species_113519,reaction_9915993,Arachidonate is hydroxylated to 18-HETE by CYP(1)
+species_193465,species_389615,reaction_6809810,PECR reduces 2E-phytenoyl-CoA to phytanoyl-CoA
+species_6809811,species_389615,reaction_6809810,PECR reduces 2E-phytenoyl-CoA to phytanoyl-CoA
+species_113602,species_389615,reaction_6809810,PECR reduces 2E-phytenoyl-CoA to phytanoyl-CoA
+species_193465,species_389556,reaction_6809810,PECR reduces 2E-phytenoyl-CoA to phytanoyl-CoA
+species_6809811,species_389556,reaction_6809810,PECR reduces 2E-phytenoyl-CoA to phytanoyl-CoA
+species_113602,species_389556,reaction_6809810,PECR reduces 2E-phytenoyl-CoA to phytanoyl-CoA
+species_29356,species_2142682,reaction_2161961,"5,6-EET is hydrolysed to 5,6-DHET by EPHX2"
+species_2142739,species_2142682,reaction_2161961,"5,6-EET is hydrolysed to 5,6-DHET by EPHX2"
+species_390002,species_390271,reaction_390276,"Conversion of 4,8,12-trimethyltridecanoyl-CoA to 4,8-dimethylnonanoyl-CoA"
+species_30235,species_549207,reaction_8949399,CAR translocates from the cytosol to the mitochondrial intermembrane space
+species_192307,species_193465,reaction_389995,3-hydroxypristanoyl-CoA + NAD+ => 3-ketoxypristanoyl-CoA + NADH + H+
+species_389982,species_193465,reaction_389995,3-hydroxypristanoyl-CoA + NAD+ => 3-ketoxypristanoyl-CoA + NADH + H+
+species_192307,species_389996,reaction_389995,3-hydroxypristanoyl-CoA + NAD+ => 3-ketoxypristanoyl-CoA + NADH + H+
+species_389982,species_389996,reaction_389995,3-hydroxypristanoyl-CoA + NAD+ => 3-ketoxypristanoyl-CoA + NADH + H+
+species_192307,species_192305,reaction_389995,3-hydroxypristanoyl-CoA + NAD+ => 3-ketoxypristanoyl-CoA + NADH + H+
+species_389982,species_192305,reaction_389995,3-hydroxypristanoyl-CoA + NAD+ => 3-ketoxypristanoyl-CoA + NADH + H+
+species_29356,species_2142765,reaction_9915968,"8,9-EET is hydrolysed to 8.9-DHET by EPHX2"
+species_2142662,species_2142765,reaction_9915968,"8,9-EET is hydrolysed to 8.9-DHET by EPHX2"
+species_29356,species_266056,reaction_266072,LTA4 is hydolysed to LTB4 by LTA4H
+species_265281,species_266056,reaction_266072,LTA4 is hydolysed to LTB4 by LTA4H
+species_29374,species_5690542,reaction_5696004,ACSF2 ligates CoA-SH to MCFA
+species_5690531,species_5690542,reaction_5696004,ACSF2 ligates CoA-SH to MCFA
+species_113593,species_5690542,reaction_5696004,ACSF2 ligates CoA-SH to MCFA
+species_29374,species_159450,reaction_5696004,ACSF2 ligates CoA-SH to MCFA
+species_5690531,species_159450,reaction_5696004,ACSF2 ligates CoA-SH to MCFA
+species_113593,species_159450,reaction_5696004,ACSF2 ligates CoA-SH to MCFA
+species_29374,species_159448,reaction_5696004,ACSF2 ligates CoA-SH to MCFA
+species_5690531,species_159448,reaction_5696004,ACSF2 ligates CoA-SH to MCFA
+species_113593,species_159448,reaction_5696004,ACSF2 ligates CoA-SH to MCFA
+species_389537,species_389583,reaction_389639,phytanoyl-CoA + 2-oxoglutarate + O2 => 2-hydroxyphytanoyl-CoA + succinate + CO2
+species_113535,species_389583,reaction_389639,phytanoyl-CoA + 2-oxoglutarate + O2 => 2-hydroxyphytanoyl-CoA + succinate + CO2
+species_389615,species_389583,reaction_389639,phytanoyl-CoA + 2-oxoglutarate + O2 => 2-hydroxyphytanoyl-CoA + succinate + CO2
+species_389537,species_389594,reaction_389639,phytanoyl-CoA + 2-oxoglutarate + O2 => 2-hydroxyphytanoyl-CoA + succinate + CO2
+species_113535,species_389594,reaction_389639,phytanoyl-CoA + 2-oxoglutarate + O2 => 2-hydroxyphytanoyl-CoA + succinate + CO2
+species_389615,species_389594,reaction_389639,phytanoyl-CoA + 2-oxoglutarate + O2 => 2-hydroxyphytanoyl-CoA + succinate + CO2
+species_389537,species_389536,reaction_389639,phytanoyl-CoA + 2-oxoglutarate + O2 => 2-hydroxyphytanoyl-CoA + succinate + CO2
+species_113535,species_389536,reaction_389639,phytanoyl-CoA + 2-oxoglutarate + O2 => 2-hydroxyphytanoyl-CoA + succinate + CO2
+species_389615,species_389536,reaction_389639,phytanoyl-CoA + 2-oxoglutarate + O2 => 2-hydroxyphytanoyl-CoA + succinate + CO2
+species_201023,species_9971097,reaction_200424,Exchange of acylcarnitine and carnitine across the inner mitochondrial membrane
+species_9971099,species_9971097,reaction_200424,Exchange of acylcarnitine and carnitine across the inner mitochondrial membrane
+species_201023,species_549207,reaction_200424,Exchange of acylcarnitine and carnitine across the inner mitochondrial membrane
+species_9971099,species_549207,reaction_200424,Exchange of acylcarnitine and carnitine across the inner mitochondrial membrane
+species_2066766,species_2066762,reaction_2066780,Dehydrogenation of 3-hydroxy tetracosahexaenoyl-CoA
+species_194697,species_194653,reaction_2046092,Desaturation of dihomo-gamma-lenolenoyl-CoA to arachidonoyl-CoA
+species_2046045,species_194653,reaction_2046092,Desaturation of dihomo-gamma-lenolenoyl-CoA to arachidonoyl-CoA
+species_113534,species_194653,reaction_2046092,Desaturation of dihomo-gamma-lenolenoyl-CoA to arachidonoyl-CoA
+species_194697,species_2046053,reaction_2046092,Desaturation of dihomo-gamma-lenolenoyl-CoA to arachidonoyl-CoA
+species_2046045,species_2046053,reaction_2046092,Desaturation of dihomo-gamma-lenolenoyl-CoA to arachidonoyl-CoA
+species_113534,species_2046053,reaction_2046092,Desaturation of dihomo-gamma-lenolenoyl-CoA to arachidonoyl-CoA
+species_194697,species_113519,reaction_2046092,Desaturation of dihomo-gamma-lenolenoyl-CoA to arachidonoyl-CoA
+species_2046045,species_113519,reaction_2046092,Desaturation of dihomo-gamma-lenolenoyl-CoA to arachidonoyl-CoA
+species_113534,species_113519,reaction_2046092,Desaturation of dihomo-gamma-lenolenoyl-CoA to arachidonoyl-CoA
+species_70106,species_2161684,reaction_2161692,15k-PGE2/F2a is reduced to dhk-PGE2/F2a by PTGR1
+species_29364,species_2161684,reaction_2161692,15k-PGE2/F2a is reduced to dhk-PGE2/F2a by PTGR1
+species_2161650,species_2161684,reaction_2161692,15k-PGE2/F2a is reduced to dhk-PGE2/F2a by PTGR1
+species_70106,species_29366,reaction_2161692,15k-PGE2/F2a is reduced to dhk-PGE2/F2a by PTGR1
+species_29364,species_29366,reaction_2161692,15k-PGE2/F2a is reduced to dhk-PGE2/F2a by PTGR1
+species_2161650,species_29366,reaction_2161692,15k-PGE2/F2a is reduced to dhk-PGE2/F2a by PTGR1
+species_70106,species_428139,reaction_548831,"TECR,TECRL dehydrogenate TOD-CoA to ST-CoA"
+species_548809,species_428139,reaction_548831,"TECR,TECRL dehydrogenate TOD-CoA to ST-CoA"
+species_29364,species_428139,reaction_548831,"TECR,TECRL dehydrogenate TOD-CoA to ST-CoA"
+species_70106,species_29366,reaction_548831,"TECR,TECRL dehydrogenate TOD-CoA to ST-CoA"
+species_548809,species_29366,reaction_548831,"TECR,TECRL dehydrogenate TOD-CoA to ST-CoA"
+species_29364,species_29366,reaction_548831,"TECR,TECRL dehydrogenate TOD-CoA to ST-CoA"
+species_113526,species_113529,reaction_77283,(S)-3-Hydroxytetradecanoyl-CoA+NAD<=>3-Oxotetradecanoyl-CoA+NADH+H
+species_77276,species_113529,reaction_77283,(S)-3-Hydroxytetradecanoyl-CoA+NAD<=>3-Oxotetradecanoyl-CoA+NADH+H
+species_113526,species_77269,reaction_77283,(S)-3-Hydroxytetradecanoyl-CoA+NAD<=>3-Oxotetradecanoyl-CoA+NADH+H
+species_77276,species_77269,reaction_77283,(S)-3-Hydroxytetradecanoyl-CoA+NAD<=>3-Oxotetradecanoyl-CoA+NADH+H
+species_113526,species_29362,reaction_77283,(S)-3-Hydroxytetradecanoyl-CoA+NAD<=>3-Oxotetradecanoyl-CoA+NADH+H
+species_77276,species_29362,reaction_77283,(S)-3-Hydroxytetradecanoyl-CoA+NAD<=>3-Oxotetradecanoyl-CoA+NADH+H
+species_8848239,species_8848291,reaction_8848246,"DBI, ACBD7 bind MCFA-CoA and LCFA-CoA"
+species_8848288,species_8848291,reaction_8848246,"DBI, ACBD7 bind MCFA-CoA and LCFA-CoA"
+species_29374,species_77318,reaction_77321,3-Oxohexanoyl-CoA+CoA-SH<=>Butanoyl-CoA
+species_77320,species_77318,reaction_77321,3-Oxohexanoyl-CoA+CoA-SH<=>Butanoyl-CoA
+species_29374,species_113559,reaction_77321,3-Oxohexanoyl-CoA+CoA-SH<=>Butanoyl-CoA
+species_77320,species_113559,reaction_77321,3-Oxohexanoyl-CoA+CoA-SH<=>Butanoyl-CoA
+species_389594,species_389578,reaction_389611,2-hydroxyphytanoyl-CoA => pristanal + formyl-CoA
+species_389594,species_389636,reaction_389611,2-hydroxyphytanoyl-CoA => pristanal + formyl-CoA
+species_192307,species_193465,reaction_389609,ALDH3A2-2 oxidizes pristanal to pristanate
+species_389636,species_193465,reaction_389609,ALDH3A2-2 oxidizes pristanal to pristanate
+species_141343,species_193465,reaction_389609,ALDH3A2-2 oxidizes pristanal to pristanate
+species_192307,species_6811612,reaction_389609,ALDH3A2-2 oxidizes pristanal to pristanate
+species_389636,species_6811612,reaction_389609,ALDH3A2-2 oxidizes pristanal to pristanate
+species_141343,species_6811612,reaction_389609,ALDH3A2-2 oxidizes pristanal to pristanate
+species_192307,species_192305,reaction_389609,ALDH3A2-2 oxidizes pristanal to pristanate
+species_389636,species_192305,reaction_389609,ALDH3A2-2 oxidizes pristanal to pristanate
+species_141343,species_192305,reaction_389609,ALDH3A2-2 oxidizes pristanal to pristanate
+species_9734541,species_9734534,reaction_9734540,ACLY tetramer binds ETC-1002-CoA
+species_76188,species_9734534,reaction_9734540,ACLY tetramer binds ETC-1002-CoA
+species_389569,species_389893,reaction_389897,Isomerization of (2R)-pristanoyl-CoA to (2S)-pristanoyl-CoA
+species_9677343,species_9677354,reaction_9677320,PTGS1 dimer binds PTGS1 Inhibitors
+species_428986,species_9677354,reaction_9677320,PTGS1 dimer binds PTGS1 Inhibitors
+species_9915557,species_30138,reaction_140359,PGG2 is reduced to PGH2 by PTGS1
+species_140357,species_30138,reaction_140359,PGG2 is reduced to PGH2 by PTGS1
+species_9915557,species_9915551,reaction_140359,PGG2 is reduced to PGH2 by PTGS1
+species_140357,species_9915551,reaction_140359,PGG2 is reduced to PGH2 by PTGS1
+species_9915557,species_113519,reaction_140359,PGG2 is reduced to PGH2 by PTGS1
+species_140357,species_113519,reaction_140359,PGG2 is reduced to PGH2 by PTGS1
+species_2046054,species_2046047,reaction_2046087,Translocation of tetracosahexaenoyl-CoA to peroxisomes
+species_211579,species_2046047,reaction_2046087,Translocation of tetracosahexaenoyl-CoA to peroxisomes
+species_2046054,species_211606,reaction_2046087,Translocation of tetracosahexaenoyl-CoA to peroxisomes
+species_211579,species_211606,reaction_2046087,Translocation of tetracosahexaenoyl-CoA to peroxisomes
+species_2046054,species_426639,reaction_2046087,Translocation of tetracosahexaenoyl-CoA to peroxisomes
+species_211579,species_426639,reaction_2046087,Translocation of tetracosahexaenoyl-CoA to peroxisomes
+species_193514,species_389593,reaction_9914143,SLC27A2-mediated ligation of peroxisomal fatty acid and CoASH
+species_9914044,species_389593,reaction_9914143,SLC27A2-mediated ligation of peroxisomal fatty acid and CoASH
+species_389573,species_389593,reaction_9914143,SLC27A2-mediated ligation of peroxisomal fatty acid and CoASH
+species_193514,species_389620,reaction_9914143,SLC27A2-mediated ligation of peroxisomal fatty acid and CoASH
+species_9914044,species_389620,reaction_9914143,SLC27A2-mediated ligation of peroxisomal fatty acid and CoASH
+species_389573,species_389620,reaction_9914143,SLC27A2-mediated ligation of peroxisomal fatty acid and CoASH
+species_193514,species_9914131,reaction_9914143,SLC27A2-mediated ligation of peroxisomal fatty acid and CoASH
+species_9914044,species_9914131,reaction_9914143,SLC27A2-mediated ligation of peroxisomal fatty acid and CoASH
+species_389573,species_9914131,reaction_9914143,SLC27A2-mediated ligation of peroxisomal fatty acid and CoASH
+species_29356,species_70106,reaction_111883,PLA2G4A (cPLA2) hydrolyzes phosphatidylcholine
+species_9915525,species_70106,reaction_111883,PLA2G4A (cPLA2) hydrolyzes phosphatidylcholine
+species_29356,species_6814253,reaction_111883,PLA2G4A (cPLA2) hydrolyzes phosphatidylcholine
+species_9915525,species_6814253,reaction_111883,PLA2G4A (cPLA2) hydrolyzes phosphatidylcholine
+species_29356,species_29768,reaction_111883,PLA2G4A (cPLA2) hydrolyzes phosphatidylcholine
+species_9915525,species_29768,reaction_111883,PLA2G4A (cPLA2) hydrolyzes phosphatidylcholine
+species_389578,species_389585,reaction_389580,formyl-CoA + H2O => formate + CoASH
+species_141343,species_389585,reaction_389580,formyl-CoA + H2O => formate + CoASH
+species_389578,species_193514,reaction_389580,formyl-CoA + H2O => formate + CoASH
+species_141343,species_193514,reaction_389580,formyl-CoA + H2O => formate + CoASH
+species_265283,species_879535,reaction_2161612,PGH2 is reduced to PGF2a by FAM213B
+species_2142774,species_879535,reaction_2161612,PGH2 is reduced to PGF2a by FAM213B
+species_265283,species_2142833,reaction_2161612,PGH2 is reduced to PGF2a by FAM213B
+species_2142774,species_2142833,reaction_2161612,PGH2 is reduced to PGF2a by FAM213B
+species_548808,species_76194,reaction_548830,"ELOVL1,4 elongate TCS-CoA and Mal-CoA to 3OHC-CoA"
+species_70106,species_76194,reaction_548830,"ELOVL1,4 elongate TCS-CoA and Mal-CoA to 3OHC-CoA"
+species_29508,species_76194,reaction_548830,"ELOVL1,4 elongate TCS-CoA and Mal-CoA to 3OHC-CoA"
+species_548808,species_113528,reaction_548830,"ELOVL1,4 elongate TCS-CoA and Mal-CoA to 3OHC-CoA"
+species_70106,species_113528,reaction_548830,"ELOVL1,4 elongate TCS-CoA and Mal-CoA to 3OHC-CoA"
+species_29508,species_113528,reaction_548830,"ELOVL1,4 elongate TCS-CoA and Mal-CoA to 3OHC-CoA"
+species_548808,species_548797,reaction_548830,"ELOVL1,4 elongate TCS-CoA and Mal-CoA to 3OHC-CoA"
+species_70106,species_548797,reaction_548830,"ELOVL1,4 elongate TCS-CoA and Mal-CoA to 3OHC-CoA"
+species_29508,species_548797,reaction_548830,"ELOVL1,4 elongate TCS-CoA and Mal-CoA to 3OHC-CoA"
+species_32879,species_443890,reaction_443894,TXA2 is hydrolysed to TXB2
+species_113519,species_443890,reaction_443894,TXA2 is hydrolysed to TXB2
+species_194697,species_194653,reaction_2046084,Desaturation of alpha-linoleoyl-CoA to Stearidonoyl-CoA
+species_2046062,species_194653,reaction_2046084,Desaturation of alpha-linoleoyl-CoA to Stearidonoyl-CoA
+species_113534,species_194653,reaction_2046084,Desaturation of alpha-linoleoyl-CoA to Stearidonoyl-CoA
+species_194697,species_2046052,reaction_2046084,Desaturation of alpha-linoleoyl-CoA to Stearidonoyl-CoA
+species_2046062,species_2046052,reaction_2046084,Desaturation of alpha-linoleoyl-CoA to Stearidonoyl-CoA
+species_113534,species_2046052,reaction_2046084,Desaturation of alpha-linoleoyl-CoA to Stearidonoyl-CoA
+species_194697,species_113519,reaction_2046084,Desaturation of alpha-linoleoyl-CoA to Stearidonoyl-CoA
+species_2046062,species_113519,reaction_2046084,Desaturation of alpha-linoleoyl-CoA to Stearidonoyl-CoA
+species_113534,species_113519,reaction_2046084,Desaturation of alpha-linoleoyl-CoA to Stearidonoyl-CoA
+species_70106,species_2161636,reaction_211873,"CYP4F2, 4F3 20-hydroxylate LTB4"
+species_29368,species_2161636,reaction_211873,"CYP4F2, 4F3 20-hydroxylate LTB4"
+species_29364,species_2161636,reaction_211873,"CYP4F2, 4F3 20-hydroxylate LTB4"
+species_266056,species_2161636,reaction_211873,"CYP4F2, 4F3 20-hydroxylate LTB4"
+species_70106,species_29356,reaction_211873,"CYP4F2, 4F3 20-hydroxylate LTB4"
+species_29368,species_29356,reaction_211873,"CYP4F2, 4F3 20-hydroxylate LTB4"
+species_29364,species_29356,reaction_211873,"CYP4F2, 4F3 20-hydroxylate LTB4"
+species_266056,species_29356,reaction_211873,"CYP4F2, 4F3 20-hydroxylate LTB4"
+species_70106,species_29366,reaction_211873,"CYP4F2, 4F3 20-hydroxylate LTB4"
+species_29368,species_29366,reaction_211873,"CYP4F2, 4F3 20-hydroxylate LTB4"
+species_29364,species_29366,reaction_211873,"CYP4F2, 4F3 20-hydroxylate LTB4"
+species_266056,species_29366,reaction_211873,"CYP4F2, 4F3 20-hydroxylate LTB4"
+species_29368,species_2162031,reaction_2161794,Arachidonate is converted to HXA3/B3 by ALOX12
+species_29768,species_2162031,reaction_2161794,Arachidonate is converted to HXA3/B3 by ALOX12
+species_111627,species_29370,reaction_75851,Btn-ACACA:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_76183,species_29370,reaction_75851,Btn-ACACA:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_113592,species_29370,reaction_75851,Btn-ACACA:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_111627,species_70106,reaction_75851,Btn-ACACA:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_76183,species_70106,reaction_75851,Btn-ACACA:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_113592,species_70106,reaction_75851,Btn-ACACA:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_111627,species_29372,reaction_75851,Btn-ACACA:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_76183,species_29372,reaction_75851,Btn-ACACA:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_113592,species_29372,reaction_75851,Btn-ACACA:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_111627,species_29508,reaction_75851,Btn-ACACA:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_76183,species_29508,reaction_75851,Btn-ACACA:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_113592,species_29508,reaction_75851,Btn-ACACA:2Mn2+ polymer carboxylates Ac-CoA to form Mal-CoA
+species_113529,species_77308,reaction_8952873,MECR dimer reduces tdec2-CoA to DEC-CoA
+species_113600,species_77308,reaction_8952873,MECR dimer reduces tdec2-CoA to DEC-CoA
+species_77343,species_77308,reaction_8952873,MECR dimer reduces tdec2-CoA to DEC-CoA
+species_113529,species_113563,reaction_8952873,MECR dimer reduces tdec2-CoA to DEC-CoA
+species_113600,species_113563,reaction_8952873,MECR dimer reduces tdec2-CoA to DEC-CoA
+species_77343,species_113563,reaction_8952873,MECR dimer reduces tdec2-CoA to DEC-CoA
+species_164988,species_83910,reaction_165026,OCTN2 / SLC22A5 transports CAR from extracellular space to cytosol
+species_74113,species_83910,reaction_165026,OCTN2 / SLC22A5 transports CAR from extracellular space to cytosol
+species_164988,species_30235,reaction_165026,OCTN2 / SLC22A5 transports CAR from extracellular space to cytosol
+species_74113,species_30235,reaction_165026,OCTN2 / SLC22A5 transports CAR from extracellular space to cytosol
+species_390294,species_390274,reaction_390284,propionyl-CoA + carnitine => propionylcarnitine + CoASH
+species_192314,species_390274,reaction_390284,propionyl-CoA + carnitine => propionylcarnitine + CoASH
+species_390294,species_193514,reaction_390284,propionyl-CoA + carnitine => propionylcarnitine + CoASH
+species_192314,species_193514,reaction_390284,propionyl-CoA + carnitine => propionylcarnitine + CoASH
+species_109986,species_109990,reaction_109341,dehydrogenation of 4-cis-decenoyl-CoA to form 2-trans-4-cis-decadienoyl-CoA
+species_113596,species_109990,reaction_109341,dehydrogenation of 4-cis-decenoyl-CoA to form 2-trans-4-cis-decadienoyl-CoA
+species_109986,species_31649,reaction_109341,dehydrogenation of 4-cis-decenoyl-CoA to form 2-trans-4-cis-decadienoyl-CoA
+species_113596,species_31649,reaction_109341,dehydrogenation of 4-cis-decenoyl-CoA to form 2-trans-4-cis-decadienoyl-CoA
+species_109994,species_77343,reaction_109998,Isomerization of 3-trans-decenoyl-CoA to form trans-dec-2-enoyl-CoA
+species_29356,species_2142779,reaction_9915986,"11,12-EET is hydrolysed to 11,12-DHET by EPHX2"
+species_2142835,species_2142779,reaction_9915986,"11,12-EET is hydrolysed to 11,12-DHET by EPHX2"
+species_6811612,species_389593,reaction_389632,pristanate + CoA-SH + ATP => pristanoyl-CoA + AMP + pyrophosphate
+species_193514,species_389593,reaction_389632,pristanate + CoA-SH + ATP => pristanoyl-CoA + AMP + pyrophosphate
+species_389573,species_389593,reaction_389632,pristanate + CoA-SH + ATP => pristanoyl-CoA + AMP + pyrophosphate
+species_6811612,species_389569,reaction_389632,pristanate + CoA-SH + ATP => pristanoyl-CoA + AMP + pyrophosphate
+species_193514,species_389569,reaction_389632,pristanate + CoA-SH + ATP => pristanoyl-CoA + AMP + pyrophosphate
+species_389573,species_389569,reaction_389632,pristanate + CoA-SH + ATP => pristanoyl-CoA + AMP + pyrophosphate
+species_6811612,species_389620,reaction_389632,pristanate + CoA-SH + ATP => pristanoyl-CoA + AMP + pyrophosphate
+species_193514,species_389620,reaction_389632,pristanate + CoA-SH + ATP => pristanoyl-CoA + AMP + pyrophosphate
+species_389573,species_389620,reaction_389632,pristanate + CoA-SH + ATP => pristanoyl-CoA + AMP + pyrophosphate
+species_109276,species_266074,reaction_266046,"GGT1, 5 dimers hydrolyse LTC4 to LTD4"
+species_266013,species_266074,reaction_266046,"GGT1, 5 dimers hydrolyse LTC4 to LTD4"
+species_109276,species_210382,reaction_266046,"GGT1, 5 dimers hydrolyse LTC4 to LTD4"
+species_266013,species_210382,reaction_266046,"GGT1, 5 dimers hydrolyse LTC4 to LTD4"
+species_77255,species_77252,reaction_77256,2-trans-Dodecenoyl-CoA+H2O<=>(S)-3-Hydroxydodecanoyl-CoA
+species_113521,species_77252,reaction_77256,2-trans-Dodecenoyl-CoA+H2O<=>(S)-3-Hydroxydodecanoyl-CoA
+species_2299726,species_2299724,reaction_2161666,PGA2 is isomerised to PGC2
+species_8848234,species_8866017,reaction_8848247,"ACBD4,5 bind MCFA-CoA and LCFA-CoA"
+species_5690520,species_8866017,reaction_8848247,"ACBD4,5 bind MCFA-CoA and LCFA-CoA"
+species_31593,species_2142786,reaction_2161619,PGI2 is hydrolysed to 6k-PGF1a
+species_113519,species_2142786,reaction_2161619,PGI2 is hydrolysed to 6k-PGF1a
+species_30138,species_32879,reaction_76500,TBXAS1 isomerises PGH2 to TXA2
+species_29374,species_159450,reaction_8875077,SLC27A3 ligates CoA-SH to VLCFA
+species_113593,species_159450,reaction_8875077,SLC27A3 ligates CoA-SH to VLCFA
+species_5696008,species_159450,reaction_8875077,SLC27A3 ligates CoA-SH to VLCFA
+species_29374,species_5696003,reaction_8875077,SLC27A3 ligates CoA-SH to VLCFA
+species_113593,species_5696003,reaction_8875077,SLC27A3 ligates CoA-SH to VLCFA
+species_5696008,species_5696003,reaction_8875077,SLC27A3 ligates CoA-SH to VLCFA
+species_29374,species_159448,reaction_8875077,SLC27A3 ligates CoA-SH to VLCFA
+species_113593,species_159448,reaction_8875077,SLC27A3 ligates CoA-SH to VLCFA
+species_5696008,species_159448,reaction_8875077,SLC27A3 ligates CoA-SH to VLCFA
+species_6809801,species_6809800,reaction_6809808,ECI2 isomerizes 3Z-enoyl-CoA to 2E-enoyl-CoA
+species_5690520,species_193465,reaction_5690042,"Peroxisomal ACOT4,6,8 hydrolyse MCFA-CoA, LCFA-CoA"
+species_141343,species_193465,reaction_5690042,"Peroxisomal ACOT4,6,8 hydrolyse MCFA-CoA, LCFA-CoA"
+species_5690520,species_5690539,reaction_5690042,"Peroxisomal ACOT4,6,8 hydrolyse MCFA-CoA, LCFA-CoA"
+species_141343,species_5690539,reaction_5690042,"Peroxisomal ACOT4,6,8 hydrolyse MCFA-CoA, LCFA-CoA"
+species_5690520,species_193514,reaction_5690042,"Peroxisomal ACOT4,6,8 hydrolyse MCFA-CoA, LCFA-CoA"
+species_141343,species_193514,reaction_5690042,"Peroxisomal ACOT4,6,8 hydrolyse MCFA-CoA, LCFA-CoA"
+species_30138,species_31593,reaction_76496,"PTGIS, CYP8A1 isomerise PGH2 to PGI2"
+species_2142811,species_29356,reaction_2161999,12S-HpETE is reduced to 12S-HETE by GPX1/2/4
+species_29450,species_29356,reaction_2161999,12S-HpETE is reduced to 12S-HETE by GPX1/2/4
+species_2142811,species_2142678,reaction_2161999,12S-HpETE is reduced to 12S-HETE by GPX1/2/4
+species_29450,species_2142678,reaction_2161999,12S-HpETE is reduced to 12S-HETE by GPX1/2/4
+species_2142811,species_111745,reaction_2161999,12S-HpETE is reduced to 12S-HETE by GPX1/2/4
+species_29450,species_111745,reaction_2161999,12S-HpETE is reduced to 12S-HETE by GPX1/2/4
+species_141343,species_390248,reaction_6809263,"EHHADH hydrates trans-2,3-dehydrohexacosanoyl-CoA"
+species_390249,species_390248,reaction_6809263,"EHHADH hydrates trans-2,3-dehydrohexacosanoyl-CoA"
+species_77284,species_77300,reaction_77301,trans-Hexadec-2-enoyl-CoA+H2O<=>(S)-3-Hydroxyhexadecanoyl-CoA
+species_113521,species_77300,reaction_77301,trans-Hexadec-2-enoyl-CoA+H2O<=>(S)-3-Hydroxyhexadecanoyl-CoA
+species_211579,species_2046064,reaction_2046085,Activation of alpha-linolenic acid to alpha-linolenoyl-CoA
+species_162743,species_2046064,reaction_2046085,Activation of alpha-linolenic acid to alpha-linolenoyl-CoA
+species_2046056,species_2046064,reaction_2046085,Activation of alpha-linolenic acid to alpha-linolenoyl-CoA
+species_211579,species_2046049,reaction_2046085,Activation of alpha-linolenic acid to alpha-linolenoyl-CoA
+species_162743,species_2046049,reaction_2046085,Activation of alpha-linolenic acid to alpha-linolenoyl-CoA
+species_2046056,species_2046049,reaction_2046085,Activation of alpha-linolenic acid to alpha-linolenoyl-CoA
+species_211579,species_2046062,reaction_2046085,Activation of alpha-linolenic acid to alpha-linolenoyl-CoA
+species_162743,species_2046062,reaction_2046085,Activation of alpha-linolenic acid to alpha-linolenoyl-CoA
+species_2046056,species_2046062,reaction_2046085,Activation of alpha-linolenic acid to alpha-linolenoyl-CoA
+species_71019,species_71009,reaction_71020,D-methylmalonyl-CoA <=> L-methylmalonyl-CoA
+species_2046066,species_2046045,reaction_2046094,Elongation of gamma-lenolenoyl-CoA to dihomo-gamma-lenolenoyl-CoA
+species_2046042,species_2046045,reaction_2046094,Elongation of gamma-lenolenoyl-CoA to dihomo-gamma-lenolenoyl-CoA
+species_113601,species_2046045,reaction_2046094,Elongation of gamma-lenolenoyl-CoA to dihomo-gamma-lenolenoyl-CoA
+species_2046066,species_113564,reaction_2046094,Elongation of gamma-lenolenoyl-CoA to dihomo-gamma-lenolenoyl-CoA
+species_2046042,species_113564,reaction_2046094,Elongation of gamma-lenolenoyl-CoA to dihomo-gamma-lenolenoyl-CoA
+species_113601,species_113564,reaction_2046094,Elongation of gamma-lenolenoyl-CoA to dihomo-gamma-lenolenoyl-CoA
+species_2046066,species_162743,reaction_2046094,Elongation of gamma-lenolenoyl-CoA to dihomo-gamma-lenolenoyl-CoA
+species_2046042,species_162743,reaction_2046094,Elongation of gamma-lenolenoyl-CoA to dihomo-gamma-lenolenoyl-CoA
+species_113601,species_162743,reaction_2046094,Elongation of gamma-lenolenoyl-CoA to dihomo-gamma-lenolenoyl-CoA
+species_2046066,species_113519,reaction_2046094,Elongation of gamma-lenolenoyl-CoA to dihomo-gamma-lenolenoyl-CoA
+species_2046042,species_113519,reaction_2046094,Elongation of gamma-lenolenoyl-CoA to dihomo-gamma-lenolenoyl-CoA
+species_113601,species_113519,reaction_2046094,Elongation of gamma-lenolenoyl-CoA to dihomo-gamma-lenolenoyl-CoA
+species_2046066,species_159751,reaction_2046094,Elongation of gamma-lenolenoyl-CoA to dihomo-gamma-lenolenoyl-CoA
+species_2046042,species_159751,reaction_2046094,Elongation of gamma-lenolenoyl-CoA to dihomo-gamma-lenolenoyl-CoA
+species_113601,species_159751,reaction_2046094,Elongation of gamma-lenolenoyl-CoA to dihomo-gamma-lenolenoyl-CoA
+species_29450,species_2142733,reaction_2161946,5S-HpETE is reduced to 5S-HETE by GPX1/2/4
+species_266010,species_2142733,reaction_2161946,5S-HpETE is reduced to 5S-HETE by GPX1/2/4
+species_29450,species_29356,reaction_2161946,5S-HpETE is reduced to 5S-HETE by GPX1/2/4
+species_266010,species_29356,reaction_2161946,5S-HpETE is reduced to 5S-HETE by GPX1/2/4
+species_29450,species_111745,reaction_2161946,5S-HpETE is reduced to 5S-HETE by GPX1/2/4
+species_266010,species_111745,reaction_2161946,5S-HpETE is reduced to 5S-HETE by GPX1/2/4
+species_428139,species_5690558,reaction_5690565,SCD desaturates ST-CoA to OLE-CoA
+species_70106,species_5690558,reaction_5690565,SCD desaturates ST-CoA to OLE-CoA
+species_4085415,species_5690558,reaction_5690565,SCD desaturates ST-CoA to OLE-CoA
+species_29368,species_5690558,reaction_5690565,SCD desaturates ST-CoA to OLE-CoA
+species_428139,species_29356,reaction_5690565,SCD desaturates ST-CoA to OLE-CoA
+species_70106,species_29356,reaction_5690565,SCD desaturates ST-CoA to OLE-CoA
+species_4085415,species_29356,reaction_5690565,SCD desaturates ST-CoA to OLE-CoA
+species_29368,species_29356,reaction_5690565,SCD desaturates ST-CoA to OLE-CoA
+species_428139,species_4085425,reaction_5690565,SCD desaturates ST-CoA to OLE-CoA
+species_70106,species_4085425,reaction_5690565,SCD desaturates ST-CoA to OLE-CoA
+species_4085415,species_4085425,reaction_5690565,SCD desaturates ST-CoA to OLE-CoA
+species_29368,species_4085425,reaction_5690565,SCD desaturates ST-CoA to OLE-CoA
+species_192307,species_193465,reaction_6809264,EHHADH dehydrogenates 3-hydroxyhexacosanoyl-CoA
+species_390248,species_193465,reaction_6809264,EHHADH dehydrogenates 3-hydroxyhexacosanoyl-CoA
+species_192307,species_390241,reaction_6809264,EHHADH dehydrogenates 3-hydroxyhexacosanoyl-CoA
+species_390248,species_390241,reaction_6809264,EHHADH dehydrogenates 3-hydroxyhexacosanoyl-CoA
+species_192307,species_192305,reaction_6809264,EHHADH dehydrogenates 3-hydroxyhexacosanoyl-CoA
+species_390248,species_192305,reaction_6809264,EHHADH dehydrogenates 3-hydroxyhexacosanoyl-CoA
+species_113535,species_389894,reaction_389891,"(2S)-pristanoyl-CoA + O2 => trans-2,3-dehydropristanoyl-CoA + H2O2 (ACOX3)"
+species_389893,species_389894,reaction_389891,"(2S)-pristanoyl-CoA + O2 => trans-2,3-dehydropristanoyl-CoA + H2O2 (ACOX3)"
+species_113535,species_113575,reaction_389891,"(2S)-pristanoyl-CoA + O2 => trans-2,3-dehydropristanoyl-CoA + H2O2 (ACOX3)"
+species_389893,species_113575,reaction_389891,"(2S)-pristanoyl-CoA + O2 => trans-2,3-dehydropristanoyl-CoA + H2O2 (ACOX3)"
+species_389894,species_389982,reaction_389986,"trans-2,3-dehydropristanoyl-CoA + H2O => 3-hydroxypristanoyl-CoA"
+species_141343,species_389982,reaction_389986,"trans-2,3-dehydropristanoyl-CoA + H2O => 3-hydroxypristanoyl-CoA"
+species_390271,species_390290,reaction_390281,"4,8-dimethylnonanoyl-CoA + carnitine => 4,8-dimethylnonanoylcarnitine + CoASH"
+species_390294,species_390290,reaction_390281,"4,8-dimethylnonanoyl-CoA + carnitine => 4,8-dimethylnonanoylcarnitine + CoASH"
+species_390271,species_193514,reaction_390281,"4,8-dimethylnonanoyl-CoA + carnitine => 4,8-dimethylnonanoylcarnitine + CoASH"
+species_390294,species_193514,reaction_390281,"4,8-dimethylnonanoyl-CoA + carnitine => 4,8-dimethylnonanoylcarnitine + CoASH"
+species_76194,species_200993,reaction_201035,"ACSL1,3,5,6 ligate CoA to PALM to form PALM-CoA"
+species_113592,species_200993,reaction_201035,"ACSL1,3,5,6 ligate CoA to PALM to form PALM-CoA"
+species_3632881,species_200993,reaction_201035,"ACSL1,3,5,6 ligate CoA to PALM to form PALM-CoA"
+species_76194,species_29356,reaction_201035,"ACSL1,3,5,6 ligate CoA to PALM to form PALM-CoA"
+species_113592,species_29356,reaction_201035,"ACSL1,3,5,6 ligate CoA to PALM to form PALM-CoA"
+species_3632881,species_29356,reaction_201035,"ACSL1,3,5,6 ligate CoA to PALM to form PALM-CoA"
+species_76194,species_76577,reaction_201035,"ACSL1,3,5,6 ligate CoA to PALM to form PALM-CoA"
+species_113592,species_76577,reaction_201035,"ACSL1,3,5,6 ligate CoA to PALM to form PALM-CoA"
+species_3632881,species_76577,reaction_201035,"ACSL1,3,5,6 ligate CoA to PALM to form PALM-CoA"
+species_76194,species_111294,reaction_201035,"ACSL1,3,5,6 ligate CoA to PALM to form PALM-CoA"
+species_113592,species_111294,reaction_201035,"ACSL1,3,5,6 ligate CoA to PALM to form PALM-CoA"
+species_3632881,species_111294,reaction_201035,"ACSL1,3,5,6 ligate CoA to PALM to form PALM-CoA"
+species_2142726,species_29404,reaction_2161945,EXC4 is converted to EXD4 by GGT
+species_2142726,species_2142758,reaction_2161945,EXC4 is converted to EXD4 by GGT
+species_549207,species_76194,reaction_200406,CPT1A transfers PALM to CAR
+species_200993,species_76194,reaction_200406,CPT1A transfers PALM to CAR
+species_549207,species_201034,reaction_200406,CPT1A transfers PALM to CAR
+species_200993,species_201034,reaction_200406,CPT1A transfers PALM to CAR
+species_29450,species_2142726,reaction_2161768,EXA4 is converted to EXC4 by LTC4S
+species_2142772,species_2142726,reaction_2161768,EXA4 is converted to EXC4 by LTC4S
+species_140491,species_2309778,reaction_2309779,PTGS2 dimer binds PTGS2 inhibitors
+species_9716714,species_2309778,reaction_2309779,PTGS2 dimer binds PTGS2 inhibitors
+species_77318,species_31649,reaction_77319,Butanoyl-CoA+FAD<=>Crotonoyl-CoA+FADH2
+species_113596,species_31649,reaction_77319,Butanoyl-CoA+FAD<=>Crotonoyl-CoA+FADH2
+species_77318,species_77313,reaction_77319,Butanoyl-CoA+FAD<=>Crotonoyl-CoA+FADH2
+species_113596,species_77313,reaction_77319,Butanoyl-CoA+FAD<=>Crotonoyl-CoA+FADH2
+species_2046066,species_113564,reaction_2046090,Elongation of docosapentaenoyl-CoA to tetracosapentaenoyl-CoA
+species_2046057,species_113564,reaction_2046090,Elongation of docosapentaenoyl-CoA to tetracosapentaenoyl-CoA
+species_113601,species_113564,reaction_2046090,Elongation of docosapentaenoyl-CoA to tetracosapentaenoyl-CoA
+species_2046066,species_2046065,reaction_2046090,Elongation of docosapentaenoyl-CoA to tetracosapentaenoyl-CoA
+species_2046057,species_2046065,reaction_2046090,Elongation of docosapentaenoyl-CoA to tetracosapentaenoyl-CoA
+species_113601,species_2046065,reaction_2046090,Elongation of docosapentaenoyl-CoA to tetracosapentaenoyl-CoA
+species_2046066,species_162743,reaction_2046090,Elongation of docosapentaenoyl-CoA to tetracosapentaenoyl-CoA
+species_2046057,species_162743,reaction_2046090,Elongation of docosapentaenoyl-CoA to tetracosapentaenoyl-CoA
+species_113601,species_162743,reaction_2046090,Elongation of docosapentaenoyl-CoA to tetracosapentaenoyl-CoA
+species_2046066,species_113519,reaction_2046090,Elongation of docosapentaenoyl-CoA to tetracosapentaenoyl-CoA
+species_2046057,species_113519,reaction_2046090,Elongation of docosapentaenoyl-CoA to tetracosapentaenoyl-CoA
+species_113601,species_113519,reaction_2046090,Elongation of docosapentaenoyl-CoA to tetracosapentaenoyl-CoA
+species_2046066,species_159751,reaction_2046090,Elongation of docosapentaenoyl-CoA to tetracosapentaenoyl-CoA
+species_2046057,species_159751,reaction_2046090,Elongation of docosapentaenoyl-CoA to tetracosapentaenoyl-CoA
+species_113601,species_159751,reaction_2046090,Elongation of docosapentaenoyl-CoA to tetracosapentaenoyl-CoA
+species_76183,species_76194,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_70106,species_76194,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_29364,species_76194,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_29508,species_76194,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_76183,species_113528,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_70106,species_113528,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_29364,species_113528,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_29508,species_113528,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_76183,species_29356,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_70106,species_29356,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_29364,species_29356,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_29508,species_29356,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_76183,species_3632881,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_70106,species_3632881,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_29364,species_3632881,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_29508,species_3632881,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_76183,species_29366,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_70106,species_29366,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_29364,species_29366,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_29508,species_29366,reaction_75872,Conversion of malonyl-CoA and acetyl-CoA to palmitate
+species_156540,species_113564,reaction_9915992,Arachidonate is hydroxylated to 17-HETE by CYP(1)
+species_113601,species_113564,reaction_9915992,Arachidonate is hydroxylated to 17-HETE by CYP(1)
+species_140356,species_113564,reaction_9915992,Arachidonate is hydroxylated to 17-HETE by CYP(1)
+species_113534,species_113564,reaction_9915992,Arachidonate is hydroxylated to 17-HETE by CYP(1)
+species_156540,species_113519,reaction_9915992,Arachidonate is hydroxylated to 17-HETE by CYP(1)
+species_113601,species_113519,reaction_9915992,Arachidonate is hydroxylated to 17-HETE by CYP(1)
+species_140356,species_113519,reaction_9915992,Arachidonate is hydroxylated to 17-HETE by CYP(1)
+species_113534,species_113519,reaction_9915992,Arachidonate is hydroxylated to 17-HETE by CYP(1)
+species_156540,species_2142711,reaction_9915992,Arachidonate is hydroxylated to 17-HETE by CYP(1)
+species_113601,species_2142711,reaction_9915992,Arachidonate is hydroxylated to 17-HETE by CYP(1)
+species_140356,species_2142711,reaction_9915992,Arachidonate is hydroxylated to 17-HETE by CYP(1)
+species_113534,species_2142711,reaction_9915992,Arachidonate is hydroxylated to 17-HETE by CYP(1)
+species_70106,species_29356,reaction_2161890,"Arachidonate is epoxidated to 5,6-EET by CYP(4)"
+species_29364,species_29356,reaction_2161890,"Arachidonate is epoxidated to 5,6-EET by CYP(4)"
+species_29368,species_29356,reaction_2161890,"Arachidonate is epoxidated to 5,6-EET by CYP(4)"
+species_29768,species_29356,reaction_2161890,"Arachidonate is epoxidated to 5,6-EET by CYP(4)"
+species_70106,species_2142739,reaction_2161890,"Arachidonate is epoxidated to 5,6-EET by CYP(4)"
+species_29364,species_2142739,reaction_2161890,"Arachidonate is epoxidated to 5,6-EET by CYP(4)"
+species_29368,species_2142739,reaction_2161890,"Arachidonate is epoxidated to 5,6-EET by CYP(4)"
+species_29768,species_2142739,reaction_2161890,"Arachidonate is epoxidated to 5,6-EET by CYP(4)"
+species_70106,species_29366,reaction_2161890,"Arachidonate is epoxidated to 5,6-EET by CYP(4)"
+species_29364,species_29366,reaction_2161890,"Arachidonate is epoxidated to 5,6-EET by CYP(4)"
+species_29368,species_29366,reaction_2161890,"Arachidonate is epoxidated to 5,6-EET by CYP(4)"
+species_29768,species_29366,reaction_2161890,"Arachidonate is epoxidated to 5,6-EET by CYP(4)"
+species_2299724,species_2299721,reaction_2161735,PGC2 is isomerised to PGB2
+species_6810523,species_193465,reaction_6810474,"NUDT19 hydrolyses acyl-CoA to 3',5'-ADP and acyl-PPANT"
+species_141343,species_193465,reaction_6810474,"NUDT19 hydrolyses acyl-CoA to 3',5'-ADP and acyl-PPANT"
+species_6810523,species_6810530,reaction_6810474,"NUDT19 hydrolyses acyl-CoA to 3',5'-ADP and acyl-PPANT"
+species_141343,species_6810530,reaction_6810474,"NUDT19 hydrolyses acyl-CoA to 3',5'-ADP and acyl-PPANT"
+species_6810523,species_9641154,reaction_6810474,"NUDT19 hydrolyses acyl-CoA to 3',5'-ADP and acyl-PPANT"
+species_141343,species_9641154,reaction_6810474,"NUDT19 hydrolyses acyl-CoA to 3',5'-ADP and acyl-PPANT"
+species_194697,species_2046054,reaction_2046099,Desaturation of tetracosapentaenoyl-CoA to tetracosahexaenoyl-CoA
+species_2046065,species_2046054,reaction_2046099,Desaturation of tetracosapentaenoyl-CoA to tetracosahexaenoyl-CoA
+species_113534,species_2046054,reaction_2046099,Desaturation of tetracosapentaenoyl-CoA to tetracosahexaenoyl-CoA
+species_194697,species_194653,reaction_2046099,Desaturation of tetracosapentaenoyl-CoA to tetracosahexaenoyl-CoA
+species_2046065,species_194653,reaction_2046099,Desaturation of tetracosapentaenoyl-CoA to tetracosahexaenoyl-CoA
+species_113534,species_194653,reaction_2046099,Desaturation of tetracosapentaenoyl-CoA to tetracosahexaenoyl-CoA
+species_194697,species_113519,reaction_2046099,Desaturation of tetracosapentaenoyl-CoA to tetracosahexaenoyl-CoA
+species_2046065,species_113519,reaction_2046099,Desaturation of tetracosapentaenoyl-CoA to tetracosahexaenoyl-CoA
+species_113534,species_113519,reaction_2046099,Desaturation of tetracosapentaenoyl-CoA to tetracosahexaenoyl-CoA
+species_77269,species_113559,reaction_77271,3-Oxotetradecanoyl-CoA+CoA-SH<=>Lauroyl-CoA
+species_29374,species_113559,reaction_77271,3-Oxotetradecanoyl-CoA+CoA-SH<=>Lauroyl-CoA
+species_77269,species_77261,reaction_77271,3-Oxotetradecanoyl-CoA+CoA-SH<=>Lauroyl-CoA
+species_29374,species_77261,reaction_77271,3-Oxotetradecanoyl-CoA+CoA-SH<=>Lauroyl-CoA
+species_30138,species_2142797,reaction_2161613,PGH2 is degraded to 12S-HHT and MDA by TBXAS1
+species_30138,species_2161562,reaction_2161613,PGH2 is degraded to 12S-HHT and MDA by TBXAS1
+species_29450,species_266066,reaction_266050,LTA4 is converted to LTC4 by LTC4S
+species_265281,species_266066,reaction_266050,LTA4 is converted to LTC4 by LTC4S
+species_77272,species_77273,reaction_77274,myristoyl-CoA+FAD<=>trans-Tetradec-2-enoyl-CoA+FADH2
+species_113596,species_77273,reaction_77274,myristoyl-CoA+FAD<=>trans-Tetradec-2-enoyl-CoA+FADH2
+species_77272,species_31649,reaction_77274,myristoyl-CoA+FAD<=>trans-Tetradec-2-enoyl-CoA+FADH2
+species_113596,species_31649,reaction_77274,myristoyl-CoA+FAD<=>trans-Tetradec-2-enoyl-CoA+FADH2
+species_77261,species_77255,reaction_77263,lauroyl-CoA+FAD<=>2-trans-Dodecenoyl-CoA+FADH2
+species_113596,species_77255,reaction_77263,lauroyl-CoA+FAD<=>2-trans-Dodecenoyl-CoA+FADH2
+species_77261,species_31649,reaction_77263,lauroyl-CoA+FAD<=>2-trans-Dodecenoyl-CoA+FADH2
+species_113596,species_31649,reaction_77263,lauroyl-CoA+FAD<=>2-trans-Dodecenoyl-CoA+FADH2
+species_77326,species_31649,reaction_77327,Hexanoyl-CoA+FAD<=>trans-Hex-2-enoyl-CoA+FADH2
+species_113596,species_31649,reaction_77327,Hexanoyl-CoA+FAD<=>trans-Hex-2-enoyl-CoA+FADH2
+species_77326,species_77324,reaction_77327,Hexanoyl-CoA+FAD<=>trans-Hex-2-enoyl-CoA+FADH2
+species_113596,species_77324,reaction_77327,Hexanoyl-CoA+FAD<=>trans-Hex-2-enoyl-CoA+FADH2
+species_2161634,species_2142674,reaction_2161733,PGD2 is dehydrated to PGJ2
+species_2161634,species_113519,reaction_2161733,PGD2 is dehydrated to PGJ2
+species_2066764,species_2066768,reaction_2066782,Translocation of DPA to the ER
+species_164991,species_8848271,reaction_8848250,ACBD6 binds LCFA-CoA
+species_8848243,species_8848271,reaction_8848250,ACBD6 binds LCFA-CoA
+species_70106,species_76194,reaction_548814,"ELOVL3,6,7 elongate PALM-CoA and Mal-CoA to 3OOD-CoA"
+species_200993,species_76194,reaction_548814,"ELOVL3,6,7 elongate PALM-CoA and Mal-CoA to 3OOD-CoA"
+species_29508,species_76194,reaction_548814,"ELOVL3,6,7 elongate PALM-CoA and Mal-CoA to 3OOD-CoA"
+species_70106,species_548812,reaction_548814,"ELOVL3,6,7 elongate PALM-CoA and Mal-CoA to 3OOD-CoA"
+species_200993,species_548812,reaction_548814,"ELOVL3,6,7 elongate PALM-CoA and Mal-CoA to 3OOD-CoA"
+species_29508,species_548812,reaction_548814,"ELOVL3,6,7 elongate PALM-CoA and Mal-CoA to 3OOD-CoA"
+species_70106,species_113528,reaction_548814,"ELOVL3,6,7 elongate PALM-CoA and Mal-CoA to 3OOD-CoA"
+species_200993,species_113528,reaction_548814,"ELOVL3,6,7 elongate PALM-CoA and Mal-CoA to 3OOD-CoA"
+species_29508,species_113528,reaction_548814,"ELOVL3,6,7 elongate PALM-CoA and Mal-CoA to 3OOD-CoA"
+species_2046044,species_2046064,reaction_2046098,Activation of linoleic acid to linoleoyl-CoA
+species_211579,species_2046064,reaction_2046098,Activation of linoleic acid to linoleoyl-CoA
+species_162743,species_2046064,reaction_2046098,Activation of linoleic acid to linoleoyl-CoA
+species_2046044,species_2046063,reaction_2046098,Activation of linoleic acid to linoleoyl-CoA
+species_211579,species_2046063,reaction_2046098,Activation of linoleic acid to linoleoyl-CoA
+species_162743,species_2046063,reaction_2046098,Activation of linoleic acid to linoleoyl-CoA
+species_2046044,species_2046049,reaction_2046098,Activation of linoleic acid to linoleoyl-CoA
+species_211579,species_2046049,reaction_2046098,Activation of linoleic acid to linoleoyl-CoA
+species_162743,species_2046049,reaction_2046098,Activation of linoleic acid to linoleoyl-CoA
+species_113526,species_113529,reaction_77323,(S)-Hydroxyhexanoyl-CoA+NAD<=>3-Oxohexanoyl-CoA+NADH+H
+species_77322,species_113529,reaction_77323,(S)-Hydroxyhexanoyl-CoA+NAD<=>3-Oxohexanoyl-CoA+NADH+H
+species_113526,species_77320,reaction_77323,(S)-Hydroxyhexanoyl-CoA+NAD<=>3-Oxohexanoyl-CoA+NADH+H
+species_77322,species_77320,reaction_77323,(S)-Hydroxyhexanoyl-CoA+NAD<=>3-Oxohexanoyl-CoA+NADH+H
+species_113526,species_29362,reaction_77323,(S)-Hydroxyhexanoyl-CoA+NAD<=>3-Oxohexanoyl-CoA+NADH+H
+species_77322,species_29362,reaction_77323,(S)-Hydroxyhexanoyl-CoA+NAD<=>3-Oxohexanoyl-CoA+NADH+H
+species_77302,species_113559,reaction_77304,3-Oxopalmitoyl-CoA+CoA-SH<=>myristoyl-CoA
+species_29374,species_113559,reaction_77304,3-Oxopalmitoyl-CoA+CoA-SH<=>myristoyl-CoA
+species_77302,species_77272,reaction_77304,3-Oxopalmitoyl-CoA+CoA-SH<=>myristoyl-CoA
+species_29374,species_77272,reaction_77304,3-Oxopalmitoyl-CoA+CoA-SH<=>myristoyl-CoA
+species_76194,species_29370,reaction_75848,ACLY tetramer transforms CIT to Ac-CoA
+species_113592,species_29370,reaction_75848,ACLY tetramer transforms CIT to Ac-CoA
+species_76190,species_29370,reaction_75848,ACLY tetramer transforms CIT to Ac-CoA
+species_76194,species_76183,reaction_75848,ACLY tetramer transforms CIT to Ac-CoA
+species_113592,species_76183,reaction_75848,ACLY tetramer transforms CIT to Ac-CoA
+species_76190,species_76183,reaction_75848,ACLY tetramer transforms CIT to Ac-CoA
+species_76194,species_29372,reaction_75848,ACLY tetramer transforms CIT to Ac-CoA
+species_113592,species_29372,reaction_75848,ACLY tetramer transforms CIT to Ac-CoA
+species_76190,species_29372,reaction_75848,ACLY tetramer transforms CIT to Ac-CoA
+species_76194,species_76213,reaction_75848,ACLY tetramer transforms CIT to Ac-CoA
+species_113592,species_76213,reaction_75848,ACLY tetramer transforms CIT to Ac-CoA
+species_76190,species_76213,reaction_75848,ACLY tetramer transforms CIT to Ac-CoA
+species_30138,species_265283,reaction_2299725,PGH2 diffuses from the endoplasmic reticulum lumen to the cytosol
+species_390260,species_113575,reaction_390256,ACOX1 oxidizes C26:0 CoA
+species_113535,species_113575,reaction_390256,ACOX1 oxidizes C26:0 CoA
+species_390260,species_390249,reaction_390256,ACOX1 oxidizes C26:0 CoA
+species_113535,species_390249,reaction_390256,ACOX1 oxidizes C26:0 CoA
+species_2142674,species_2142821,reaction_2161563,PGJ2 is isomerised to delta12-PGJ2
+species_5690044,species_76194,reaction_5690043,"Cytosolic ACOTs hydrolyse MCFA-CoA, LCFA-CoA"
+species_29356,species_76194,reaction_5690043,"Cytosolic ACOTs hydrolyse MCFA-CoA, LCFA-CoA"
+species_5690044,species_5690064,reaction_5690043,"Cytosolic ACOTs hydrolyse MCFA-CoA, LCFA-CoA"
+species_29356,species_5690064,reaction_5690043,"Cytosolic ACOTs hydrolyse MCFA-CoA, LCFA-CoA"
+species_70106,species_2142710,reaction_2161614,PGD2 is reduced to 11-epi-PGF2a by AKRIC3
+species_29364,species_2142710,reaction_2161614,PGD2 is reduced to 11-epi-PGF2a by AKRIC3
+species_879629,species_2142710,reaction_2161614,PGD2 is reduced to 11-epi-PGF2a by AKRIC3
+species_70106,species_29366,reaction_2161614,PGD2 is reduced to 11-epi-PGF2a by AKRIC3
+species_29364,species_29366,reaction_2161614,PGD2 is reduced to 11-epi-PGF2a by AKRIC3
+species_879629,species_29366,reaction_2161614,PGD2 is reduced to 11-epi-PGF2a by AKRIC3
+species_2046055,species_2066764,reaction_2046101,Peroxisomal beta-oxidation of tetracosapentaenoyl-CoA to Docosapentaenoyl-CoA
+species_977314,species_8934586,reaction_8933547,MCAT transfers Mal from Mal-CoA to NDUFAB1
+species_163925,species_8934586,reaction_8933547,MCAT transfers Mal from Mal-CoA to NDUFAB1
+species_977314,species_29374,reaction_8933547,MCAT transfers Mal from Mal-CoA to NDUFAB1
+species_163925,species_29374,reaction_8933547,MCAT transfers Mal from Mal-CoA to NDUFAB1
+species_113521,species_77322,reaction_77325,trans-Hex-2-enoyl-CoA+H2O<=>(S)-Hydroxyhexanoyl-CoA
+species_77324,species_77322,reaction_77325,trans-Hex-2-enoyl-CoA+H2O<=>(S)-Hydroxyhexanoyl-CoA
+species_5655943,species_77380,reaction_5655955,OLAH hydrolyzes decanoyl-FASN dimer to DECA and FASN dimer
+species_29356,species_77380,reaction_5655955,OLAH hydrolyzes decanoyl-FASN dimer to DECA and FASN dimer
+species_5655943,species_879620,reaction_5655955,OLAH hydrolyzes decanoyl-FASN dimer to DECA and FASN dimer
+species_29356,species_879620,reaction_5655955,OLAH hydrolyzes decanoyl-FASN dimer to DECA and FASN dimer
+species_5655943,species_70106,reaction_5655955,OLAH hydrolyzes decanoyl-FASN dimer to DECA and FASN dimer
+species_29356,species_70106,reaction_5655955,OLAH hydrolyzes decanoyl-FASN dimer to DECA and FASN dimer
+species_2314693,species_2314690,reaction_2314678,ASA- acetylates PTGS1
+species_428986,species_2314690,reaction_2314678,ASA- acetylates PTGS1
+species_2314693,species_2314695,reaction_2314678,ASA- acetylates PTGS1
+species_428986,species_2314695,reaction_2314678,ASA- acetylates PTGS1
+species_113596,species_31649,reaction_77338,Octanoyl-CoA+FAD<=>trans-Oct-2-enoyl-CoA+FADH2
+species_77337,species_31649,reaction_77338,Octanoyl-CoA+FAD<=>trans-Oct-2-enoyl-CoA+FADH2
+species_113596,species_77332,reaction_77338,Octanoyl-CoA+FAD<=>trans-Oct-2-enoyl-CoA+FADH2
+species_77337,species_77332,reaction_77338,Octanoyl-CoA+FAD<=>trans-Oct-2-enoyl-CoA+FADH2
+species_548812,species_548836,reaction_548818,"HSD17B3,12 hydrogenates 3OOD-CoA to 3HODC-CoA"
+species_70106,species_548836,reaction_548818,"HSD17B3,12 hydrogenates 3OOD-CoA to 3HODC-CoA"
+species_29364,species_548836,reaction_548818,"HSD17B3,12 hydrogenates 3OOD-CoA to 3HODC-CoA"
+species_548812,species_29366,reaction_548818,"HSD17B3,12 hydrogenates 3OOD-CoA to 3HODC-CoA"
+species_70106,species_29366,reaction_548818,"HSD17B3,12 hydrogenates 3OOD-CoA to 3HODC-CoA"
+species_29364,species_29366,reaction_548818,"HSD17B3,12 hydrogenates 3OOD-CoA to 3HODC-CoA"
+species_113521,species_77330,reaction_77333,trans-Oct-2-enoyl-CoA+H2O<=>(S)-Hydroxyoctanoyl-CoA
+species_77332,species_77330,reaction_77333,trans-Oct-2-enoyl-CoA+H2O<=>(S)-Hydroxyoctanoyl-CoA
+species_6787810,species_6787814,reaction_6787811,HAO2 tetramer oxidises 2OH-PALM
+species_113535,species_6787814,reaction_6787811,HAO2 tetramer oxidises 2OH-PALM
+species_6787810,species_113575,reaction_6787811,HAO2 tetramer oxidises 2OH-PALM
+species_113535,species_113575,reaction_6787811,HAO2 tetramer oxidises 2OH-PALM
+species_140491,species_2314690,reaction_2314686,ASA- acetylates PTGS2
+species_2314693,species_2314690,reaction_2314686,ASA- acetylates PTGS2
+species_140491,species_2314687,reaction_2314686,ASA- acetylates PTGS2
+species_2314693,species_2314687,reaction_2314686,ASA- acetylates PTGS2
+species_29356,species_2161801,reaction_2161962,"LTA4 is hydrolysed to 6t-/6t,12epi-LTB4"
+species_265281,species_2161801,reaction_2161962,"LTA4 is hydrolysed to 6t-/6t,12epi-LTB4"
+species_76194,species_29356,reaction_548843,"ACSL3,4 ligate CoA to AA to form AA-CoA"
+species_113592,species_29356,reaction_548843,"ACSL3,4 ligate CoA to AA to form AA-CoA"
+species_29768,species_29356,reaction_548843,"ACSL3,4 ligate CoA to AA to form AA-CoA"
+species_76194,species_76577,reaction_548843,"ACSL3,4 ligate CoA to AA to form AA-CoA"
+species_113592,species_76577,reaction_548843,"ACSL3,4 ligate CoA to AA to form AA-CoA"
+species_29768,species_76577,reaction_548843,"ACSL3,4 ligate CoA to AA to form AA-CoA"
+species_76194,species_111294,reaction_548843,"ACSL3,4 ligate CoA to AA to form AA-CoA"
+species_113592,species_111294,reaction_548843,"ACSL3,4 ligate CoA to AA to form AA-CoA"
+species_29768,species_111294,reaction_548843,"ACSL3,4 ligate CoA to AA to form AA-CoA"
+species_76194,species_548819,reaction_548843,"ACSL3,4 ligate CoA to AA to form AA-CoA"
+species_113592,species_548819,reaction_548843,"ACSL3,4 ligate CoA to AA to form AA-CoA"
+species_29768,species_548819,reaction_548843,"ACSL3,4 ligate CoA to AA to form AA-CoA"
+species_29374,species_113529,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_113526,species_113529,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_77359,species_113529,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_113521,species_113529,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_113596,species_113529,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_29374,species_77358,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_113526,species_77358,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_77359,species_77358,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_113521,species_77358,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_113596,species_77358,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_29374,species_113559,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_113526,species_113559,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_77359,species_113559,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_113521,species_113559,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_113596,species_113559,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_29374,species_29362,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_113526,species_29362,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_77359,species_29362,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_113521,species_29362,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_113596,species_29362,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_29374,species_31649,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_113526,species_31649,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_77359,species_31649,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_113521,species_31649,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_113596,species_31649,reaction_109339,"Linoleoyl-CoA is converted to cis,cis-3,6- dodecadienoyl-CoA by three cycles of beta-oxidation"
+species_113526,species_113529,reaction_77303,(S)-3-Hydroxyhexadecanoyl-CoA+NAD<=>3-Oxopalmitoyl-CoA+NADH+H
+species_77300,species_113529,reaction_77303,(S)-3-Hydroxyhexadecanoyl-CoA+NAD<=>3-Oxopalmitoyl-CoA+NADH+H
+species_113526,species_77302,reaction_77303,(S)-3-Hydroxyhexadecanoyl-CoA+NAD<=>3-Oxopalmitoyl-CoA+NADH+H
+species_77300,species_77302,reaction_77303,(S)-3-Hydroxyhexadecanoyl-CoA+NAD<=>3-Oxopalmitoyl-CoA+NADH+H
+species_113526,species_29362,reaction_77303,(S)-3-Hydroxyhexadecanoyl-CoA+NAD<=>3-Oxopalmitoyl-CoA+NADH+H
+species_77300,species_29362,reaction_77303,(S)-3-Hydroxyhexadecanoyl-CoA+NAD<=>3-Oxopalmitoyl-CoA+NADH+H
+species_70106,species_2142740,reaction_2161745,20oh-LTB4 is oxidised to 20cho-LTB4 by CYP4F2/4F3
+species_2161636,species_2142740,reaction_2161745,20oh-LTB4 is oxidised to 20cho-LTB4 by CYP4F2/4F3
+species_29368,species_2142740,reaction_2161745,20oh-LTB4 is oxidised to 20cho-LTB4 by CYP4F2/4F3
+species_29364,species_2142740,reaction_2161745,20oh-LTB4 is oxidised to 20cho-LTB4 by CYP4F2/4F3
+species_70106,species_29356,reaction_2161745,20oh-LTB4 is oxidised to 20cho-LTB4 by CYP4F2/4F3
+species_2161636,species_29356,reaction_2161745,20oh-LTB4 is oxidised to 20cho-LTB4 by CYP4F2/4F3
+species_29368,species_29356,reaction_2161745,20oh-LTB4 is oxidised to 20cho-LTB4 by CYP4F2/4F3
+species_29364,species_29356,reaction_2161745,20oh-LTB4 is oxidised to 20cho-LTB4 by CYP4F2/4F3
+species_70106,species_29366,reaction_2161745,20oh-LTB4 is oxidised to 20cho-LTB4 by CYP4F2/4F3
+species_2161636,species_29366,reaction_2161745,20oh-LTB4 is oxidised to 20cho-LTB4 by CYP4F2/4F3
+species_29368,species_29366,reaction_2161745,20oh-LTB4 is oxidised to 20cho-LTB4 by CYP4F2/4F3
+species_29364,species_29366,reaction_2161745,20oh-LTB4 is oxidised to 20cho-LTB4 by CYP4F2/4F3
+species_2142733,species_70106,reaction_2161776,5S-HETE is oxidised to 5-oxoETE by 5-HEDH
+species_29366,species_70106,reaction_2161776,5S-HETE is oxidised to 5-oxoETE by 5-HEDH
+species_2142733,species_29364,reaction_2161776,5S-HETE is oxidised to 5-oxoETE by 5-HEDH
+species_29366,species_29364,reaction_2161776,5S-HETE is oxidised to 5-oxoETE by 5-HEDH
+species_2142733,species_2161921,reaction_2161776,5S-HETE is oxidised to 5-oxoETE by 5-HEDH
+species_29366,species_2161921,reaction_2161776,5S-HETE is oxidised to 5-oxoETE by 5-HEDH
+species_549207,species_76194,reaction_9911362,CPT1B transfers PALM to CAR
+species_200993,species_76194,reaction_9911362,CPT1B transfers PALM to CAR
+species_549207,species_201034,reaction_9911362,CPT1B transfers PALM to CAR
+species_200993,species_201034,reaction_9911362,CPT1B transfers PALM to CAR
+species_265283,species_879535,reaction_2161549,PGH2 is reduced to PGF2a by AKR1C3
+species_70106,species_879535,reaction_2161549,PGH2 is reduced to PGF2a by AKR1C3
+species_29364,species_879535,reaction_2161549,PGH2 is reduced to PGF2a by AKR1C3
+species_265283,species_29366,reaction_2161549,PGH2 is reduced to PGF2a by AKR1C3
+species_70106,species_29366,reaction_2161549,PGH2 is reduced to PGF2a by AKR1C3
+species_29364,species_29366,reaction_2161549,PGH2 is reduced to PGF2a by AKR1C3
+species_113592,species_29370,reaction_266070,LTC4 is exported from the cytosol by ABCC1
+species_29356,species_29370,reaction_266070,LTC4 is exported from the cytosol by ABCC1
+species_266066,species_29370,reaction_266070,LTC4 is exported from the cytosol by ABCC1
+species_113592,species_266013,reaction_266070,LTC4 is exported from the cytosol by ABCC1
+species_29356,species_266013,reaction_266070,LTC4 is exported from the cytosol by ABCC1
+species_266066,species_266013,reaction_266070,LTC4 is exported from the cytosol by ABCC1
+species_113592,species_70106,reaction_266070,LTC4 is exported from the cytosol by ABCC1
+species_29356,species_70106,reaction_266070,LTC4 is exported from the cytosol by ABCC1
+species_266066,species_70106,reaction_266070,LTC4 is exported from the cytosol by ABCC1
+species_113592,species_29372,reaction_266070,LTC4 is exported from the cytosol by ABCC1
+species_29356,species_29372,reaction_266070,LTC4 is exported from the cytosol by ABCC1
+species_266066,species_29372,reaction_266070,LTC4 is exported from the cytosol by ABCC1
+species_2142790,species_29356,reaction_2161959,12R-HpETE is reduced to 12R-HETE by GPX1/2/4
+species_29450,species_29356,reaction_2161959,12R-HpETE is reduced to 12R-HETE by GPX1/2/4
+species_2142790,species_111745,reaction_2161959,12R-HpETE is reduced to 12R-HETE by GPX1/2/4
+species_29450,species_111745,reaction_2161959,12R-HpETE is reduced to 12R-HETE by GPX1/2/4
+species_2142790,species_2142716,reaction_2161959,12R-HpETE is reduced to 12R-HETE by GPX1/2/4
+species_29450,species_2142716,reaction_2161959,12R-HpETE is reduced to 12R-HETE by GPX1/2/4
+species_141343,species_193465,reaction_390304,acetyl-CoA + H2O => acetate + CoASH + H+
+species_353123,species_193465,reaction_390304,acetyl-CoA + H2O => acetate + CoASH + H+
+species_141343,species_390305,reaction_390304,acetyl-CoA + H2O => acetate + CoASH + H+
+species_353123,species_390305,reaction_390304,acetyl-CoA + H2O => acetate + CoASH + H+
+species_141343,species_193514,reaction_390304,acetyl-CoA + H2O => acetate + CoASH + H+
+species_353123,species_193514,reaction_390304,acetyl-CoA + H2O => acetate + CoASH + H+
+species_71009,species_70958,reaction_71010,MUT isomerises L-MM-CoA to SUCC-CoA
+species_70106,species_29356,reaction_2161899,"Arachidonate is epoxidated to 8,9-EET by CYP(5)"
+species_29364,species_29356,reaction_2161899,"Arachidonate is epoxidated to 8,9-EET by CYP(5)"
+species_29368,species_29356,reaction_2161899,"Arachidonate is epoxidated to 8,9-EET by CYP(5)"
+species_29768,species_29356,reaction_2161899,"Arachidonate is epoxidated to 8,9-EET by CYP(5)"
+species_70106,species_2142662,reaction_2161899,"Arachidonate is epoxidated to 8,9-EET by CYP(5)"
+species_29364,species_2142662,reaction_2161899,"Arachidonate is epoxidated to 8,9-EET by CYP(5)"
+species_29368,species_2142662,reaction_2161899,"Arachidonate is epoxidated to 8,9-EET by CYP(5)"
+species_29768,species_2142662,reaction_2161899,"Arachidonate is epoxidated to 8,9-EET by CYP(5)"
+species_70106,species_29366,reaction_2161899,"Arachidonate is epoxidated to 8,9-EET by CYP(5)"
+species_29364,species_29366,reaction_2161899,"Arachidonate is epoxidated to 8,9-EET by CYP(5)"
+species_29368,species_29366,reaction_2161899,"Arachidonate is epoxidated to 8,9-EET by CYP(5)"
+species_29768,species_29366,reaction_2161899,"Arachidonate is epoxidated to 8,9-EET by CYP(5)"
+species_70106,species_29356,reaction_9915971,"Arachidonate is epoxidated to 11,12-EET by CYP(5)"
+species_29364,species_29356,reaction_9915971,"Arachidonate is epoxidated to 11,12-EET by CYP(5)"
+species_29368,species_29356,reaction_9915971,"Arachidonate is epoxidated to 11,12-EET by CYP(5)"
+species_29768,species_29356,reaction_9915971,"Arachidonate is epoxidated to 11,12-EET by CYP(5)"
+species_70106,species_2142835,reaction_9915971,"Arachidonate is epoxidated to 11,12-EET by CYP(5)"
+species_29364,species_2142835,reaction_9915971,"Arachidonate is epoxidated to 11,12-EET by CYP(5)"
+species_29368,species_2142835,reaction_9915971,"Arachidonate is epoxidated to 11,12-EET by CYP(5)"
+species_29768,species_2142835,reaction_9915971,"Arachidonate is epoxidated to 11,12-EET by CYP(5)"
+species_70106,species_29366,reaction_9915971,"Arachidonate is epoxidated to 11,12-EET by CYP(5)"
+species_29364,species_29366,reaction_9915971,"Arachidonate is epoxidated to 11,12-EET by CYP(5)"
+species_29368,species_29366,reaction_9915971,"Arachidonate is epoxidated to 11,12-EET by CYP(5)"
+species_29768,species_29366,reaction_9915971,"Arachidonate is epoxidated to 11,12-EET by CYP(5)"
+species_8875042,species_77318,reaction_8875013,"ACSM3,ACSM6 ligate CoA to BUT"
+species_113593,species_77318,reaction_8875013,"ACSM3,ACSM6 ligate CoA to BUT"
+species_8875042,species_159450,reaction_8875013,"ACSM3,ACSM6 ligate CoA to BUT"
+species_113593,species_159450,reaction_8875013,"ACSM3,ACSM6 ligate CoA to BUT"
+species_8875042,species_159448,reaction_8875013,"ACSM3,ACSM6 ligate CoA to BUT"
+species_113593,species_159448,reaction_8875013,"ACSM3,ACSM6 ligate CoA to BUT"
+species_76194,species_5695971,reaction_5695957,"ACSBG1,2 ligates CoA-SH to VLCFA, forming VLCFA-CoA"
+species_5695985,species_5695971,reaction_5695957,"ACSBG1,2 ligates CoA-SH to VLCFA, forming VLCFA-CoA"
+species_113592,species_5695971,reaction_5695957,"ACSBG1,2 ligates CoA-SH to VLCFA, forming VLCFA-CoA"
+species_76194,species_76577,reaction_5695957,"ACSBG1,2 ligates CoA-SH to VLCFA, forming VLCFA-CoA"
+species_5695985,species_76577,reaction_5695957,"ACSBG1,2 ligates CoA-SH to VLCFA, forming VLCFA-CoA"
+species_113592,species_76577,reaction_5695957,"ACSBG1,2 ligates CoA-SH to VLCFA, forming VLCFA-CoA"
+species_76194,species_111294,reaction_5695957,"ACSBG1,2 ligates CoA-SH to VLCFA, forming VLCFA-CoA"
+species_5695985,species_111294,reaction_5695957,"ACSBG1,2 ligates CoA-SH to VLCFA, forming VLCFA-CoA"
+species_113592,species_111294,reaction_5695957,"ACSBG1,2 ligates CoA-SH to VLCFA, forming VLCFA-CoA"
+species_265287,species_2299726,reaction_2161659,PGE2 is dehydrated to PGA2
+species_265287,species_29356,reaction_2161659,PGE2 is dehydrated to PGA2
+species_5695946,species_31649,reaction_5695980,ACAD10 dehydrogenates S-2MPDA-CoA
+species_113596,species_31649,reaction_5695980,ACAD10 dehydrogenates S-2MPDA-CoA
+species_5695946,species_5695949,reaction_5695980,ACAD10 dehydrogenates S-2MPDA-CoA
+species_113596,species_5695949,reaction_5695980,ACAD10 dehydrogenates S-2MPDA-CoA
+species_5690540,species_5690519,reaction_5690066,"ACOT2,9,THEM4,5 hydrolyse MCFA-CoA, LCFA-CoA"
+species_113521,species_5690519,reaction_5690066,"ACOT2,9,THEM4,5 hydrolyse MCFA-CoA, LCFA-CoA"
+species_5690540,species_29374,reaction_5690066,"ACOT2,9,THEM4,5 hydrolyse MCFA-CoA, LCFA-CoA"
+species_113521,species_29374,reaction_5690066,"ACOT2,9,THEM4,5 hydrolyse MCFA-CoA, LCFA-CoA"
+species_113526,species_113529,reaction_77254,(S)-3-Hydroxydodecanoyl-CoA+NAD<=>3-Oxododecanoyl-CoA+NADH+H
+species_77252,species_113529,reaction_77254,(S)-3-Hydroxydodecanoyl-CoA+NAD<=>3-Oxododecanoyl-CoA+NADH+H
+species_113526,species_77253,reaction_77254,(S)-3-Hydroxydodecanoyl-CoA+NAD<=>3-Oxododecanoyl-CoA+NADH+H
+species_77252,species_77253,reaction_77254,(S)-3-Hydroxydodecanoyl-CoA+NAD<=>3-Oxododecanoyl-CoA+NADH+H
+species_113526,species_29362,reaction_77254,(S)-3-Hydroxydodecanoyl-CoA+NAD<=>3-Oxododecanoyl-CoA+NADH+H
+species_77252,species_29362,reaction_77254,(S)-3-Hydroxydodecanoyl-CoA+NAD<=>3-Oxododecanoyl-CoA+NADH+H
+species_29376,species_113581,reaction_71031,propionyl-CoA + CO2 + ATP <=> D-methylmalonyl-CoA + ADP + orthophosphate
+species_113593,species_113581,reaction_71031,propionyl-CoA + CO2 + ATP <=> D-methylmalonyl-CoA + ADP + orthophosphate
+species_70843,species_113581,reaction_71031,propionyl-CoA + CO2 + ATP <=> D-methylmalonyl-CoA + ADP + orthophosphate
+species_29376,species_71019,reaction_71031,propionyl-CoA + CO2 + ATP <=> D-methylmalonyl-CoA + ADP + orthophosphate
+species_113593,species_71019,reaction_71031,propionyl-CoA + CO2 + ATP <=> D-methylmalonyl-CoA + ADP + orthophosphate
+species_70843,species_71019,reaction_71031,propionyl-CoA + CO2 + ATP <=> D-methylmalonyl-CoA + ADP + orthophosphate
+species_29376,species_113548,reaction_71031,propionyl-CoA + CO2 + ATP <=> D-methylmalonyl-CoA + ADP + orthophosphate
+species_113593,species_113548,reaction_71031,propionyl-CoA + CO2 + ATP <=> D-methylmalonyl-CoA + ADP + orthophosphate
+species_70843,species_113548,reaction_71031,propionyl-CoA + CO2 + ATP <=> D-methylmalonyl-CoA + ADP + orthophosphate
+species_194697,species_194653,reaction_2046097,Desaturation of tetracosatetraenoyl-CoA to tetracosapentaenoyl-CoA
+species_2046048,species_194653,reaction_2046097,Desaturation of tetracosatetraenoyl-CoA to tetracosapentaenoyl-CoA
+species_113534,species_194653,reaction_2046097,Desaturation of tetracosatetraenoyl-CoA to tetracosapentaenoyl-CoA
+species_194697,species_2046050,reaction_2046097,Desaturation of tetracosatetraenoyl-CoA to tetracosapentaenoyl-CoA
+species_2046048,species_2046050,reaction_2046097,Desaturation of tetracosatetraenoyl-CoA to tetracosapentaenoyl-CoA
+species_113534,species_2046050,reaction_2046097,Desaturation of tetracosatetraenoyl-CoA to tetracosapentaenoyl-CoA
+species_194697,species_113519,reaction_2046097,Desaturation of tetracosatetraenoyl-CoA to tetracosapentaenoyl-CoA
+species_2046048,species_113519,reaction_2046097,Desaturation of tetracosatetraenoyl-CoA to tetracosapentaenoyl-CoA
+species_113534,species_113519,reaction_2046097,Desaturation of tetracosatetraenoyl-CoA to tetracosapentaenoyl-CoA
+species_29768,species_2142745,reaction_2161948,Arachidonate  is converted to 12-oxoETE by ALOX12
+species_156540,species_2142780,reaction_2161940,Arachidonate is hydroxylated to 20-HETE by CYP(3)
+species_113601,species_2142780,reaction_2161940,Arachidonate is hydroxylated to 20-HETE by CYP(3)
+species_140356,species_2142780,reaction_2161940,Arachidonate is hydroxylated to 20-HETE by CYP(3)
+species_113534,species_2142780,reaction_2161940,Arachidonate is hydroxylated to 20-HETE by CYP(3)
+species_156540,species_113564,reaction_2161940,Arachidonate is hydroxylated to 20-HETE by CYP(3)
+species_113601,species_113564,reaction_2161940,Arachidonate is hydroxylated to 20-HETE by CYP(3)
+species_140356,species_113564,reaction_2161940,Arachidonate is hydroxylated to 20-HETE by CYP(3)
+species_113534,species_113564,reaction_2161940,Arachidonate is hydroxylated to 20-HETE by CYP(3)
+species_156540,species_113519,reaction_2161940,Arachidonate is hydroxylated to 20-HETE by CYP(3)
+species_113601,species_113519,reaction_2161940,Arachidonate is hydroxylated to 20-HETE by CYP(3)
+species_140356,species_113519,reaction_2161940,Arachidonate is hydroxylated to 20-HETE by CYP(3)
+species_113534,species_113519,reaction_2161940,Arachidonate is hydroxylated to 20-HETE by CYP(3)
+species_77339,species_113559,reaction_77340,3-Oxodecanoyl-CoA+CoA-SH<=>Octanoyl-CoA
+species_29374,species_113559,reaction_77340,3-Oxodecanoyl-CoA+CoA-SH<=>Octanoyl-CoA
+species_77339,species_77337,reaction_77340,3-Oxodecanoyl-CoA+CoA-SH<=>Octanoyl-CoA
+species_29374,species_77337,reaction_77340,3-Oxodecanoyl-CoA+CoA-SH<=>Octanoyl-CoA
+species_8957387,species_8957386,reaction_8957389,RPP14 (HTD2) dehydrates 3HA-CoA to t2E-CoA
+species_8957387,species_113521,reaction_8957389,RPP14 (HTD2) dehydrates 3HA-CoA to t2E-CoA
+species_390241,species_390246,reaction_390250,3-ketohexacosanoyl-CoA + CoASH => tetracosanoyl-CoA + acetyl-CoA
+species_193514,species_390246,reaction_390250,3-ketohexacosanoyl-CoA + CoASH => tetracosanoyl-CoA + acetyl-CoA
+species_390241,species_353123,reaction_390250,3-ketohexacosanoyl-CoA + CoASH => tetracosanoyl-CoA + acetyl-CoA
+species_193514,species_353123,reaction_390250,3-ketohexacosanoyl-CoA + CoASH => tetracosanoyl-CoA + acetyl-CoA
+species_113592,species_29370,reaction_200423,"pAMPK inactivates ACACB, inhibiting malonyl-CoA synthesis"
+species_8867341,species_29370,reaction_200423,"pAMPK inactivates ACACB, inhibiting malonyl-CoA synthesis"
+species_113592,species_8876893,reaction_200423,"pAMPK inactivates ACACB, inhibiting malonyl-CoA synthesis"
+species_8867341,species_8876893,reaction_200423,"pAMPK inactivates ACACB, inhibiting malonyl-CoA synthesis"
+species_113592,species_70106,reaction_200423,"pAMPK inactivates ACACB, inhibiting malonyl-CoA synthesis"
+species_8867341,species_70106,reaction_200423,"pAMPK inactivates ACACB, inhibiting malonyl-CoA synthesis"
+species_2142758,species_29424,reaction_2161868,EXD4 is converted to EXE4 by DPEP
+species_29356,species_29424,reaction_2161868,EXD4 is converted to EXE4 by DPEP
+species_2142758,species_2142730,reaction_2161868,EXD4 is converted to EXE4 by DPEP
+species_29356,species_2142730,reaction_2161868,EXD4 is converted to EXE4 by DPEP
+species_77330,species_113529,reaction_77331,(S)-Hydroxyoctanoyl-CoA+NAD<=>3-Oxooctanoyl-CoA+NADH+H
+species_113526,species_113529,reaction_77331,(S)-Hydroxyoctanoyl-CoA+NAD<=>3-Oxooctanoyl-CoA+NADH+H
+species_77330,species_29362,reaction_77331,(S)-Hydroxyoctanoyl-CoA+NAD<=>3-Oxooctanoyl-CoA+NADH+H
+species_113526,species_29362,reaction_77331,(S)-Hydroxyoctanoyl-CoA+NAD<=>3-Oxooctanoyl-CoA+NADH+H
+species_77330,species_77328,reaction_77331,(S)-Hydroxyoctanoyl-CoA+NAD<=>3-Oxooctanoyl-CoA+NADH+H
+species_113526,species_77328,reaction_77331,(S)-Hydroxyoctanoyl-CoA+NAD<=>3-Oxooctanoyl-CoA+NADH+H

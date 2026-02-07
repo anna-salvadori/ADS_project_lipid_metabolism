@@ -1,0 +1,504 @@
+id,name,label,compartment,type
+species_8848291,"DBI,ACBD7:MCFA-CoA,LCFA-CoA [endoplasmic reticulum lumen]","DBI,ACBD7:MCFA-CoA,LCFA-CoA",endoplasmic reticulum lumen,SBO:0000253
+species_389905,ACOX3:FAD [peroxisomal matrix],ACOX3:FAD,peroxisomal matrix,SBO:0000253
+species_29376,CO2 [mitochondrial matrix],CO2,mitochondrial matrix,SBO:0000247
+species_548829,3ODC-CoA [cytosol],3ODC-CoA,cytosol,SBO:0000247
+species_2142817,15d-PGD2 [endoplasmic reticulum lumen],15d-PGD2,endoplasmic reticulum lumen,SBO:0000247
+species_2161661,PGD2/E2/F2a [cytosol],PGD2/E2/F2a,cytosol,NA
+species_77255,2-trans-Dodecenoyl-CoA [mitochondrial matrix],2-trans-Dodecenoyl-CoA,mitochondrial matrix,SBO:0000247
+species_389594,3S2HPhy-CoA [peroxisomal matrix],3S2HPhy-CoA,peroxisomal matrix,SBO:0000247
+species_2161562,MDA [endoplasmic reticulum lumen],MDA,endoplasmic reticulum lumen,SBO:0000247
+species_8862377,3OA-ACP [mitochondrial matrix],3OA-ACP,mitochondrial matrix,SBO:0000247
+species_2142790,12R-HpETE [cytosol],12R-HpETE,cytosol,SBO:0000247
+species_5696011,ACSF3 [mitochondrial matrix],ACSF3,mitochondrial matrix,SBO:0000297
+species_8933313,MORC2 [cytosol],MORC2,cytosol,SBO:0000297
+species_389996,3-ketopristanoyl-CoA [peroxisomal matrix],3-ketopristanoyl-CoA,peroxisomal matrix,SBO:0000247
+species_8933306,HTD2 [mitochondrial matrix],HTD2,mitochondrial matrix,SBO:0000297
+species_5690531,MCFA [mitochondrial matrix],MCFA,mitochondrial matrix,SBO:0000247
+species_141343,H2O [peroxisomal matrix],H2O,peroxisomal matrix,SBO:0000247
+species_390002,"4,8,12-trimethyltridecanoyl-CoA [peroxisomal matrix]","4,8,12-trimethyltridecanoyl-CoA",peroxisomal matrix,SBO:0000247
+species_6809799,ECI2 trimer [peroxisomal matrix],ECI2 trimer,peroxisomal matrix,SBO:0000253
+species_2046051,ETA-CoA [endoplasmic reticulum lumen],ETA-CoA,endoplasmic reticulum lumen,SBO:0000247
+species_5676631,VLC3HA-CoA [cytosol],VLC3HA-CoA,cytosol,SBO:0000247
+species_2046052,SDA-CoA [endoplasmic reticulum lumen],SDA-CoA,endoplasmic reticulum lumen,SBO:0000247
+species_2046053,AA-CoA [endoplasmic reticulum lumen],AA-CoA,endoplasmic reticulum lumen,SBO:0000247
+species_2161766,GPX1/2/4 [cytosol],GPX1/2/4,cytosol,NA
+species_3878115,"ACSL1,3,5,6 [endoplasmic reticulum membrane]","ACSL1,3,5,6",endoplasmic reticulum membrane,NA
+species_5690064,"MCFA, LCFA [cytosol]","MCFA, LCFA",cytosol,NA
+species_2142716,12R-HETE [cytosol],12R-HETE,cytosol,SBO:0000247
+species_5695971,VLCFA-CoA [cytosol],VLCFA-CoA,cytosol,SBO:0000247
+species_2161801,"6t/6t,12epi-LTB4 [cytosol]","6t/6t,12epi-LTB4",cytosol,NA
+species_30138,PGH2 [endoplasmic reticulum lumen],PGH2,endoplasmic reticulum lumen,SBO:0000247
+species_77320,3-Oxohexanoyl-CoA [mitochondrial matrix],3-Oxohexanoyl-CoA,mitochondrial matrix,SBO:0000247
+species_113601,NADPH [endoplasmic reticulum lumen],NADPH,endoplasmic reticulum lumen,SBO:0000247
+species_389556,NADP+ [peroxisomal matrix],NADP+,peroxisomal matrix,SBO:0000247
+species_159751,CO2 [endoplasmic reticulum lumen],CO2,endoplasmic reticulum lumen,SBO:0000247
+species_390232,ACOX1 dimer [peroxisomal matrix],ACOX1 dimer,peroxisomal matrix,SBO:0000253
+species_77360,"trans,cis-Lauro-2,6-dienoyl-CoA  [mitochondrial matrix]","trans,cis-Lauro-2,6-dienoyl-CoA",mitochondrial matrix,SBO:0000247
+species_5690044,"MCFA-CoA, LCFA-CoA [cytosol]","MCFA-CoA, LCFA-CoA",cytosol,NA
+species_8942204,ALOXE3 [cytosol],ALOXE3,cytosol,SBO:0000297
+species_29374,CoA-SH [mitochondrial matrix],CoA-SH,mitochondrial matrix,SBO:0000247
+species_109994,3-trans-decenoyl-CoA [mitochondrial matrix],3-trans-decenoyl-CoA,mitochondrial matrix,SBO:0000247
+species_390303,Octanoyl-CoA [peroxisomal matrix],Octanoyl-CoA,peroxisomal matrix,SBO:0000247
+species_1678675,CoA-SH [lysosomal lumen],CoA-SH,lysosomal lumen,SBO:0000247
+species_77258,ACADL tetramer [mitochondrial matrix],ACADL tetramer,mitochondrial matrix,SBO:0000253
+species_162743,CoA-SH [endoplasmic reticulum lumen],CoA-SH,endoplasmic reticulum lumen,SBO:0000247
+species_8848271,ACBD6:LCFA-CoA [cytosol],ACBD6:LCFA-CoA,cytosol,SBO:0000253
+species_29372,Pi [cytosol],Pi,cytosol,SBO:0000247
+species_9914131,VLCFA-CoA [peroxisomal matrix],VLCFA-CoA,peroxisomal matrix,SBO:0000247
+species_54659,FASN [cytosol],FASN,cytosol,SBO:0000297
+species_29508,Mal-CoA [cytosol],Mal-CoA,cytosol,SBO:0000247
+species_548677,ELOVL2 [endoplasmic reticulum membrane],ELOVL2,endoplasmic reticulum membrane,SBO:0000297
+species_8848234,"ACBD5,(ACBD4) [peroxisomal membrane]","ACBD5,(ACBD4)",peroxisomal membrane,NA
+species_5693747,H2O [lipid droplet],H2O,lipid droplet,SBO:0000247
+species_77284,trans-Hexadec-2-enoyl-CoA [mitochondrial matrix],trans-Hexadec-2-enoyl-CoA,mitochondrial matrix,SBO:0000247
+species_2046049,PPi [endoplasmic reticulum membrane],PPi,endoplasmic reticulum membrane,SBO:0000247
+species_5676630,PTPLs [endoplasmic reticulum membrane],PTPLs,endoplasmic reticulum membrane,NA
+species_8940670,PTGR2 [cytosol],PTGR2,cytosol,SBO:0000297
+species_201020,CPT1B [mitochondrial outer membrane],CPT1B,mitochondrial outer membrane,SBO:0000297
+species_266010,5S-HpETE [cytosol],5S-HpETE,cytosol,SBO:0000247
+species_2142747,15-oxoETE [cytosol],15-oxoETE,cytosol,SBO:0000247
+species_77337,Octanoyl-CoA [mitochondrial matrix],Octanoyl-CoA,mitochondrial matrix,SBO:0000247
+species_29362,NADH [mitochondrial matrix],NADH,mitochondrial matrix,SBO:0000247
+species_2142765,"8,9-DHET [cytosol]","8,9-DHET",cytosol,SBO:0000247
+species_2161783,ALOX15/15B [cytosol],ALOX15/15B,cytosol,NA
+species_113600,NADPH [mitochondrial matrix],NADPH,mitochondrial matrix,SBO:0000247
+species_2976730,Btn-ACACA [cytosol],Btn-ACACA,cytosol,SBO:0000297
+species_2142674,PGJ2 [endoplasmic reticulum lumen],PGJ2,endoplasmic reticulum lumen,SBO:0000247
+species_8875042,BUT [mitochondrial matrix],BUT,mitochondrial matrix,SBO:0000247
+species_548794,ICS-CoA [cytosol],ICS-CoA,cytosol,SBO:0000247
+species_266029,Gly [extracellular region],Gly,extracellular region,SBO:0000247
+species_400122,FADS1 [endoplasmic reticulum membrane],FADS1,endoplasmic reticulum membrane,SBO:0000297
+species_6809219,NUDT19 [peroxisomal matrix],NUDT19,peroxisomal matrix,SBO:0000297
+species_266038,LTA4H:Zn2+ [cytosol],LTA4H:Zn2+,cytosol,SBO:0000253
+species_2142784,CBR1 [cytosol],CBR1,cytosol,SBO:0000297
+species_5696425,AWAT1 [endoplasmic reticulum membrane],AWAT1,endoplasmic reticulum membrane,SBO:0000297
+species_2299724,PGC2 [cytosol],PGC2,cytosol,SBO:0000247
+species_2046050,TPA-CoA [endoplasmic reticulum lumen],TPA-CoA,endoplasmic reticulum lumen,SBO:0000247
+species_390290,"4,8-dimethylnonanoylcarnitine [peroxisomal matrix]","4,8-dimethylnonanoylcarnitine",peroxisomal matrix,SBO:0000247
+species_30235,CAR [cytosol],CAR,cytosol,SBO:0000247
+species_77313,Crotonoyl-CoA [mitochondrial matrix],Crotonoyl-CoA,mitochondrial matrix,SBO:0000247
+species_548819,AA-CoA [cytosol],AA-CoA,cytosol,SBO:0000247
+species_9914044,VLCFA [peroxisomal matrix],VLCFA,peroxisomal matrix,SBO:0000247
+species_8848288,"MCFA-CoA, LCFA-CoA [endoplasmic reticulum lumen]","MCFA-CoA, LCFA-CoA",endoplasmic reticulum lumen,NA
+species_2142828,11dh-TXB2 [endoplasmic reticulum lumen],11dh-TXB2,endoplasmic reticulum lumen,SBO:0000247
+species_113581,ADP [mitochondrial matrix],ADP,mitochondrial matrix,SBO:0000247
+species_2161595,TXDH [endoplasmic reticulum lumen],TXDH,endoplasmic reticulum lumen,SBO:0000297
+species_3907274,"HSD17B3,12 [endoplasmic reticulum membrane]","HSD17B3,12",endoplasmic reticulum membrane,NA
+species_548797,3OHC-CoA [cytosol],3OHC-CoA,cytosol,SBO:0000247
+species_76213,OA [cytosol],OA,cytosol,SBO:0000247
+species_389636,Pristanal [peroxisomal matrix],Pristanal,peroxisomal matrix,SBO:0000247
+species_2046060,DTA-CoA [endoplasmic reticulum lumen],DTA-CoA,endoplasmic reticulum lumen,SBO:0000247
+species_5690052,"Cytosolic ACOTs, THEM4 [cytosol]","Cytosolic ACOTs, THEM4",cytosol,NA
+species_265281,LTA4 [cytosol],LTA4,cytosol,SBO:0000247
+species_2046048,TTA-CoA [endoplasmic reticulum lumen],TTA-CoA,endoplasmic reticulum lumen,SBO:0000247
+species_2142774,TXN-S2H2 [cytosol],TXN-S2H2,cytosol,SBO:0000247
+species_156540,H+ [endoplasmic reticulum lumen],H+,endoplasmic reticulum lumen,SBO:0000247
+species_77328,3-Oxooctanoyl-CoA [mitochondrial matrix],3-Oxooctanoyl-CoA,mitochondrial matrix,SBO:0000247
+species_2046057,DPA-CoA [endoplasmic reticulum lumen],DPA-CoA,endoplasmic reticulum lumen,SBO:0000247
+species_2142738,15R-HETE [cytosol],15R-HETE,cytosol,SBO:0000247
+species_265277,p-S272-ALOX5:Ca2+:Fe2+ [cytosol],p-S272-ALOX5:Ca2+:Fe2+,cytosol,SBO:0000253
+species_382579,ABCD1 homodimer [peroxisomal membrane],ABCD1 homodimer,peroxisomal membrane,SBO:0000253
+species_266068,ABCC1 [plasma membrane],ABCC1,plasma membrane,SBO:0000297
+species_266074,LTD4 [extracellular region],LTD4,extracellular region,SBO:0000247
+species_2142714,AKR1C3 [cytosol],AKR1C3,cytosol,SBO:0000297
+species_9915525,AA-PC [endoplasmic reticulum membrane],AA-PC,endoplasmic reticulum membrane,SBO:0000247
+species_8932804,5-HETE [extracellular region],5-HETE,extracellular region,SBO:0000247
+species_428218,NAD(P)+ [cytosol],NAD(P)+,cytosol,NA
+species_2162149,"DPEP1,2 dimers [plasma membrane]","DPEP1,2 dimers",plasma membrane,NA
+species_113519,H2O [endoplasmic reticulum lumen],H2O,endoplasmic reticulum lumen,SBO:0000247
+species_549282,MNA [cytosol],MNA,cytosol,SBO:0000247
+species_113535,O2 [peroxisomal matrix],O2,peroxisomal matrix,SBO:0000247
+species_5216184,SLC27A3 [mitochondrial matrix],SLC27A3,mitochondrial matrix,SBO:0000297
+species_113534,O2 [endoplasmic reticulum lumen],O2,endoplasmic reticulum lumen,SBO:0000247
+species_2161921,5-oxoETE [cytosol],5-oxoETE,cytosol,SBO:0000247
+species_266056,LTB4 [cytosol],LTB4,cytosol,SBO:0000247
+species_5690516,PALM [lysosomal lumen],PALM,lysosomal lumen,SBO:0000247
+species_266013,LTC4 [extracellular region],LTC4,extracellular region,SBO:0000247
+species_6811623,ALDH3A2-2 dimer [peroxisomal membrane],ALDH3A2-2 dimer,peroxisomal membrane,SBO:0000253
+species_2142662,"8,9-EET [cytosol]","8,9-EET",cytosol,SBO:0000247
+species_2314687,Ac-PTGS2 dimer [endoplasmic reticulum membrane],Ac-PTGS2 dimer,endoplasmic reticulum membrane,SBO:0000253
+species_5228339,Pi [endoplasmic reticulum membrane],Pi,endoplasmic reticulum membrane,SBO:0000247
+species_879535,PGF2a [cytosol],PGF2a,cytosol,SBO:0000247
+species_77308,DEC-CoA [mitochondrial matrix],DEC-CoA,mitochondrial matrix,SBO:0000247
+species_159450,PPi [mitochondrial matrix],PPi,mitochondrial matrix,SBO:0000247
+species_2142830,18-HETE [endoplasmic reticulum lumen],18-HETE,endoplasmic reticulum lumen,SBO:0000247
+species_6814253,LysoPtdCho [endoplasmic reticulum membrane],LysoPtdCho,endoplasmic reticulum membrane,SBO:0000247
+species_2142667,16-HETE [endoplasmic reticulum lumen],16-HETE,endoplasmic reticulum lumen,SBO:0000247
+species_2161764,5-HEDH [cytosol],5-HEDH,cytosol,SBO:0000297
+species_9971099,Acyl-CAR [mitochondrial intermembrane space],Acyl-CAR,mitochondrial intermembrane space,NA
+species_2046056,ALA [endoplasmic reticulum lumen],ALA,endoplasmic reticulum lumen,SBO:0000247
+species_9707188,ALOX5:ALOX5 inhibitors [nuclear envelope],ALOX5:ALOX5 inhibitors,nuclear envelope,SBO:0000253
+species_5693745,FAAH2 [lipid droplet],FAAH2,lipid droplet,SBO:0000297
+species_111860,Active PLA2:phosphatidylcholine [endoplasmic reticulum membrane],Active PLA2:phosphatidylcholine,endoplasmic reticulum membrane,SBO:0000253
+species_9959909,oxidoreductase [cytosol],oxidoreductase,cytosol,SBO:0000297
+species_192172,Acyl-CoA [endoplasmic reticulum lumen],Acyl-CoA,endoplasmic reticulum lumen,SBO:0000247
+species_2046063,LA-CoA [endoplasmic reticulum lumen],LA-CoA,endoplasmic reticulum lumen,SBO:0000247
+species_389634,PHYH:Fe++ [peroxisomal matrix],PHYH:Fe++,peroxisomal matrix,SBO:0000253
+species_548661,ELOVL7 [endoplasmic reticulum membrane],ELOVL7,endoplasmic reticulum membrane,SBO:0000297
+species_2142786,6k-PGF1a [endoplasmic reticulum lumen],6k-PGF1a,endoplasmic reticulum lumen,SBO:0000247
+species_76183,Ac-CoA [cytosol],Ac-CoA,cytosol,SBO:0000247
+species_2161990,CYP(5) [endoplasmic reticulum membrane],CYP(5),endoplasmic reticulum membrane,NA
+species_2046045,DGL-CoA [endoplasmic reticulum lumen],DGL-CoA,endoplasmic reticulum lumen,SBO:0000247
+species_390305,CH3COO- [peroxisomal matrix],CH3COO-,peroxisomal matrix,SBO:0000247
+species_2046059,EPA-CoA [endoplasmic reticulum lumen],EPA-CoA,endoplasmic reticulum lumen,SBO:0000247
+species_428206,NAD(P)H [cytosol],NAD(P)H,cytosol,NA
+species_390241,3-ketohexacosanoyl-CoA [peroxisomal matrix],3-ketohexacosanoyl-CoA,peroxisomal matrix,SBO:0000247
+species_2314695,Ac-PTGS1 dimer [endoplasmic reticulum membrane],Ac-PTGS1 dimer,endoplasmic reticulum membrane,SBO:0000253
+species_2161634,PGD2 [endoplasmic reticulum lumen],PGD2,endoplasmic reticulum lumen,SBO:0000247
+species_400161,CPT1A [mitochondrial outer membrane],CPT1A,mitochondrial outer membrane,SBO:0000297
+species_389982,3-hydroxypristanoyl-CoA [peroxisomal matrix],3-hydroxypristanoyl-CoA,peroxisomal matrix,SBO:0000247
+species_4085425,Fe(3+)Cb5 [cytosol],Fe(3+)Cb5,cytosol,SBO:0000247
+species_8952866,MECR dimer [mitochondrial matrix],MECR dimer,mitochondrial matrix,SBO:0000253
+species_382566,ABCD1 [peroxisomal membrane],ABCD1,peroxisomal membrane,SBO:0000297
+species_2046064,adenosine 5'-monophosphate [endoplasmic reticulum membrane],adenosine 5'-monophosphate,endoplasmic reticulum membrane,SBO:0000247
+species_3222410,"PTGIS,CYP8B1 [endoplasmic reticulum membrane]","PTGIS,CYP8B1",endoplasmic reticulum membrane,NA
+species_2142745,12-oxoETE [cytosol],12-oxoETE,cytosol,SBO:0000247
+species_8864254,"PTGES2(88-377), PTGES3 [cytosol]","PTGES2(88-377), PTGES3",cytosol,NA
+species_390287,ACAR [peroxisomal matrix],ACAR,peroxisomal matrix,SBO:0000247
+species_2142678,12S-HETE [cytosol],12S-HETE,cytosol,SBO:0000247
+species_266066,LTC4 [cytosol],LTC4,cytosol,SBO:0000247
+species_5690039,PPT2 [lysosomal lumen],PPT2,lysosomal lumen,SBO:0000297
+species_140356,AA [endoplasmic reticulum lumen],AA,endoplasmic reticulum lumen,SBO:0000247
+species_77322,(S)-Hydroxyhexanoyl-CoA [mitochondrial matrix],(S)-Hydroxyhexanoyl-CoA,mitochondrial matrix,SBO:0000247
+species_2161611,Cytochrome P450 (CYP4F2/4F3 based) [endoplasmic reticulum membrane],Cytochrome P450 (CYP4F2/4F3 based),endoplasmic reticulum membrane,NA
+species_192307,NAD+ [peroxisomal matrix],NAD+,peroxisomal matrix,SBO:0000247
+species_2142683,HPGDS dimer [cytosol],HPGDS dimer,cytosol,SBO:0000253
+species_9716714,PTGS2 inhibitors [cytosol],PTGS2 inhibitors,cytosol,NA
+species_29424,Gly [cytosol],Gly,cytosol,SBO:0000247
+species_2142710,11epi-PGF2a [cytosol],11epi-PGF2a,cytosol,SBO:0000247
+species_77335,ACADM tetramer [mitochondrial matrix],ACADM tetramer,mitochondrial matrix,SBO:0000253
+species_71052,HADH dimer [mitochondrial matrix],HADH dimer,mitochondrial matrix,SBO:0000253
+species_77279,ACADVL dimer [mitochondrial matrix],ACADVL dimer,mitochondrial matrix,SBO:0000253
+species_6809801,3Z-octenoyl-CoA [peroxisomal matrix],3Z-octenoyl-CoA,peroxisomal matrix,SBO:0000247
+species_77324,trans-Hex-2-enoyl-CoA [mitochondrial matrix],trans-Hex-2-enoyl-CoA,mitochondrial matrix,SBO:0000247
+species_77251,3HB-CoA [mitochondrial matrix],3HB-CoA,mitochondrial matrix,SBO:0000247
+species_29370,ADP [cytosol],ADP,cytosol,SBO:0000247
+species_194653,NAD+ [endoplasmic reticulum lumen],NAD+,endoplasmic reticulum lumen,SBO:0000247
+species_9734538,bempedoic acid [cytosol],bempedoic acid,cytosol,SBO:0000298
+species_389642,SLC25A17 [peroxisomal membrane],SLC25A17,peroxisomal membrane,SBO:0000297
+species_265287,PGE2 [cytosol],PGE2,cytosol,SBO:0000247
+species_2046062,ALA-CoA [endoplasmic reticulum lumen],ALA-CoA,endoplasmic reticulum lumen,SBO:0000247
+species_70106,H+ [cytosol],H+,cytosol,SBO:0000247
+species_9914117,"(2E,4E)-dienoyl-CoA [peroxisomal matrix]","(2E,4E)-dienoyl-CoA",peroxisomal matrix,SBO:0000247
+species_2142703,FAM213B [cytosol],FAM213B,cytosol,SBO:0000297
+species_389615,Phytanoyl-CoA [peroxisomal matrix],Phytanoyl-CoA,peroxisomal matrix,SBO:0000247
+species_2142686,PTGES trimer [endoplasmic reticulum membrane],PTGES trimer,endoplasmic reticulum membrane,SBO:0000253
+species_193465,H+ [peroxisomal matrix],H+,peroxisomal matrix,SBO:0000247
+species_6810530,acyl-PPANT [peroxisomal matrix],acyl-PPANT,peroxisomal matrix,SBO:0000247
+species_2142810,12-oxoLTB4 [cytosol],12-oxoLTB4,cytosol,SBO:0000247
+species_1605715,H2O [lysosomal lumen],H2O,lysosomal lumen,SBO:0000247
+species_4085415,Fe(2+)Cb5 [cytosol],Fe(2+)Cb5,cytosol,SBO:0000247
+species_2161597,"15k-PGD2,15k-PGE2,15k-PGF2a [cytosol]","15k-PGD2,15k-PGE2,15k-PGF2a",cytosol,NA
+species_77281,PalmCoA [mitochondrial matrix],PalmCoA,mitochondrial matrix,SBO:0000247
+species_111745,GSSG [cytosol],GSSG,cytosol,SBO:0000247
+species_390249,"trans-2,3-dehydrohexacosanoyl-CoA [peroxisomal matrix]","trans-2,3-dehydrohexacosanoyl-CoA",peroxisomal matrix,SBO:0000247
+species_8854942,SCD dimer [endoplasmic reticulum membrane],SCD dimer,endoplasmic reticulum membrane,SBO:0000253
+species_9915671,hydro-lyase [cytosol],hydro-lyase,cytosol,SBO:0000297
+species_9915564,SLC27A1 [endoplasmic reticulum membrane],SLC27A1,endoplasmic reticulum membrane,SBO:0000297
+species_77261,LAU-CoA [mitochondrial matrix],LAU-CoA,mitochondrial matrix,SBO:0000247
+species_2901793,"ACSL3,4 [endoplasmic reticulum membrane]","ACSL3,4",endoplasmic reticulum membrane,NA
+species_2066766,1-3-hydroxy-THA-CoA [peroxisomal matrix],1-3-hydroxy-THA-CoA,peroxisomal matrix,SBO:0000247
+species_32879,TXA2 [endoplasmic reticulum lumen],TXA2,endoplasmic reticulum lumen,SBO:0000247
+species_390274,Propionylcarnitine [peroxisomal matrix],Propionylcarnitine,peroxisomal matrix,SBO:0000247
+species_5634107,RXRA:PPARD:atRA [nucleoplasm],RXRA:PPARD:atRA,nucleoplasm,SBO:0000253
+species_2066764,DPA [peroxisomal matrix],DPA,peroxisomal matrix,SBO:0000247
+species_265283,PGH2 [cytosol],PGH2,cytosol,SBO:0000247
+species_428139,ST-CoA [cytosol],ST-CoA,cytosol,SBO:0000247
+species_6785219,protein [lysosomal lumen],protein,lysosomal lumen,SBO:0000247
+species_2142707,15S-HETE [cytosol],15S-HETE,cytosol,SBO:0000247
+species_548809,TOD-CoA [cytosol],TOD-CoA,cytosol,SBO:0000247
+species_2142682,"5,6-DHET [cytosol]","5,6-DHET",cytosol,SBO:0000247
+species_548812,3OOD-CoA [cytosol],3OOD-CoA,cytosol,SBO:0000247
+species_8876893,Btn-p-S222-ACACB:2Mn2+ polymer [mitochondrial outer membrane],Btn-p-S222-ACACB:2Mn2+ polymer,mitochondrial outer membrane,SBO:0000240
+species_2142814,PTGDS [endoplasmic reticulum membrane],PTGDS,endoplasmic reticulum membrane,SBO:0000297
+species_77318,BT-CoA [mitochondrial matrix],BT-CoA,mitochondrial matrix,SBO:0000247
+species_2046072,ELOVL5/ELOVL2 [endoplasmic reticulum membrane],ELOVL5/ELOVL2,endoplasmic reticulum membrane,NA
+species_6787810,2OH-PALM [peroxisomal matrix],2OH-PALM,peroxisomal matrix,SBO:0000247
+species_113559,Ac-CoA [mitochondrial matrix],Ac-CoA,mitochondrial matrix,SBO:0000247
+species_113592,ATP [cytosol],ATP,cytosol,SBO:0000247
+species_389537,2OG [peroxisomal matrix],2OG,peroxisomal matrix,SBO:0000247
+species_2142821,delta12-PGJ2 [endoplasmic reticulum lumen],delta12-PGJ2,endoplasmic reticulum lumen,SBO:0000247
+species_2161957,HXEH [cytosol],HXEH,cytosol,SBO:0000297
+species_3159272,2xMMAA:2xMUT:AdoCbl [mitochondrial matrix],2xMMAA:2xMUT:AdoCbl,mitochondrial matrix,SBO:0000253
+species_2142733,5S-HETE [cytosol],5S-HETE,cytosol,SBO:0000247
+species_548836,3HODC-CoA [cytosol],3HODC-CoA,cytosol,SBO:0000247
+species_548816,3ODCT-CoA [cytosol],3ODCT-CoA,cytosol,SBO:0000247
+species_76194,CoA-SH [cytosol],CoA-SH,cytosol,SBO:0000247
+species_9971105,C8-C18 Acyl-CAR [mitochondrial matrix],C8-C18 Acyl-CAR,mitochondrial matrix,NA
+species_192146,AMACR [peroxisomal matrix],AMACR,peroxisomal matrix,SBO:0000297
+species_29360,NAD+ [cytosol],NAD+,cytosol,SBO:0000247
+species_6809811,2E-phytenoyl-CoA [peroxisomal matrix],2E-phytenoyl-CoA,peroxisomal matrix,SBO:0000240
+species_2162028,CYP(1) [endoplasmic reticulum membrane],CYP(1),endoplasmic reticulum membrane,NA
+species_77276,(S)-3-Hydroxytetradecanoyl-CoA [mitochondrial matrix],(S)-3-Hydroxytetradecanoyl-CoA,mitochondrial matrix,SBO:0000247
+species_113575,H2O2 [peroxisomal matrix],H2O2,peroxisomal matrix,SBO:0000247
+species_389620,AMP [peroxisomal matrix],AMP,peroxisomal matrix,SBO:0000247
+species_2237880,ALOX5:Ca2+:Fe2+ [cytosol],ALOX5:Ca2+:Fe2+,cytosol,SBO:0000253
+species_2161684,"dhk-PGE2,dhk-PGF2a [cytosol]","dhk-PGE2,dhk-PGF2a",cytosol,NA
+species_164988,CAR [extracellular region],CAR,extracellular region,SBO:0000247
+species_2142671,PTGR1 [cytosol],PTGR1,cytosol,SBO:0000297
+species_77267,Trifunctional Protein [mitochondrial matrix],Trifunctional Protein,mitochondrial matrix,SBO:0000253
+species_73871,ACA-CoA [mitochondrial matrix],ACA-CoA,mitochondrial matrix,SBO:0000247
+species_2161805,CYP(4) [endoplasmic reticulum membrane],CYP(4),endoplasmic reticulum membrane,NA
+species_428986,PTGS1 dimer [endoplasmic reticulum membrane],PTGS1 dimer,endoplasmic reticulum membrane,SBO:0000253
+species_70958,SUCC-CoA [mitochondrial matrix],SUCC-CoA,mitochondrial matrix,SBO:0000247
+species_113548,Pi [mitochondrial matrix],Pi,mitochondrial matrix,SBO:0000247
+species_2046066,Malonyl-CoA [endoplasmic reticulum lumen],Malonyl-CoA,endoplasmic reticulum lumen,SBO:0000247
+species_8934586,Mal-PPANT-S112-NDUFAB1 [mitochondrial inner membrane],Mal-PPANT-S112-NDUFAB1,mitochondrial inner membrane,SBO:0000297
+species_8875066,"ACSM3,ACSM6 [mitochondrial matrix]","ACSM3,ACSM6",mitochondrial matrix,NA
+species_29768,AA [cytosol],AA,cytosol,SBO:0000247
+species_5695946,S-2MPDA-CoA [mitochondrial matrix],S-2MPDA-CoA,mitochondrial matrix,SBO:0000247
+species_2142779,"11,12-DHET [cytosol]","11,12-DHET",cytosol,SBO:0000247
+species_113602,NADPH [peroxisomal matrix],NADPH,peroxisomal matrix,SBO:0000247
+species_77380,FASN dimer [cytosol],FASN dimer,cytosol,SBO:0000253
+species_164991,LCFA-CoA [cytosol],LCFA-CoA,cytosol,SBO:0000247
+species_5696412,arachidyl ester [endoplasmic reticulum lumen],arachidyl ester,endoplasmic reticulum lumen,SBO:0000247
+species_113563,NADP+ [mitochondrial matrix],NADP+,mitochondrial matrix,SBO:0000247
+species_200994,CPT2 [mitochondrial inner membrane],CPT2,mitochondrial inner membrane,SBO:0000297
+species_8862181,2xHSD17B8:2xCBR4 [mitochondrial matrix],2xHSD17B8:2xCBR4,mitochondrial matrix,SBO:0000253
+species_211579,ATP [endoplasmic reticulum membrane],ATP,endoplasmic reticulum membrane,SBO:0000247
+species_548808,TCS-CoA [cytosol],TCS-CoA,cytosol,SBO:0000247
+species_9734541,ETC-1002-CoA [cytosol],ETC-1002-CoA,cytosol,SBO:0000298
+species_390296,CROT [peroxisomal matrix],CROT,peroxisomal matrix,SBO:0000297
+species_8942209,HXA3 [cytosol],HXA3,cytosol,SBO:0000247
+species_2142772,EXA4 [cytosol],EXA4,cytosol,SBO:0000247
+species_71048,ECHS1 hexamer [mitochondrial matrix],ECHS1 hexamer,mitochondrial matrix,SBO:0000253
+species_192305,NADH [peroxisomal matrix],NADH,peroxisomal matrix,SBO:0000247
+species_2161816,CYP(3) [endoplasmic reticulum membrane],CYP(3),endoplasmic reticulum membrane,NA
+species_2046044,LINA [endoplasmic reticulum lumen],LINA,endoplasmic reticulum lumen,SBO:0000247
+species_5695985,VLCFA [cytosol],VLCFA,cytosol,SBO:0000247
+species_71009,L-MM-CoA [mitochondrial matrix],L-MM-CoA,mitochondrial matrix,SBO:0000247
+species_74113,Na+ [extracellular region],Na+,extracellular region,SBO:0000247
+species_2066767,delta2-THA-CoA [peroxisomal matrix],delta2-THA-CoA,peroxisomal matrix,SBO:0000247
+species_2161650,"15k-PGE2,15k-PGF2a [cytosol]","15k-PGE2,15k-PGF2a",cytosol,NA
+species_8932801,5-HETEL [extracellular region],5-HETEL,extracellular region,SBO:0000247
+species_8867341,Btn-ACACB:2Mn2+ polymer [mitochondrial outer membrane],Btn-ACACB:2Mn2+ polymer,mitochondrial outer membrane,SBO:0000240
+species_390294,CAR [peroxisomal matrix],CAR,peroxisomal matrix,SBO:0000247
+species_76577,AMP [cytosol],AMP,cytosol,SBO:0000247
+species_211606,ADP [endoplasmic reticulum membrane],ADP,endoplasmic reticulum membrane,SBO:0000247
+species_2142835,"11,12-EET [cytosol]","11,12-EET",cytosol,SBO:0000247
+species_77316,ACADS tetramer [mitochondrial matrix],ACADS tetramer,mitochondrial matrix,SBO:0000253
+species_6811612,pristanate [peroxisomal matrix],pristanate,peroxisomal matrix,SBO:0000247
+species_77326,HX-CoA [mitochondrial matrix],HX-CoA,mitochondrial matrix,SBO:0000247
+species_2161598,ALDH [cytosol],ALDH,cytosol,SBO:0000297
+species_5690540,"MCFA-CoA, LCFA-CoA [mitochondrial matrix]","MCFA-CoA, LCFA-CoA",mitochondrial matrix,NA
+species_5693746,FAAH [endoplasmic reticulum membrane],FAAH,endoplasmic reticulum membrane,SBO:0000297
+species_77272,MYS-CoA [mitochondrial matrix],MYS-CoA,mitochondrial matrix,SBO:0000247
+species_8848243,ACBD6 [cytosol],ACBD6,cytosol,SBO:0000297
+species_113529,H+ [mitochondrial matrix],H+,mitochondrial matrix,SBO:0000247
+species_77358,"cis,cis-3,6-Dodecadienoyl-CoA [mitochondrial matrix]","cis,cis-3,6-Dodecadienoyl-CoA",mitochondrial matrix,SBO:0000247
+species_2291936,MLYCD(40-493) [peroxisomal matrix],MLYCD(40-493),peroxisomal matrix,SBO:0000297
+species_2161958,ALOX12/15 [cytosol],ALOX12/15,cytosol,NA
+species_109990,2-trans-4-cis-decadienoyl-CoA [mitochondrial matrix],2-trans-4-cis-decadienoyl-CoA,mitochondrial matrix,SBO:0000247
+species_113526,NAD+ [mitochondrial matrix],NAD+,mitochondrial matrix,SBO:0000247
+species_5696003,VLCFA-CoA [mitochondrial matrix],VLCFA-CoA,mitochondrial matrix,SBO:0000247
+species_2299722,15d-PGA2 [cytosol],15d-PGA2,cytosol,SBO:0000247
+species_77343,tdec2-CoA [mitochondrial matrix],tdec2-CoA,mitochondrial matrix,SBO:0000247
+species_5696008,VLCFA [mitochondrial matrix],VLCFA,mitochondrial matrix,SBO:0000247
+species_9914123,"4,5-saturated-(3E)-enoyl-CoA(4-) [peroxisomal matrix]","4,5-saturated-(3E)-enoyl-CoA(4-)",peroxisomal matrix,SBO:0000247
+species_9677343,PTGS1 Inhibitors [cytosol],PTGS1 Inhibitors,cytosol,NA
+species_200408,AMPK heterotrimer (active) [cytosol],AMPK heterotrimer (active),cytosol,SBO:0000253
+species_8847584,SCD5 dimer [endoplasmic reticulum membrane],SCD5 dimer,endoplasmic reticulum membrane,SBO:0000253
+species_2142777,EPHX2 dimer [cytosol],EPHX2 dimer,cytosol,SBO:0000253
+species_6809578,PECR tetramer [peroxisomal membrane],PECR tetramer,peroxisomal membrane,SBO:0000253
+species_5693733,AA [lipid droplet],AA,lipid droplet,SBO:0000247
+species_77273,trans-Tetradec-2-enoyl-CoA [mitochondrial matrix],trans-Tetradec-2-enoyl-CoA,mitochondrial matrix,SBO:0000247
+species_879620,DECA [cytosol],DECA,cytosol,SBO:0000247
+species_2142780,20-HETE [endoplasmic reticulum lumen],20-HETE,endoplasmic reticulum lumen,SBO:0000247
+species_9734534,ACLY tetramer:ETC-1002-CoA [cytosol],ACLY tetramer:ETC-1002-CoA,cytosol,SBO:0000253
+species_5696426,ARACOH [endoplasmic reticulum lumen],ARACOH,endoplasmic reticulum lumen,SBO:0000247
+species_2142822,ALOX12B:Fe2+ [cytosol],ALOX12B:Fe2+,cytosol,SBO:0000253
+species_2066770,DHA [endoplasmic reticulum lumen],DHA,endoplasmic reticulum lumen,SBO:0000247
+species_5693754,AEA [cytosol],AEA,cytosol,SBO:0000247
+species_2314690,ST [cytosol],ST,cytosol,SBO:0000247
+species_2299721,PGB2 [cytosol],PGB2,cytosol,SBO:0000247
+species_266033,LTE4 [extracellular region],LTE4,extracellular region,SBO:0000247
+species_73473,NADH [cytosol],NADH,cytosol,SBO:0000247
+species_77359,LIN-CoA [mitochondrial matrix],LIN-CoA,mitochondrial matrix,SBO:0000247
+species_200557,SLC25A20 [mitochondrial inner membrane],SLC25A20,mitochondrial inner membrane,SBO:0000297
+species_193426,ACOT8 [peroxisomal matrix],ACOT8,peroxisomal matrix,SBO:0000297
+species_2142778,HPGD dimer [cytosol],HPGD dimer,cytosol,SBO:0000253
+species_9716834,PTGS1 dimer:PTGS Inhibitors [endoplasmic reticulum membrane],PTGS1 dimer:PTGS Inhibitors,endoplasmic reticulum membrane,SBO:0000253
+species_77339,3-Oxodecanoyl-CoA [mitochondrial matrix],3-Oxodecanoyl-CoA,mitochondrial matrix,SBO:0000247
+species_4127425,"TECR,TECRL [endoplasmic reticulum membrane]","TECR,TECRL",endoplasmic reticulum membrane,NA
+species_31649,FADH2 [mitochondrial matrix],FADH2,mitochondrial matrix,SBO:0000247
+species_2299726,PGA2 [cytosol],PGA2,cytosol,SBO:0000247
+species_192348,SCP2-1 [peroxisomal matrix],SCP2-1,peroxisomal matrix,SBO:0000297
+species_2046065,TPA-CoA [endoplasmic reticulum lumen],TPA-CoA,endoplasmic reticulum lumen,SBO:0000247
+species_2046047,THA-CoA [peroxisomal matrix],THA-CoA,peroxisomal matrix,SBO:0000247
+species_76190,CIT [cytosol],CIT,cytosol,SBO:0000247
+species_201023,CAR [mitochondrial matrix],CAR,mitochondrial matrix,SBO:0000247
+species_2142702,15d-PGJ2 [endoplasmic reticulum lumen],15d-PGJ2,endoplasmic reticulum lumen,SBO:0000247
+species_163925,NDUFAB1 [mitochondrial inner membrane],NDUFAB1,mitochondrial inner membrane,SBO:0000297
+species_2161582,20cooh-LTB4 [cytosol],20cooh-LTB4,cytosol,SBO:0000247
+species_2142711,17-HETE [endoplasmic reticulum lumen],17-HETE,endoplasmic reticulum lumen,SBO:0000247
+species_2309778,PTGS2 dimer:PTGS2 inhibitors [endoplasmic reticulum membrane],PTGS2 dimer:PTGS2 inhibitors,endoplasmic reticulum membrane,SBO:0000253
+species_977314,Malonyl-CoA [mitochondrial matrix],Malonyl-CoA,mitochondrial matrix,SBO:0000247
+species_109276,H2O [extracellular region],H2O,extracellular region,SBO:0000247
+species_2161954,GPX1/2/4 [cytosol],GPX1/2/4,cytosol,NA
+species_8874749,3OA-CoA [mitochondrial matrix],3OA-CoA,mitochondrial matrix,SBO:0000247
+species_2142797,12S-HHT [endoplasmic reticulum lumen],12S-HHT,endoplasmic reticulum lumen,SBO:0000247
+species_8862371,3HA-ACP [mitochondrial matrix],3HA-ACP,mitochondrial matrix,SBO:0000247
+species_5676634,"2,3-TE-CoA [cytosol]","2,3-TE-CoA",cytosol,SBO:0000247
+species_389596,Phytanate [peroxisomal matrix],Phytanate,peroxisomal matrix,SBO:0000247
+species_2046042,GLA-CoA [endoplasmic reticulum lumen],GLA-CoA,endoplasmic reticulum lumen,SBO:0000247
+species_9716835,PTGS2 dimer:PTGS inhibitors [endoplasmic reticulum membrane],PTGS2 dimer:PTGS inhibitors,endoplasmic reticulum membrane,SBO:0000253
+species_2142744,ALOX15:Fe2+ [cytosol],ALOX15:Fe2+,cytosol,SBO:0000253
+species_109986,4-cis-decenoyl-CoA [mitochondrial matrix],4-cis-decenoyl-CoA,mitochondrial matrix,SBO:0000247
+species_390248,3-hydroxyhexacosanoyl-CoA [peroxisomal matrix],3-hydroxyhexacosanoyl-CoA,peroxisomal matrix,SBO:0000247
+species_9915551,hydrogen acceptor [endoplasmic reticulum lumen],hydrogen acceptor,endoplasmic reticulum lumen,SBO:0000247
+species_5695949,S-2MDPDA-CoA [mitochondrial matrix],S-2MDPDA-CoA,mitochondrial matrix,SBO:0000247
+species_5693736,ETA [lipid droplet],ETA,lipid droplet,SBO:0000247
+species_2161751,DPEP [cytosol],DPEP,cytosol,SBO:0000297
+species_2046055,TPA-CoA [peroxisomal matrix],TPA-CoA,peroxisomal matrix,SBO:0000247
+species_2142811,12S-HpETE [cytosol],12S-HpETE,cytosol,SBO:0000247
+species_2046054,THA-CoA [endoplasmic reticulum lumen],THA-CoA,endoplasmic reticulum lumen,SBO:0000247
+species_8957386,t2E-CoA [mitochondrial matrix],t2E-CoA,mitochondrial matrix,SBO:0000247
+species_549207,CAR [mitochondrial intermembrane space],CAR,mitochondrial intermembrane space,SBO:0000247
+species_2066765,DHA-CoA [peroxisomal matrix],DHA-CoA,peroxisomal matrix,SBO:0000247
+species_8848531,"ACOX2:FAD, ACOXL:FAD [peroxisomal matrix]","ACOX2:FAD, ACOXL:FAD",peroxisomal matrix,NA
+species_2142793,ALOX12:Fe2+ [cytosol],ALOX12:Fe2+,cytosol,SBO:0000253
+species_6809800,2E-octenoyl-CoA [peroxisomal matrix],2E-octenoyl-CoA,peroxisomal matrix,SBO:0000247
+species_2066762,1-3-oxo-THA-CoA [peroxisomal matrix],1-3-oxo-THA-CoA,peroxisomal matrix,SBO:0000247
+species_77332,trans-Oct-2-enoyl-CoA [mitochondrial matrix],trans-Oct-2-enoyl-CoA,mitochondrial matrix,SBO:0000247
+species_111627,HCO3- [cytosol],HCO3-,cytosol,SBO:0000247
+species_2066763,DHA [peroxisomal matrix],DHA,peroxisomal matrix,SBO:0000247
+species_9707237,ALOX5 inhibitors [cytosol],ALOX5 inhibitors,cytosol,NA
+species_8933305,MCAT [mitochondrial matrix],MCAT,mitochondrial matrix,SBO:0000297
+species_2142676,18cooh-LTB4 [cytosol],18cooh-LTB4,cytosol,SBO:0000247
+species_140491,PTGS2 dimer [endoplasmic reticulum membrane],PTGS2 dimer,endoplasmic reticulum membrane,SBO:0000253
+species_2142718,15S-HpETE [cytosol],15S-HpETE,cytosol,SBO:0000247
+species_977323,Malonyl-CoA [peroxisomal matrix],Malonyl-CoA,peroxisomal matrix,SBO:0000247
+species_6810523,acyl-CoA [peroxisomal matrix],acyl-CoA,peroxisomal matrix,SBO:0000247
+species_2046069,FADS2 [endoplasmic reticulum membrane],FADS2,endoplasmic reticulum membrane,SBO:0000297
+species_83910,Na+ [cytosol],Na+,cytosol,SBO:0000247
+species_2314693,ASA- [cytosol],ASA-,cytosol,SBO:0000298
+species_8874746,ACAA2 tetramer [mitochondrial matrix],ACAA2 tetramer,mitochondrial matrix,SBO:0000253
+species_193514,CoA-SH [peroxisomal matrix],CoA-SH,peroxisomal matrix,SBO:0000247
+species_5655943,decanoyl-FASN dimer [cytosol],decanoyl-FASN dimer,cytosol,SBO:0000253
+species_2162130,"GGT1, 5 dimers [plasma membrane]","GGT1, 5 dimers",plasma membrane,NA
+species_9716837,PTGS inhibitors [cytosol],PTGS inhibitors,cytosol,NA
+species_29450,GSH [cytosol],GSH,cytosol,SBO:0000247
+species_201034,L-PCAR [mitochondrial intermembrane space],L-PCAR,mitochondrial intermembrane space,SBO:0000247
+species_5695958,"ACSBG1,2 [cytosol]","ACSBG1,2",cytosol,NA
+species_5676213,"ELOVL3,6,7 [endoplasmic reticulum membrane]","ELOVL3,6,7",endoplasmic reticulum membrane,NA
+species_8866017,"ACBD4,5:LCFA-CoA, MCFA-CoA [peroxisomal membrane]","ACBD4,5:LCFA-CoA, MCFA-CoA",peroxisomal membrane,SBO:0000253
+species_2142758,EXD4 [cytosol],EXD4,cytosol,SBO:0000247
+species_9915557,hydrogen donor [endoplasmic reticulum lumen],hydrogen donor,endoplasmic reticulum lumen,SBO:0000247
+species_31593,PGI2 [endoplasmic reticulum lumen],PGI2,endoplasmic reticulum lumen,SBO:0000247
+species_2161767,CYP(2) [endoplasmic reticulum membrane],CYP(2),endoplasmic reticulum membrane,NA
+species_5693752,AEA [lipid droplet],AEA,lipid droplet,SBO:0000247
+species_71019,MEMA-CoA [mitochondrial matrix],MEMA-CoA,mitochondrial matrix,SBO:0000247
+species_9641154,PAP [peroxisomal matrix],PAP,peroxisomal matrix,SBO:0000247
+species_111294,PPi [cytosol],PPi,cytosol,SBO:0000247
+species_389573,ATP [peroxisomal matrix],ATP,peroxisomal matrix,SBO:0000247
+species_2142740,20cho-LTB4 [cytosol],20cho-LTB4,cytosol,SBO:0000247
+species_6787808,HAO2 tetramer [peroxisomal matrix],HAO2 tetramer,peroxisomal matrix,SBO:0000253
+species_2142836,19-HETE [endoplasmic reticulum lumen],19-HETE,endoplasmic reticulum lumen,SBO:0000247
+species_5690519,"MCFA, LCFA [mitochondrial matrix]","MCFA, LCFA",mitochondrial matrix,NA
+species_389579,SLC27A2 [peroxisomal membrane],SLC27A2,peroxisomal membrane,SBO:0000297
+species_2046075,ACSL1 [endoplasmic reticulum membrane],ACSL1,endoplasmic reticulum membrane,SBO:0000253
+species_5690051,"ACOT2,9, THEM4,5 dimer [mitochondrial matrix]","ACOT2,9, THEM4,5 dimer",mitochondrial matrix,NA
+species_389536,CO2 [peroxisomal matrix],CO2,peroxisomal matrix,SBO:0000247
+species_5215990,PCTP [cytosol],PCTP,cytosol,SBO:0000297
+species_5690077,"ACOT4,8 [peroxisomal matrix]","ACOT4,8",peroxisomal matrix,NA
+species_390271,"4,8-dimethylnonanoyl-CoA [peroxisomal matrix]","4,8-dimethylnonanoyl-CoA",peroxisomal matrix,SBO:0000247
+species_390260,C26:0 CoA [peroxisomal matrix],C26:0 CoA,peroxisomal matrix,SBO:0000247
+species_5696005,ACSF2 [mitochondrial matrix],ACSF2,mitochondrial matrix,SBO:0000297
+species_200993,PALM-CoA [cytosol],PALM-CoA,cytosol,SBO:0000247
+species_8867329,MID1IP1:THRSP [cytosol],MID1IP1:THRSP,cytosol,SBO:0000253
+species_29364,NADPH [cytosol],NADPH,cytosol,SBO:0000247
+species_5655938,OLAH [cytosol],OLAH,cytosol,SBO:0000297
+species_6809215,NUDT7 [peroxisomal matrix],NUDT7,peroxisomal matrix,SBO:0000297
+species_110061,DECR1 tetramer [mitochondrial matrix],DECR1 tetramer,mitochondrial matrix,SBO:0000253
+species_353123,Ac-CoA [peroxisomal matrix],Ac-CoA,peroxisomal matrix,SBO:0000247
+species_159448,AMP [mitochondrial matrix],AMP,mitochondrial matrix,SBO:0000247
+species_549319,SLC22A5 [plasma membrane],SLC22A5,plasma membrane,SBO:0000297
+species_5676214,"ELOVL1,2,3,5 [endoplasmic reticulum membrane]","ELOVL1,2,3,5",endoplasmic reticulum membrane,NA
+species_71026,6x(Btn-PCCA:PCCB) [mitochondrial matrix],6x(Btn-PCCA:PCCB),mitochondrial matrix,SBO:0000253
+species_9971103,C8-C18 Acyl-CoA [mitochondrial matrix],C8-C18 Acyl-CoA,mitochondrial matrix,NA
+species_389894,"trans-2,3-dehydropristanoyl-CoA [peroxisomal matrix]","trans-2,3-dehydropristanoyl-CoA",peroxisomal matrix,SBO:0000247
+species_5690533,PALM:protein [lysosomal lumen],PALM:protein,lysosomal lumen,SBO:0000253
+species_390246,tetracosanoyl-CoA [peroxisomal matrix],tetracosanoyl-CoA,peroxisomal matrix,SBO:0000247
+species_210382,L-Glu [extracellular region],L-Glu,extracellular region,SBO:0000247
+species_5695963,BH-CoA [mitochondrial matrix],BH-CoA,mitochondrial matrix,SBO:0000247
+species_187760,"p-S272,T222,T334-MAPKAPK2 [cytosol]","p-S272,T222,T334-MAPKAPK2",cytosol,SBO:0000297
+species_8957387,3HA-CoA [mitochondrial matrix],3HA-CoA,mitochondrial matrix,SBO:0000247
+species_140357,PGG2 [endoplasmic reticulum lumen],PGG2,endoplasmic reticulum lumen,SBO:0000247
+species_77252,(S)-3-Hydroxydodecanoyl-CoA [mitochondrial matrix],(S)-3-Hydroxydodecanoyl-CoA,mitochondrial matrix,SBO:0000247
+species_8848239,"DBI, (ACBD7) [endoplasmic reticulum lumen]","DBI, (ACBD7)",endoplasmic reticulum lumen,NA
+species_5690542,MCFA-CoA [mitochondrial matrix],MCFA-CoA,mitochondrial matrix,SBO:0000247
+species_400155,EHHADH [peroxisomal matrix],EHHADH,peroxisomal matrix,SBO:0000297
+species_65976,TBXAS1 [endoplasmic reticulum membrane],TBXAS1,endoplasmic reticulum membrane,SBO:0000297
+species_70843,PROP-CoA [mitochondrial matrix],PROP-CoA,mitochondrial matrix,SBO:0000247
+species_5690068,PPT1 [lysosomal lumen],PPT1,lysosomal lumen,SBO:0000297
+species_9677354,PTGS1 dimer:PTGS1 Inhibitors [endoplasmic reticulum membrane],PTGS1 dimer:PTGS1 Inhibitors,endoplasmic reticulum membrane,SBO:0000253
+species_2161985,TrXA3/B3 [cytosol],TrXA3/B3,cytosol,NA
+species_3632881,PALM [cytosol],PALM,cytosol,SBO:0000247
+species_9971097,Acyl-CAR [mitochondrial matrix],Acyl-CAR,mitochondrial matrix,NA
+species_194697,NADH [endoplasmic reticulum lumen],NADH,endoplasmic reticulum lumen,SBO:0000247
+species_77269,3-Oxotetradecanoyl-CoA [mitochondrial matrix],3-Oxotetradecanoyl-CoA,mitochondrial matrix,SBO:0000247
+species_2046067,SCP2 [peroxisomal matrix],SCP2,peroxisomal matrix,SBO:0000297
+species_2142833,TXN-S2 [cytosol],TXN-S2,cytosol,SBO:0000247
+species_426639,PI [endoplasmic reticulum membrane],PI,endoplasmic reticulum membrane,SBO:0000247
+species_6787814,2oxo-PALM [peroxisomal matrix],2oxo-PALM,peroxisomal matrix,SBO:0000247
+species_2142792,"14,15-EET [cytosol]","14,15-EET",cytosol,SBO:0000247
+species_110060,DCI dimer [mitochondrial matrix],DCI dimer,mitochondrial matrix,SBO:0000253
+species_2142730,EXE4 [cytosol],EXE4,cytosol,SBO:0000247
+species_6809358,PPANT [peroxisomal matrix],PPANT,peroxisomal matrix,SBO:0000247
+species_5690520,"MCFA-CoA, LCFA-CoA [peroxisomal matrix]","MCFA-CoA, LCFA-CoA",peroxisomal matrix,NA
+species_5695987,ACAD11 [mitochondrial inner membrane],ACAD11,mitochondrial inner membrane,SBO:0000297
+species_879629,PGD2 [cytosol],PGD2,cytosol,SBO:0000247
+species_76188,ACLY tetramer [cytosol],ACLY tetramer,cytosol,SBO:0000253
+species_389585,HCOOH [peroxisomal matrix],HCOOH,peroxisomal matrix,SBO:0000247
+species_389999,HSD17B4 dimer [peroxisomal matrix],HSD17B4 dimer,peroxisomal matrix,SBO:0000253
+species_193386,SLC27A2 [endoplasmic reticulum membrane],SLC27A2,endoplasmic reticulum membrane,SBO:0000297
+species_71012,MCEE [mitochondrial matrix],MCEE,mitochondrial matrix,SBO:0000297
+species_77341,(S)-Hydroxydecanoyl-CoA [mitochondrial matrix],(S)-Hydroxydecanoyl-CoA,mitochondrial matrix,SBO:0000247
+species_1524038,acyl-CoA [mitochondrial matrix],acyl-CoA,mitochondrial matrix,SBO:0000247
+species_5690537,PALM-CoA [lysosomal lumen],PALM-CoA,lysosomal lumen,SBO:0000247
+species_2142726,EXC4 [cytosol],EXC4,cytosol,SBO:0000247
+species_77330,(S)-Hydroxyoctanoyl-CoA [mitochondrial matrix],(S)-Hydroxyoctanoyl-CoA,mitochondrial matrix,SBO:0000247
+species_389583,SUCCA [peroxisomal matrix],SUCCA,peroxisomal matrix,SBO:0000247
+species_2142783,"14,15-DHET [cytosol]","14,15-DHET",cytosol,SBO:0000247
+species_77302,3-Oxopalmitoyl-CoA [mitochondrial matrix],3-Oxopalmitoyl-CoA,mitochondrial matrix,SBO:0000247
+species_8867328,MID1IP1 [cytosol],MID1IP1,cytosol,SBO:0000297
+species_8876883,Btn-ACACA:2Mn2+ polymer [cytosol],Btn-ACACA:2Mn2+ polymer,cytosol,SBO:0000240
+species_428040,H+ [lysosomal lumen],H+,lysosomal lumen,SBO:0000247
+species_77300,(S)-3-Hydroxyhexadecanoyl-CoA [mitochondrial matrix],(S)-3-Hydroxyhexadecanoyl-CoA,mitochondrial matrix,SBO:0000247
+species_390238,ACAA1 [peroxisomal matrix],ACAA1,peroxisomal matrix,SBO:0000297
+species_389893,(2S) Pristanoyl-CoA [peroxisomal matrix],(2S) Pristanoyl-CoA,peroxisomal matrix,SBO:0000247
+species_2066768,DPA [endoplasmic reticulum lumen],DPA,endoplasmic reticulum lumen,SBO:0000247
+species_6786710,DECR2 [peroxisomal membrane],DECR2,peroxisomal membrane,SBO:0000297
+species_8932645,"PON1,2,3:2xCa2+ dimers [extracellular region]","PON1,2,3:2xCa2+ dimers",extracellular region,NA
+species_2161915,GGT [cytosol],GGT,cytosol,SBO:0000297
+species_29356,H2O [cytosol],H2O,cytosol,SBO:0000247
+species_2162031,HXA3/B3 [cytosol],HXA3/B3,cytosol,NA
+species_389616,HACL1 tetramer [peroxisomal matrix],HACL1 tetramer,peroxisomal matrix,SBO:0000253
+species_8867326,THRSP [cytosol],THRSP,cytosol,SBO:0000297
+species_389569,(2R) Pristanoyl-CoA [peroxisomal matrix],(2R) Pristanoyl-CoA,peroxisomal matrix,SBO:0000247
+species_77253,3-Oxododecanoyl-CoA [mitochondrial matrix],3-Oxododecanoyl-CoA,mitochondrial matrix,SBO:0000247
+species_390293,CRAT [peroxisomal matrix],CRAT,peroxisomal matrix,SBO:0000297
+species_5695976,DHB-CoA [mitochondrial matrix],DHB-CoA,mitochondrial matrix,SBO:0000247
+species_2161674,15-HEDH [cytosol],15-HEDH,cytosol,SBO:0000297
+species_1498751,ETA [cytosol],ETA,cytosol,SBO:0000247
+species_2142739,"5,6-EET [cytosol]","5,6-EET",cytosol,SBO:0000247
+species_113596,FAD [mitochondrial matrix],FAD,mitochondrial matrix,SBO:0000247
+species_5676211,"ELOVL1,4 [endoplasmic reticulum membrane]","ELOVL1,4",endoplasmic reticulum membrane,NA
+species_389593,PPi [peroxisomal matrix],PPi,peroxisomal matrix,SBO:0000247
+species_113528,CO2 [cytosol],CO2,cytosol,SBO:0000247
+species_113564,NADP+ [endoplasmic reticulum lumen],NADP+,endoplasmic reticulum lumen,SBO:0000247
+species_389578,FOR-CoA [peroxisomal matrix],FOR-CoA,peroxisomal matrix,SBO:0000247
+species_2161636,20OH-LTB4 [cytosol],20OH-LTB4,cytosol,SBO:0000247
+species_5690539,"MCFA, LCFA [peroxisomal matrix]","MCFA, LCFA",peroxisomal matrix,NA
+species_29368,O2 [cytosol],O2,cytosol,SBO:0000247
+species_9915647,isomerase [cytosol],isomerase,cytosol,SBO:0000297
+species_5695955,ACAD10 [mitochondrial matrix],ACAD10,mitochondrial matrix,SBO:0000297
+species_5690558,OLE-CoA [cytosol],OLE-CoA,cytosol,SBO:0000247
+species_443890,TXB2 [endoplasmic reticulum lumen],TXB2,endoplasmic reticulum lumen,SBO:0000247
+species_29404,L-Glu [cytosol],L-Glu,cytosol,SBO:0000247
+species_192314,propionyl CoA [peroxisomal matrix],propionyl CoA,peroxisomal matrix,SBO:0000247
+species_113593,ATP [mitochondrial matrix],ATP,mitochondrial matrix,SBO:0000247
+species_113521,H2O [mitochondrial matrix],H2O,mitochondrial matrix,SBO:0000247
+species_2318764,ALOX5:ALOX5AP:LTC4S [nuclear envelope],ALOX5:ALOX5AP:LTC4S,nuclear envelope,SBO:0000253
+species_29366,NADP+ [cytosol],NADP+,cytosol,SBO:0000247
